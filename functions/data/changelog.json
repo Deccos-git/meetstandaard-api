@@ -11,11 +11,12 @@
           "Woontevredenheid (EFF-08) niveau 1: 2% kans op WIA-instroom, gelijk aan verwante effecten. UWV −€422,46 met tegenpost +€422,46 bij de deelnemer (overdracht, telt op tot €0) en gemist brutoloon −€406,98 (minimumloon 2025). Niveau 1 wordt −€4.042,06 (was −€3.635,08).",
           "Tekst: drie onderbouwingen over uitvoeringskosten bijstand (EFF-05, EFF-10, EFF-13) noemen het oude bedrag van de outputmeting niet meer; die rekent sinds parameterset 2026.3 met hetzelfde bedrag van €3.500. Geen bedrag gewijzigd.",
           "263 proxyregels, gelijk aan 0.14. `controle.nietGemonetariseerd` gaat van 6 naar 3 regels.",
+          "Auditlijst bijgewerkt: open regels getoetst aan deze versie (kennisbank 7aa9422).",
           "Een uitkomst in euro's verschilt alleen bij metingen waar woontevredenheid op niveau 1 voorkomt: reken een meting door met één versie."
         ],
         "besluiten": [],
         "feedback": [],
-        "commit": "a968763"
+        "commit": "cea99a3"
       },
       {
         "versie": "0.14",
