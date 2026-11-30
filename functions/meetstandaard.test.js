@@ -8,6 +8,7 @@ import {
   MEETSTANDAARD_ENERGIEARMOEDE_0_12,
   MEETSTANDAARD_ENERGIEARMOEDE_0_13,
   MEETSTANDAARD_ENERGIEARMOEDE_0_14,
+  MEETSTANDAARD_ENERGIEARMOEDE_0_15,
   MEETSTANDAARD_WIJKBEDRIJVEN_0_1,
   MEETSTANDAARD_WIJKBEDRIJVEN_0_2,
   MEETSTANDAARD_WIJKBEDRIJVEN_0_3,
@@ -27,6 +28,7 @@ for (const doc of [
   MEETSTANDAARD_ENERGIEARMOEDE_0_12,
   MEETSTANDAARD_ENERGIEARMOEDE_0_13,
   MEETSTANDAARD_ENERGIEARMOEDE_0_14,
+  MEETSTANDAARD_ENERGIEARMOEDE_0_15,
 ]) {
   const versie = doc.meta.version;
 
@@ -90,7 +92,8 @@ for (const doc of [
     const proxies = doc.effecten.flatMap((e) => e.monetarisering.niveaus.flatMap((n) => n.proxies));
     // 0.13 adds proxyregels from Bart Maas' onderbouwing (MSI log 2026-10-19);
     // 0.14 those from aligning with arbeidsparticipatie (MSI log 2026-10-22).
-    assert.equal(proxies.length, { "0.13": 209, "0.14": 263 }[versie] ?? 198);
+    // 0.15 fills three PM rows at woontevredenheid (EFF-08) niveau 1; the count stays.
+    assert.equal(proxies.length, { "0.13": 209, "0.14": 263, "0.15": 263 }[versie] ?? 198);
 
     for (const proxy of proxies) {
       assert.ok(proxy.bedragTekst, `proxy "${proxy.proxy}" has no bedrag`);
@@ -184,6 +187,7 @@ for (const doc of [
   MEETSTANDAARD_ENERGIEARMOEDE_0_12,
   MEETSTANDAARD_ENERGIEARMOEDE_0_13,
   MEETSTANDAARD_ENERGIEARMOEDE_0_14,
+  MEETSTANDAARD_ENERGIEARMOEDE_0_15,
 ]) {
   test(`${doc.meta.version}: aggregatie shows overlap without correcting it`, () => {
     const { overlapgroepen } = doc.aggregatie;
@@ -339,6 +343,36 @@ test("0.14: every proxy carries its onderbouwing and type waardering; EFF-07 niv
   }
   const effect = MEETSTANDAARD_ENERGIEARMOEDE_0_14.effecten.find((e) => e.id === "EFF-07");
   assert.ok(effect.monetarisering.niveaus.find((n) => n.niveau === "5").totaleWaardeIndicatief > 0);
+});
+
+// --- 0.15 (2026-11-30) ---
+
+// 0.15 only fills the WIA rows at woontevredenheid (EFF-08) niveau 1 (kennisbank
+// 2026-11-26, 2% kans). Everything a consumer stores against must stay put.
+const bedragenVan = (doc) => doc.effecten.map((e) => e.monetarisering.niveaus.map((n) => n.totaleWaardeIndicatief));
+
+test("0.15: same effecten, uids and stellingen as 0.14", () => {
+  const nu = MEETSTANDAARD_ENERGIEARMOEDE_0_15.effecten;
+  const vorige = MEETSTANDAARD_ENERGIEARMOEDE_0_14.effecten;
+  assert.deepEqual(nu.map((e) => e.uid), vorige.map((e) => e.uid));
+  for (const effect of vorige) {
+    assert.deepEqual(stellingenVan(MEETSTANDAARD_ENERGIEARMOEDE_0_15, effect.id), stellingenVan(MEETSTANDAARD_ENERGIEARMOEDE_0_14, effect.id), effect.id);
+  }
+});
+
+test("0.15: only EFF-08 niveau 1 changes in amount, the WIA rows are no longer PM", () => {
+  const nu = bedragenVan(MEETSTANDAARD_ENERGIEARMOEDE_0_15);
+  const vorige = bedragenVan(MEETSTANDAARD_ENERGIEARMOEDE_0_14);
+  const i = MEETSTANDAARD_ENERGIEARMOEDE_0_15.effecten.findIndex((e) => e.id === "EFF-08");
+  nu[i][0] = vorige[i][0];
+  assert.deepEqual(nu, vorige);
+
+  const niveau1 = MEETSTANDAARD_ENERGIEARMOEDE_0_15.effecten[i].monetarisering.niveaus[0];
+  assert.equal(niveau1.totaleWaardeIndicatief, -4042.06);
+  assert.ok(niveau1.proxies.every((p) => p.bedragTekst !== "PM"));
+  // UWV pays what the deelnemer receives: the transfer nets to zero.
+  const wia = niveau1.proxies.filter((p) => /^Kans op WIA-instroom/.test(p.proxy)).map((p) => p.bedrag);
+  assert.deepEqual(wia, [-422.46, 422.46]);
 });
 
 // Niveau 1 was missing from every Likert effect in 0.9 to 0.11 (MSI log 2026-10-15).
