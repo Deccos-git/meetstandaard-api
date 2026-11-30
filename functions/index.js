@@ -7,6 +7,7 @@ import benchmarks from "./benchmarks.js";
 import { handleArbeidsparticipatie } from "./arbeidsparticipatie.js";
 import { handleMonetarisering } from "./monetarisering.js";
 import { handleMeetstandaard } from "./meetstandaard.js";
+import { handleLiteratuur } from "./literatuur.js";
 import { handleBeheerLijst, handleBesluit, handleIndienen, handleLijst } from "./feedback.js";
 import { handleChangelog } from "./changelog.js";
 import { enforceRateLimit } from "./rateLimit.js";
@@ -343,6 +344,18 @@ export const meetstandaard = publicEndpoint(
   publicCorsHandler,
   "meetstandaard",
   (request, response) => handleMeetstandaard(firestore, request, response)
+);
+
+// Literatuurregister per sector: wetenschappelijke bronnen over verbanden, met openbaarheid (alleen een
+// bevestigd 'openbaar' heeft kernpunten). Eigen versies, los van de meetstandaard. Read-only, public.
+//   GET .../api/v1/literatuur                    (sectoren met een register)
+//   GET .../api/v1/literatuur/{sector}           (latest)
+//   GET .../api/v1/literatuur/{sector}/versions  (list)
+//   GET .../api/v1/literatuur/{sector}/{version} (pinned, e.g. /0.1)
+export const literatuur = publicEndpoint(
+  publicCorsHandler,
+  "literatuur",
+  (request, response) => handleLiteratuur(firestore, request, response)
 );
 
 // Benchmark endpoint
