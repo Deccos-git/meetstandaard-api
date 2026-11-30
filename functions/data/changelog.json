@@ -246,6 +246,20 @@
     ],
     "arbeidsparticipatie": [
       {
+        "versie": "1.3",
+        "datum": "2026-11-30",
+        "soort": "publicatie",
+        "samenvatting": "Alleen tekst: onderbouwingen van uitvoeringskosten bijstand en de auditlijst. Bedragen, effecten, uids en stellingen gelijk aan 1.2; een consument hoeft geen vragen te migreren en niets opnieuw te berekenen.",
+        "wijzigingen": [
+          "Negen onderbouwingen over uitvoeringskosten bijstand (EFF-09, EFF-15, EFF-17, niveau 1 t/m 3) noemen het oude bedrag van €2.900 van de outputmeting en 'A-25 staat open' niet meer; die rekent sinds parameterset 2026.3 met hetzelfde bedrag van €3.500.",
+          "Auditlijst opgeschoond na de releases 1.0–1.2 (kennisbank 7aa9422): A-01, A-25 en A-26 opgelost, B-10 opgelost, B-12 en B-13 deels opgelost. De stellingenregel over EFF-01 en EFF-20 had hetzelfde id als de bronregel B-11 en heet nu B-16 (deels opgelost).",
+          "365 proxyregels, gelijk aan 1.2."
+        ],
+        "besluiten": [],
+        "feedback": [],
+        "commit": "8aeb92a"
+      },
+      {
         "versie": "1.2",
         "datum": "2026-11-03",
         "soort": "publicatie",
