@@ -10265,15 +10265,15 @@
       "itemId": "EFF-07 niveau 1 en 2",
       "probleem": "Dagkentallen (opname €2.289, verzuimdag €366,88, symptoomdagen €57/€178/€65) tellen in het totaal als één gebeurtenis per jaar.",
       "ernst": "middel",
-      "voorgesteldeActie": "Aantal gebeurtenissen per jaar onderbouwen of eenheid aanpassen (needs verification).",
-      "status": "open"
+      "voorgesteldeActie": "Aantal gebeurtenissen per jaar onderbouwen of eenheid aanpassen (needs verification). Stand 2026-11-30: niveau 1 rekent nu met een kans op ziekenhuisopname (5%) en verzuimdagen × aandeel werkenden. Niveau 2 telt nog één dag met astmasymptomen, één RAD en één MRAD per jaar (API 0.15). Open: het aantal dagen per jaar op niveau 2 onderbouwen.",
+      "status": "deels opgelost"
     },
     {
       "onderdeel": "berekening",
       "itemId": "EFF-09",
       "probleem": "Totaal 1,73 is de som van drie eenheidsprijzen (€/kg, €/m³, €/kWh) en geen bedrag.",
       "ernst": "laag",
-      "voorgesteldeActie": "Eenheid in tabblad 4 verduidelijkt; overwegen het totaal leeg te laten bij een volgende release.",
+      "voorgesteldeActie": "Eenheid in tabblad 4 verduidelijkt; overwegen het totaal leeg te laten bij een volgende release. Stand 2026-11-30: EFF-09 is sinds API 0.14 een outputmeting; het totaal 1,73 staat nog in API 0.15. Bij de volgende release het totaal leeg laten.",
       "status": "open"
     },
     {
@@ -10281,16 +10281,16 @@
       "itemId": "10-Gevoeligheid",
       "probleem": "Uitkomsten in tab 10 (bijv. −34.714,20) rekenen nog met €39,88/uur terwijl de formule €45,86 noemt.",
       "ernst": "middel",
-      "voorgesteldeActie": "Tab 10 herrekenen op prijspeil 2025.",
-      "status": "open"
+      "voorgesteldeActie": "Tab 10 herrekenen op prijspeil 2025. Stand 2026-11-30: tab 10 rekent niet meer met € 39,88 per uur; de uitkomst −34.714,20 komt niet meer voor. Zie de nieuwe regel '10-Gevoeligheid rekenregels'.",
+      "status": "opgelost 2026-11-30"
     },
     {
       "onderdeel": "monetarisering",
       "itemId": "EFF-06 niveau 1",
       "probleem": "Productiviteitsverlies is binnen het effect weggelaten naast de WIA-instroom (om dubbeltelling te voorkomen). Onder de overlapregel zou een reële productiviteitspost meetellen.",
       "ernst": "laag",
-      "voorgesteldeActie": "Beoordelen of een verzuim-/productiviteitspost moet worden toegevoegd; geen bedrag beschikbaar (needs verification).",
-      "status": "open"
+      "voorgesteldeActie": "Beoordelen of een verzuim-/productiviteitspost moet worden toegevoegd; geen bedrag beschikbaar (needs verification). Stand 2026-11-30: sinds het gelijktrekken met arbeidsparticipatie (2026-10-22) staat werkgerelateerd verzuim op niveau 1 (10 dagen × € 366,88 × 60% werkend = € 2.201,28), in API 0.14 en 0.15.",
+      "status": "opgelost 2026-11-30"
     },
     {
       "onderdeel": "situatieschets",
@@ -10305,8 +10305,8 @@
       "itemId": "3-Situatieschetsen, EFF-13 niveau 2-5",
       "probleem": "De schetsen zijn de namen van participatieladdertreden 2-5 (\"Sociale contacten buitenshuis\", \"Deelname georganiseerde activiteiten\", \"Onbetaald werk\", \"Betaald werk met ondersteuning\") uit Meetplan tabblad Output Participatieladder, niet de integratieschetsen uit tabblad Bewonersniveau. Ook zo gepubliceerd in API 0.9 t/m 0.11.",
       "ernst": "middel",
-      "voorgesteldeActie": "Vervangen door Meetplan, tabblad Bewonersniveau, kolom G, score 2-5 (Integratie, rij 57-60) en meenemen in de volgende API-release.",
-      "status": "open"
+      "voorgesteldeActie": "Vervangen door Meetplan, tabblad Bewonersniveau, kolom G, score 2-5 (Integratie, rij 57-60) en meenemen in de volgende API-release. Stand 2026-11-30: de schetsen van niveau 2-5 zijn integratieschetsen, in API 0.14 en 0.15.",
+      "status": "opgelost 2026-11-30"
     },
     {
       "onderdeel": "monetarisering",
@@ -10321,16 +10321,16 @@
       "itemId": "BM-02",
       "probleem": "EFF-03 invorderingskosten L1 (€ 826) en L2 (€ 590) zijn landelijke totalen (€ 826 mln, € 590 mln) omgezet naar een bedrag per persoon. Bart beoordeelt dit zelf als zwak en noemt de omzetting bij L2 'verkeerd'. 0.11 rekende met 10 en 4 vorderingen × € 72,80.",
       "ernst": "middel",
-      "voorgesteldeActie": "Met Bart afstemmen of het per-vordering-kengetal (€ 72,80) terug moet; needs verification.",
-      "status": "open"
+      "voorgesteldeActie": "Met Bart afstemmen of het per-vordering-kengetal (€ 72,80) terug moet; needs verification. Stand 2026-11-30: sinds het gelijktrekken (2026-10-22, API 0.14) rekent EFF-03 met incassokosten per vordering (8 en 4 vorderingen × € 40); de omgerekende landelijke totalen zijn vervallen.",
+      "status": "opgelost 2026-11-30"
     },
     {
       "onderdeel": "monetarisering",
       "itemId": "BM-03",
       "probleem": "Type waardering per post toegevoegd volgens Barts indeling. Inkomstenbelasting (EFF-10, EFF-13) deelt Bart in als direct of indirect financieel; het parameterregister (regel 4) en Claude.md behandelen belasting als overdracht. De kolom volgt het register.",
       "ernst": "laag",
-      "voorgesteldeActie": "Indeling laten bevestigen door Bart.",
-      "status": "open"
+      "voorgesteldeActie": "Indeling laten bevestigen door Bart. Stand 2026-11-30: belasting staat sinds API 0.14 als overdracht: een post bij het Rijk en een tegenpost bij de deelnemer, samen € 0, type direct financieel. Open: bevestiging door Bart Maas is niet vastgelegd.",
+      "status": "deels opgelost"
     },
     {
       "onderdeel": "methodiek",
@@ -10393,32 +10393,40 @@
       "itemId": "API-release",
       "probleem": "Werkbestand wijkt sinds 2026-10-22 af van API-document 0.13 (gelijktrekken met arbeidsparticipatie).",
       "ernst": "hoog",
-      "voorgesteldeActie": "Nieuwe API-release maken; pas dan het versienummer verhogen.",
-      "status": "open"
+      "voorgesteldeActie": "Nieuwe API-release maken; pas dan het versienummer verhogen. Stand 2026-11-30: 0.14 is gepubliceerd op 2026-11-03; 0.15 (WIA-posten bij woontevredenheid) is klaargezet op 2026-11-30 (pull request Deccos-git/meetstandaard-api #2).",
+      "status": "opgelost 2026-11-30"
     },
     {
       "onderdeel": "stelling",
       "itemId": "EFF-02/EFF-03 stellingen",
       "probleem": "Mentale en financiële gezondheid hebben sinds 2026-10-22 dezelfde stellingen als arbeidsparticipatie (EFF-01, EFF-20). Vervallen: 'Ik slaap vaak slecht' en 'Ik maak me vaak zorgen over mijn geld'; 'door de energierekening' is weggelaten. Lopende metingen op de vorige set zijn niet één op één vergelijkbaar met metingen op de nieuwe set.",
       "ernst": "middel",
-      "voorgesteldeActie": "Nieuwe API-release; vraagregels in de app omzetten; Bart Maas informeren.",
-      "status": "open"
+      "voorgesteldeActie": "Nieuwe API-release; vraagregels in de app omzetten; Bart Maas informeren. Stand 2026-11-30: in API 0.14 gepubliceerd (2026-11-03). Open: de app staat voor energiearmoede nog op 0.12 (tabblad Versiebeheer); Bart Maas informeren.",
+      "status": "deels opgelost"
     },
     {
       "onderdeel": "proxy",
       "itemId": "verwant en overdrachten",
       "probleem": "Sinds 2026-10-22 zijn eigen regie (EFF-06), buurtcohesie (EFF-04) en wegwijs (EFF-05) dichter bij de verwante effecten in arbeidsparticipatie gebracht (Wmo-uren, WIA-kans, verzuim, QALY). Barts hoeveelheden staan in de alinea onderbouwing. Elke overdracht staat als twee posten (betaler en ontvanger), samen €0.",
       "ernst": "middel",
-      "voorgesteldeActie": "Bart Maas informeren; hoeveelheden laten toetsen; nieuwe API-release met de tegenposten.",
-      "status": "open"
+      "voorgesteldeActie": "Bart Maas informeren; hoeveelheden laten toetsen; nieuwe API-release met de tegenposten. Stand 2026-11-30: in API 0.14 gepubliceerd, met de tegenposten van overdrachten. Open: Bart Maas informeren en de hoeveelheden laten toetsen.",
+      "status": "deels opgelost"
     },
     {
       "onderdeel": "methode",
       "itemId": "EFF-09 outputmeting",
       "probleem": "EFF-09 stond als niet-individueel effect met doelgroep 'bewoners', terwijl het geen stellingen heeft en uit geregistreerde maatregelen wordt berekend. De website toonde het daardoor bij de bewonerseffecten.",
       "ernst": "middel",
-      "voorgesteldeActie": "Geclassificeerd als outputmeting, net als EFF-11 (besluit gebruiker 2026-10-26). De API en de website moeten volgen: EFF-09 niet tonen of meetellen als bewonerseffect, maar als outputmeting op basis van geregistreerde maatregelen. Zie output/api-wijziging-co2-outputmeting-2026-10-26.md (hoofdmap). Vraagt een API-release.",
-      "status": "werkbestand bijgewerkt 2026-10-26; open — API en website aanpassen"
+      "voorgesteldeActie": "Geclassificeerd als outputmeting, net als EFF-11 (besluit gebruiker 2026-10-26). De API en de website moeten volgen: EFF-09 niet tonen of meetellen als bewonerseffect, maar als outputmeting op basis van geregistreerde maatregelen. Zie output/api-wijziging-co2-outputmeting-2026-10-26.md (hoofdmap). Vraagt een API-release. Stand 2026-11-30: API 0.14 heeft EFF-09 als outputmeting zonder stellingen; de website toont het in het segment Outputmeting, niet bij de bewonerseffecten.",
+      "status": "opgelost 2026-11-30"
+    },
+    {
+      "onderdeel": "parameter",
+      "itemId": "10-Gevoeligheid rekenregels",
+      "probleem": "Twee regels in tab 10 (Deadweight cluster B en Tijdsdimensie participatie) rekenen nog met de oude SROI-correcties: deadweight, attributie 0,75, verdringing 0,15, drop-off 30% en r = 3%. Tabblad 11 schrijft impactclaim 40%, drop-off 25% en discontovoet 2,8% voor.",
+      "ernst": "middel",
+      "voorgesteldeActie": "Beide regels herrekenen met de rekenregels uit tabblad 11, of schrappen.",
+      "status": "open"
     }
   ],
   "rekenregels": [
