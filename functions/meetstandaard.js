@@ -1,4 +1,5 @@
 import { handleVersionedResource, sendCached, sendError } from "./versionedResource.js";
+import { handleVergelijkbaarheid } from "./vergelijkbaarheid.js";
 import energiearmoede09 from "./data/meetstandaard-energiearmoede-0.9.json" with { type: "json" };
 import energiearmoede010 from "./data/meetstandaard-energiearmoede-0.10.json" with { type: "json" };
 import energiearmoede011 from "./data/meetstandaard-energiearmoede-0.11.json" with { type: "json" };
@@ -124,6 +125,8 @@ const sectorIndex = (request) => ({
 //   GET .../meetstandaard/{sector}            -> latest version of that standaard
 //   GET .../meetstandaard/{sector}/versions   -> version index for that standaard
 //   GET .../meetstandaard/{sector}/{version}  -> pinned version (404 if unknown)
+//   GET .../meetstandaard/vergelijkbaarheid   -> welke effecten over sectoren heen
+//                                                 hetzelfde instrument hebben (ADR-003)
 export const handleMeetstandaard = async (firestore, request, response) => {
   const segments = (request.path || "/").split("/").filter(Boolean);
   const last = segments[segments.length - 1];
@@ -132,6 +135,11 @@ export const handleMeetstandaard = async (firestore, request, response) => {
   // The sector is the last segment on a bare sector request, and the
   // second-to-last on `/versions` and pinned-version requests.
   const sector = STANDAARDEN[last] ? last : STANDAARDEN[prev] ? prev : null;
+
+  // Over alle standaarden heen, dus vóór de sectorroute (ADR-003). Geen sector heet zo.
+  if (!sector && last === "vergelijkbaarheid") {
+    return handleVergelijkbaarheid(firestore, request, response, STANDAARDEN);
+  }
 
   if (!sector) {
     // `last` is undefined when the function is hit at its bare URL (path "/"),

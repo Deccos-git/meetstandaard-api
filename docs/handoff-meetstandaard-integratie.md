@@ -20,6 +20,7 @@ Base: `https://us-central1-meetstandaard-api.cloudfunctions.net/meetstandaard`
 | `GET {base}/api/v1/meetstandaard/energiearmoede/0.9` | Version 0.9 — **pin this** (~195 KB) |
 | `GET {base}/api/v1/meetstandaard/energiearmoede` | Newest version, whatever it currently is |
 | `GET {base}/api/v1/meetstandaard/energiearmoede/versions` | `{ "versions": ["0.9"], "latest": "0.9" }` |
+| `GET {base}/api/v1/meetstandaard/vergelijkbaarheid` | Which effects share an identical instrument across sectoren, per published version ([ADR-003](decisions.md#adr-003-cross-sector-comparability-is-derived-never-declared)) |
 
 See [versionering.md](versionering.md) for the contract. Short version: **request `/0.9` explicitly and persist `meta.version` next to every measurement you store.** A published version never changes and never stops being served, so pinning is safe indefinitely; moving to `1.0` later is a deliberate step you take when you have checked what changed.
 
