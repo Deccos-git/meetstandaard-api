@@ -1,6 +1,7 @@
 """Bouwt het literatuurregister van één sector: functions/data/literatuur-<sector>-<versie>.json.
 
-Bron van de inhoud: de Kennisbank (wiki/20-bronnen/wetenschappelijk/**.md). Bron van de openbaarheid en
+Bron van de inhoud: de Kennisbank. De mapindeling verschilt per sector (INDELINGEN): arbeidsparticipatie heeft
+wiki/20-bronnen/wetenschappelijk/**.md, energiearmoede wiki/bronnen/*.md met een andere notitievorm. Bron van de openbaarheid en
 het bewijsniveau: literatuur/literatuur-<sector>.csv, bijgehouden door een mens. Zonder bevestiging (wie en
 wanneer) is een bron 'niet-openbaar' — de regel valt dicht. 'Openbaar' = een open licentie zonder NC (CC BY, CC BY-SA,
 CC0; besluit 2026-12-01); vrij te lezen zonder zo'n licentie = 'alleen-verwijzing'. Alleen een bevestigd 'openbaar' krijgt zijn
@@ -9,6 +10,8 @@ kernpunten mee; lokale paden (raw/, 'Lokaal:') komen nooit in de uitvoer.
 Gebruik:
   python3 tools/build-literatuur.py --sector arbeidsparticipatie --versie 0.1 \\
       --kennisbank "/Users/gijs/Documents/MSI samengevoegd/sectoren/arbeidsparticipatie/wiki/20-bronnen"
+  python3 tools/build-literatuur.py --sector energiearmoede --versie 0.1 \\
+      --kennisbank "/Users/gijs/Documents/MSI samengevoegd/sectoren/energiearmoede/wiki"
   # eenmalig het csv aanmaken met de voorstellen uit een openbaarheidsoverzicht:
   python3 tools/build-literatuur.py --sector arbeidsparticipatie --kennisbank ... --maak-csv <overzicht.md>
 
@@ -26,12 +29,26 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OPENBAARHEDEN = ("openbaar", "alleen-verwijzing", "niet-openbaar")
 CSV_VELDEN = ["bestand", "titel", "voorstel", "voorstel_waarom", "openbaarheid", "openbaarheid_waarom",
               "bewijsniveau", "bevestigd_door", "bevestigd_op"]
-# Mapnamen en wiki-links in de Kennisbank die anders heten dan de slug van het effect in de standaard.
+# Mapnamen en wiki-links in de Kennisbank van arbeidsparticipatie die anders heten dan de slug van het effect in de standaard.
 ALIASSEN = {
     "integratie": "integratie-nieuwkomers",
     "zelf-effectiviteit": "zelf-effectiviteit-empowerment",
     "empowerment": "zelf-effectiviteit-empowerment",
 }
+
+# Per sector: waar de bronnotities staan (glob onder --kennisbank), welke bestanden geen bron zijn, en in welke vorm ze
+# geschreven zijn. 'wetenschappelijk' = de vorm van arbeidsparticipatie (**Bronnen**-lijst, ## Categorie); 'wiki' = de
+# vorm van energiearmoede (velden als **Relevant voor**, **Type bron**, **Referentie**, **DOI**).
+INDELINGEN = {
+    "standaard": {"glob": "wetenschappelijk/**/*.md", "overslaan": set(), "vorm": "wetenschappelijk",
+                  "bron": "Kennisbank wiki/20-bronnen/wetenschappelijk", "aliassen": ALIASSEN},
+    "energiearmoede": {"glob": "bronnen/*.md", "overslaan": {"bronnen/overzicht-bronnen.md"}, "vorm": "wiki",
+                       "bron": "Kennisbank wiki/bronnen", "aliassen": {}},
+}
+
+
+def indeling(sector):
+    return INDELINGEN.get(sector, INDELINGEN["standaard"])
 
 
 def bekende_uids(sector):
@@ -51,7 +68,7 @@ def bekende_uids(sector):
 
 def uid_van(sector, slug):
     slug = re.sub(r"^\d+-", "", slug)
-    return f"{sector}:{ALIASSEN.get(slug, slug)}"
+    return f"{sector}:{indeling(sector)['aliassen'].get(slug, slug)}"
 
 
 def sectie(tekst, kop):
@@ -64,9 +81,27 @@ def bullets(blok):
     return [re.sub(r"^\s*-\s+", "", r).strip() for r in blok.splitlines() if re.match(r"^\s*-\s+", r)]
 
 
+def bullets_met_vervolg(blok):
+    """Opsommingstekens, waarbij een ingesprongen vervolgregel bij het vorige punt hoort."""
+    punten = []
+    for r in blok.splitlines():
+        if re.match(r"^\s*-\s+", r):
+            punten.append(re.sub(r"^\s*-\s+", "", r).strip())
+        elif punten and r.strip() and re.match(r"^\s+\S", r):
+            punten[-1] += " " + r.strip()
+    return punten
+
+
+def veld(tekst, naam):
+    m = re.search(rf"^\*\*{re.escape(naam)}\*\*:\s*(.+)$", tekst, re.M)
+    return m.group(1).strip() if m else None
+
+
 def lees_bron(kennisbank, bestand, sector):
     """Eén bronbestand uit de Kennisbank, zonder openbaarheid."""
     tekst = (pathlib.Path(kennisbank) / bestand).read_text(encoding="utf-8")
+    if indeling(sector)["vorm"] == "wiki":
+        return lees_wiki_bron(tekst, sector)
     titel = re.search(r"^# (.+)$", tekst, re.M).group(1).strip()
     jaar = re.search(r"\((\d{4})", titel)
     bronnen = re.search(r"\*\*Bronnen\*\*:\s*\n((?:\s*-.*\n?)+)", tekst)
@@ -94,6 +129,31 @@ def lees_bron(kennisbank, bestand, sector):
     }
 
 
+def lees_wiki_bron(tekst, sector):
+    """De notitievorm van energiearmoede. Het veld **Bestand** (lokale pdf-naam) wordt bewust niet gelezen."""
+    titel = re.sub(r"^Bron:\s*", "", re.search(r"^# (.+)$", tekst, re.M).group(1).strip())
+    jaar = re.search(r"\((\d{4})", titel) or re.search(r",\s*(\d{4})\)", titel)
+    apa = [r.strip() for r in sectie(tekst, "APA-referentie").splitlines() if r.strip()]
+    referentie = veld(tekst, "Referentie") or (apa[0] if apa else titel)
+    link = re.search(r"(https?://[^\s>)]+)", (veld(tekst, "DOI") or "") + " " + (veld(tekst, "URL") or ""))
+    soort = veld(tekst, "Type bron")
+    effecten = []
+    for slug in re.findall(r"\[\[(?:\.\./)?effecten/([a-z0-9-]+)\]\]", veld(tekst, "Relevant voor") or ""):
+        u = uid_van(sector, slug)
+        if u not in effecten:
+            effecten.append(u)
+    kop = re.search(r"^## (Kernpunten|Kernbevindingen[^\n]*)$", tekst, re.M)
+    return {
+        "titel": titel,
+        "jaar": int(jaar.group(1)) if jaar else None,
+        "referentie": referentie,
+        "url": link.group(1) if link else None,
+        "soort": soort.rstrip(".") if soort else None,
+        "effecten": effecten,
+        "kernpunten": bullets_met_vervolg(sectie(tekst, kop.group(1))) if kop else [],
+    }
+
+
 def bron_id(bestand):
     return "LIT-" + re.sub(r"^bron-", "", pathlib.Path(bestand).stem)
 
@@ -117,8 +177,10 @@ def openbaarheid_van(rij):
     return o, waarom, int(niveau) if niveau else None
 
 
-def bestanden_in(kennisbank):
-    return sorted(str(p.relative_to(kennisbank)) for p in pathlib.Path(kennisbank).glob("wetenschappelijk/**/*.md"))
+def bestanden_in(kennisbank, sector):
+    ind = indeling(sector)
+    alle = (str(p.relative_to(kennisbank)) for p in pathlib.Path(kennisbank).glob(ind["glob"]))
+    return sorted(b for b in alle if b not in ind["overslaan"])
 
 
 def bouw(sector, versie, kennisbank, rijen, vandaag):
@@ -126,7 +188,7 @@ def bouw(sector, versie, kennisbank, rijen, vandaag):
     per_bestand = {r["bestand"]: r for r in rijen}
     literatuur = []
     tellers = {"totaal": 0, "openbaar": 0, "alleenVerwijzing": 0, "nietOpenbaar": 0, "nietVastgelegd": 0}
-    for bestand in bestanden_in(kennisbank):
+    for bestand in bestanden_in(kennisbank, sector):
         if bestand not in per_bestand:
             raise ValueError(f"{bestand} staat niet in het csv: voeg een rij toe (leeg = niet-openbaar)")
         b = lees_bron(kennisbank, bestand, sector)
@@ -158,7 +220,7 @@ def bouw(sector, versie, kennisbank, rijen, vandaag):
             "sector": sector,
             "version": versie,
             "gegenereerdOp": vandaag,
-            "bron": "Kennisbank wiki/20-bronnen/wetenschappelijk + literatuur/literatuur-%s.csv" % sector,
+            "bron": "%s + literatuur/literatuur-%s.csv" % (indeling(sector)["bron"], sector),
             "regel": "Alleen een door een mens bevestigd 'openbaar' telt en heeft kernpunten; al het andere is niet-openbaar of alleen-verwijzing.",
             "tellers": tellers,
         },
@@ -176,7 +238,7 @@ def maak_csv(kennisbank, overzicht, pad, sector):
     with open(pad, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=CSV_VELDEN)
         w.writeheader()
-        for bestand in bestanden_in(kennisbank):
+        for bestand in bestanden_in(kennisbank, sector):
             voorstel, waarom = voorstellen.get(bestand, ("handmatig", "niet in het overzicht"))
             w.writerow({"bestand": bestand, "titel": lees_bron(kennisbank, bestand, sector)["titel"],
                         "voorstel": voorstel, "voorstel_waarom": waarom})
