@@ -1,0 +1,1589 @@
+{
+  "meta": {
+    "sector": "arbeidsparticipatie",
+    "version": "0.2",
+    "gegenereerdOp": "2026-12-01",
+    "bron": "Kennisbank wiki/20-bronnen/wetenschappelijk + literatuur/literatuur-arbeidsparticipatie.csv",
+    "regel": "Alleen een door een mens bevestigd 'openbaar' telt en heeft kernpunten; al het andere is niet-openbaar of alleen-verwijzing.",
+    "tellers": {
+      "totaal": 91,
+      "openbaar": 13,
+      "alleenVerwijzing": 0,
+      "nietOpenbaar": 78,
+      "nietVastgelegd": 78
+    }
+  },
+  "literatuur": [
+    {
+      "id": "LIT-aaronson-1998-sf-36-nl",
+      "titel": "Aaronson et al. (1998) — Nederlandse validatie SF-36",
+      "referentie": "Aaronson, N.K., Muller, M., Cohen, P.D.A., Essink-Bot, M.L., Fekkes, M., Sanderman, R., Sprangers, M.A.G., te Velde, A., Verrips, E. (1998). Translation, validation, and norming of the Dutch language version of the SF-36 Health Survey in community and chronic disease populations. *Journal of Clinical Epidemiology*, 51(11): 1055–1068.",
+      "jaar": 1998,
+      "url": "https://doi.org/10.1016/S0895-4356(98",
+      "soort": "Instrument",
+      "effecten": [
+        "arbeidsparticipatie:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-ager-strang-2008-integratiekader",
+      "titel": "Ager & Strang (2008) — Understanding integration: een conceptueel kader",
+      "referentie": "Ager, A., & Strang, A. (2008). Understanding integration: A conceptual framework. *Journal of Refugee Studies*, 21(2), 166–191.",
+      "jaar": 2008,
+      "url": "https://doi.org/10.1093/jrs/fen016",
+      "soort": "Concept (integratiekader, basis voor meetinstrument)",
+      "effecten": [
+        "arbeidsparticipatie:integratie-nieuwkomers"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-antonakis-2009-ei-kritiek",
+      "titel": "Antonakis et al. (2009) — Kritiek op Emotionele Intelligentie (EI)",
+      "referentie": "Antonakis, J., Ashkanasy, N. M., & Dasborough, M. T. (2009). Does leadership need emotional intelligence? *The Leadership Quarterly*, 20(2), 247–261.",
+      "jaar": 2009,
+      "url": "https://doi.org/10.1016/j.leaqua.2009.01.006",
+      "soort": "Kritiek (op EI- en deels zelfbewustzijn-meting/interventies)",
+      "effecten": [
+        "arbeidsparticipatie:zelfbewustzijn",
+        "arbeidsparticipatie:sociale-vaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-bai-2023-ncd-burden",
+      "titel": "Bai et al. (2023) — Mondiale ziektelast van niet-overdraagbare aandoeningen 1990–2019",
+      "referentie": "Bai, S., et al. (2023). Global, regional, and national burden of non-communicable diseases from 1990 to 2019: a systematic analysis of the Global Burden of Disease Study 2019. (zie originele referentie; gepubliceerd in tijdschrift gerelateerd aan GBD Collaborative.)",
+      "jaar": 2023,
+      "url": null,
+      "soort": "Samenhang",
+      "effecten": [
+        "arbeidsparticipatie:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-bleakley-chin-2004-taalvaardigheid-inkomen",
+      "titel": "Bleakley & Chin (2004) — Taalvaardigheid en inkomen (IV-goudstandaard)",
+      "referentie": "Bleakley, H., & Chin, A. (2004). Language skills and earnings: Evidence from childhood immigrants. *Review of Economics and Statistics*, 86(2), 481–496.",
+      "jaar": 2004,
+      "url": "https://doi.org/10.1162/003465304323031067",
+      "soort": "Samenhang (causale IV-schatting + mediator-decompositie)",
+      "effecten": [
+        "arbeidsparticipatie:taalvaardigheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-boevink-2017-nel",
+      "titel": "Boevink et al. (2017) — Netherlands Empowerment List (NEL)",
+      "referentie": "Boevink, W., Kroon, H., Delespaul, P., & Van Os, J. (2017). Empowerment according to persons with severe mental illness: Development of the Netherlands Empowerment List and its psychometric properties. *Open Journal of Psychiatry*, 7, 18–30.",
+      "jaar": 2017,
+      "url": "https://doi.org/10.4236/ojpsych.2017.71002",
+      "soort": "Instrument (gevalideerde Nederlandstalige vragenlijst)",
+      "effecten": [
+        "arbeidsparticipatie:zelf-effectiviteit-empowerment"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-bonanno-2004-resilience",
+      "titel": "Bonanno (2004) — Verlies, trauma en menselijke veerkracht",
+      "referentie": "Bonanno, G. A. (2004). Loss, trauma, and human resilience: Have we underestimated the human capacity to thrive after extremely aversive events? *American Psychologist*, 59(1), 20–28.",
+      "jaar": 2004,
+      "url": "https://doi.org/10.1037/0003-066X.59.1.20",
+      "soort": "Concept (theoretische herdefinitie veerkracht)",
+      "effecten": [
+        "arbeidsparticipatie:veerkracht"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-boyle-2009-purpose-mortality",
+      "titel": "Boyle et al. (2009) — Doel in het leven en mortaliteit bij ouderen",
+      "referentie": "Boyle, P. A., Barnes, L. L., Buchman, A. S., & Bennett, D. A. (2009). Purpose in life is associated with mortality among community-dwelling older persons. *Psychosomatic Medicine*, 71(5), 574–579.",
+      "jaar": 2009,
+      "url": "https://doi.org/10.1097/PSY.0b013e3181a5a7c0",
+      "soort": "Samenhang (cohortstudie zingeving → mortaliteit)",
+      "effecten": [
+        "arbeidsparticipatie:zingeving"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-butschek-walter-2014-almp-migranten-meta-analyse",
+      "titel": "Butschek & Walter (2014) — Welke arbeidsmarktprogramma's werken voor migranten in Europa? Meta-analyse",
+      "referentie": "Butschek, S., & Walter, T. (2014). What active labour market programmes work for immigrants in Europe? A meta-analysis of the evaluation literature. *IZA Journal of Migration*, 3(1), 48.",
+      "jaar": 2014,
+      "url": "https://doi.org/10.1186/s40176-014-0023-6",
+      "soort": "Samenhang (soort activiteit → werk; meta-analyse)",
+      "effecten": [
+        "arbeidsparticipatie:participatieladder",
+        "arbeidsparticipatie:integratie-nieuwkomers"
+      ],
+      "bewijsniveau": 4,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 op de gepubliceerde versie (Crossref + OpenAlex, 2026-12-01) | bewijsniveau: meta-analyse",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-01"
+      },
+      "kernpunten": [
+        "Van de vier soorten programma's is alleen loonsubsidie met vertrouwen effectief voor werk van migranten.",
+        "Training, sollicitatiehulp en gesubsidieerd overheidswerk laten geen eenduidig effect zien.",
+        "De analyse bundelt 93 effectschattingen uit 33 studies in Europa."
+      ]
+    },
+    {
+      "id": "LIT-campbell-sills-stein-2007-cd-risc-10",
+      "titel": "Campbell-Sills & Stein (2007) — CD-RISC-10 (korte versie)",
+      "referentie": "Campbell-Sills, L., & Stein, M. B. (2007). Psychometric analysis and refinement of the Connor-Davidson Resilience Scale (CD-RISC): Validation of a 10-item measure of resilience. *Journal of Traumatic Stress*, 20(6), 1019–1028.",
+      "jaar": 2007,
+      "url": "https://doi.org/10.1002/jts.20271",
+      "soort": "Instrument (verkorte zelfrapportagevragenlijst veerkracht)",
+      "effecten": [
+        "arbeidsparticipatie:veerkracht"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-carlier-2018-re-integratie-psychische-klachten",
+      "titel": "Carlier, Schuring & Burdorf (2018) — Interdisciplinair re-integratieprogramma bij werklozen met psychische klachten (Nederland)",
+      "referentie": "Carlier, B.E., Schuring, M., & Burdorf, A. (2018). Influence of an Interdisciplinary Re-employment Programme Among Unemployed Persons with Mental Health Problems on Health, Social Participation and Paid Employment. *Journal of Occupational Rehabilitation*, 28(1), 147-157.",
+      "jaar": 2018,
+      "url": "https://doi.org/10.1007/s10926-017-9704-3",
+      "soort": "Samenhang (re-integratieprogramma → werk en gezondheid)",
+      "effecten": [
+        "arbeidsparticipatie:participatieladder",
+        "arbeidsparticipatie:mentale-gezondheid",
+        "arbeidsparticipatie:fysieke-gezondheid"
+      ],
+      "bewijsniveau": 2,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 op de gepubliceerde versie (Crossref + OpenAlex, 2026-12-01) | bewijsniveau: longitudinaal, vergelijkend",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-01"
+      },
+      "kernpunten": [
+        "Het interdisciplinaire programma had geen aantoonbaar positief effect op het vinden van werk of op fysieke of mentale gezondheid.",
+        "Na twee jaar werkte 10% van de deelnemers voltijd, tegenover 4% in de gebruikelijke programma's; dat verschil was niet significant.",
+        "De studie onderzocht ook of betaald werk zelf samengaat met betere ervaren gezondheid."
+      ]
+    },
+    {
+      "id": "LIT-cefr-2001-2020-meetinstrument",
+      "titel": "CEFR — Common European Framework of Reference for Languages (CoE 2001/2020)",
+      "referentie": "Council of Europe (2001). *Common European Framework of Reference for Languages: Learning, teaching, assessment*. Cambridge University Press.",
+      "jaar": null,
+      "url": null,
+      "soort": "Meetinstrument (taalniveau-indeling)",
+      "effecten": [
+        "arbeidsparticipatie:taalvaardigheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-cfpb-2015-financial-well-being-scale",
+      "titel": "CFPB (2015/2017) — Financial Well-Being Scale",
+      "referentie": "Consumer Financial Protection Bureau (2017). *Financial Well-Being Scale: Scale development technical report*. Washington, DC: CFPB. (oorspronkelijke scale 2015)",
+      "jaar": 2015,
+      "url": "https://www.consumerfinance.gov/data-research/research-reports/financial-well-being-scale/",
+      "soort": "Meetinstrument",
+      "effecten": [
+        "arbeidsparticipatie:financiele-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-connor-davidson-2003-cd-risc",
+      "titel": "Connor & Davidson (2003) — CD-RISC (Connor-Davidson Resilience Scale)",
+      "referentie": "Connor, K. M., & Davidson, J. R. T. (2003). Development of a new resilience scale: The Connor-Davidson Resilience Scale (CD-RISC). *Depression and Anxiety*, 18(2), 76–82.",
+      "jaar": 2003,
+      "url": "https://doi.org/10.1002/da.10113",
+      "soort": "Instrument (gevalideerde zelfrapportagevragenlijst veerkracht)",
+      "effecten": [
+        "arbeidsparticipatie:veerkracht"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-de-jong-gierveld-2006-eenzaamheidsschaal",
+      "titel": "De Jong Gierveld & Van Tilburg (2006) — 6-item eenzaamheidsschaal",
+      "referentie": "De Jong Gierveld, J., & Van Tilburg, T. (2006). A 6-item scale for overall, emotional, and social loneliness: Confirmatory tests on survey data. *Research on Aging*, 28(5), 582–598.",
+      "jaar": 2006,
+      "url": "https://journals.sagepub.com/doi/10.1177/0164027506289723",
+      "soort": "Instrument (gevalideerd meetinstrument voor eenzaamheid).",
+      "effecten": [
+        "arbeidsparticipatie:sociale-contacten"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-deci-ryan-2000-sdt",
+      "titel": "Deci & Ryan (2000) — Self-Determination Theory (SDT)",
+      "referentie": "Deci, E. L., & Ryan, R. M. (2000). The \"what\" and \"why\" of goal pursuits: Human needs and the self-determination of behavior. *Psychological Inquiry*, 11(4), 227–268.",
+      "jaar": 2000,
+      "url": "https://doi.org/10.1207/S15327965PLI1104_01",
+      "soort": "Concept (theoretisch kader)",
+      "effecten": [
+        "arbeidsparticipatie:persoonlijke-ontwikkeling"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-demes-geeraert-2014-baos-bsas",
+      "titel": "Demes & Geeraert (2014) — BAOS & BSAS (acculturatie-meetinstrument)",
+      "referentie": "Demes, K. A., & Geeraert, N. (2014). Measures matter: Scales for adaptation, cultural distance, and acculturation orientation revisited. *Journal of Cross-Cultural Psychology*, 45(1), 91–109.",
+      "jaar": 2014,
+      "url": "https://doi.org/10.1177/0022022113487590",
+      "soort": "Meetinstrument (acculturatie/aanpassing)",
+      "effecten": [
+        "arbeidsparticipatie:integratie-nieuwkomers"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-dengler-2019-almp-kwaliteit-werk",
+      "titel": "Dengler (2019) — Arbeidsmarktprogramma's en de kwaliteit van werk van bijstandsontvangers (Duitsland)",
+      "referentie": "Dengler, K. (2019). Effectiveness of Active Labour Market Programmes on the Job Quality of Welfare Recipients in Germany. *Journal of Social Policy*, 48(4), 807-838.",
+      "jaar": 2019,
+      "url": "https://doi.org/10.1017/s0047279419000114",
+      "soort": "Samenhang (soort activiteit → werk en kwaliteit van werk)",
+      "effecten": [
+        "arbeidsparticipatie:participatieladder",
+        "arbeidsparticipatie:werkgeluk"
+      ],
+      "bewijsniveau": 2,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 op de gepubliceerde versie (Crossref + OpenAlex, 2026-12-01) | bewijsniveau: registerdata, matching",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-01"
+      },
+      "kernpunten": [
+        "Deelname aan een programma verhoogt de kans op werk.",
+        "Deelname verhoogt voor sommige aspecten ook de kans op werk van goede kwaliteit.",
+        "Bijscholing is in het bijzonder effectief voor de kwaliteit van werk van vrouwen in West-Duitsland."
+      ]
+    },
+    {
+      "id": "LIT-digcomp-2-2-vuorikari-2022",
+      "titel": "Vuorikari, Kluzer & Punie (2022) — DigComp 2.2 (EU-competentiekader)",
+      "referentie": "Vuorikari, R., Kluzer, S., & Punie, Y. (2022). DigComp 2.2: The Digital Competence Framework for Citizens. EUR 31006 EN. Publications Office of the European Union, Luxembourg. ISBN 978-92-76-48882-8.",
+      "jaar": 2022,
+      "url": "https://doi.org/10.2760/115376",
+      "soort": "Meetinstrument (EU-standaard)",
+      "effecten": [
+        "arbeidsparticipatie:digitale-vaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-drago-2011-self-esteem-inkomen",
+      "titel": "Drago (2011) — Zelfvertrouwen en inkomen (loon-pad)",
+      "referentie": "Drago, F. (2011). Self-esteem and earnings. *Journal of Economic Psychology* / *Labour Economics*, 18(4), 523–531. (gepubliceerde versie)",
+      "jaar": 2011,
+      "url": "https://doi.org/10.1016/j.labeco.2010.12.001",
+      "soort": "Monetarisering (loon-pad)",
+      "effecten": [
+        "arbeidsparticipatie:zelfvertrouwen"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-dustmann-fabbri-2003-taalvaardigheid-arbeidsmarkt-uk",
+      "titel": "Dustmann & Fabbri (2003) — Taalvaardigheid en arbeidsmarkt van immigranten (VK)",
+      "referentie": "Dustmann, C., & Fabbri, F. (2003). Language proficiency and labour market performance of immigrants in the UK. *Economic Journal*, 113(489), 695–717.",
+      "jaar": 2003,
+      "url": "https://doi.org/10.1111/1468-0297.t01-1-00151",
+      "soort": "Samenhang (causale effectgrootte, benchmark)",
+      "effecten": [
+        "arbeidsparticipatie:taalvaardigheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-evans-2022-werkprogrammas-psychische-klachten",
+      "titel": "Evans e.a. (2022) — Werkprogramma's en veelvoorkomende psychische klachten: systematische review",
+      "referentie": "Evans, L., Lund, C., Massazza, A., Weir, H., & Fuhr, D.C. (2022). The impact of employment programs on common mental disorders: A systematic review. *International Journal of Social Psychiatry*, 68(7), 1315-1323.",
+      "jaar": 2022,
+      "url": "https://doi.org/10.1177/00207640221104684",
+      "soort": "Samenhang (werk en werkprogramma's → mentale gezondheid; review)",
+      "effecten": [
+        "arbeidsparticipatie:participatieladder",
+        "arbeidsparticipatie:mentale-gezondheid"
+      ],
+      "bewijsniveau": 3,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 op de gepubliceerde versie (Crossref + OpenAlex, 2026-12-01) | bewijsniveau: systematische review",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-01"
+      },
+      "kernpunten": [
+        "Werkprogramma's kunnen psychische klachten verminderen, onder meer via minder armoede.",
+        "De uitkomsten zijn gemengd: twee studies positief, twee zonder effect, één gemengd.",
+        "De studies zijn sterk verschillend; de kwaliteit is overwegend goed, met zorgen over interne validiteit."
+      ]
+    },
+    {
+      "id": "LIT-falck-2016-returns-to-ict-skills",
+      "titel": "Falck, Heimisch & Wiederhold (2016) — Returns to ICT skills",
+      "referentie": "Falck, O., Heimisch, A., & Wiederhold, S. (2016). Returns to ICT skills. OECD Education Working Paper No. 134. Paris: OECD Publishing.",
+      "jaar": 2016,
+      "url": "https://doi.org/10.1787/5jlzfl2p5rzq-en",
+      "soort": "Samenhang (causaal, IV)",
+      "effecten": [
+        "arbeidsparticipatie:digitale-vaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-faragher-2005-werktevredenheid-gezondheid",
+      "titel": "Faragher, Cass & Cooper (2005) — Werktevredenheid en gezondheid (meta-analyse)",
+      "referentie": "Faragher, E. B., Cass, M., & Cooper, C. L. (2005). The relationship between job satisfaction and health: a meta-analysis. *Occupational and Environmental Medicine*, 62(2): 105–112.",
+      "jaar": 2005,
+      "url": "https://doi.org/10.1136/oem.2002.006734",
+      "soort": "Samenhang (werktevredenheid → gezondheid)",
+      "effecten": [
+        "arbeidsparticipatie:werkgeluk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-fassaert-2014-zrm-nl",
+      "titel": "Fassaert et al. (2014) — Psychometrische eigenschappen van de Nederlandse Zelfredzaamheidsmatrix (SSM-D / ZRM)",
+      "referentie": "Fassaert, T., Lauriks, S., van de Weerd, S., Theunissen, J., Kikkert, M., Dekker, J., Buster, M., & de Wit, M. (2014). Psychometric Properties of the Dutch Version of the Self-Sufficiency Matrix (SSM-D). *Community Mental Health Journal*, 50(5), 583–590.",
+      "jaar": 2014,
+      "url": "https://doi.org/10.1007/s10597-013-9683-6",
+      "soort": "Instrument (Nederlandstalige validatie zelfredzaamheidsmatrix)",
+      "effecten": [
+        "arbeidsparticipatie:dagelijks-functioneren"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-fernandez-valera-2020-psychologisch-kapitaal-jongeren",
+      "titel": "Fernández-Valera e.a. (2020) — Psychologisch kapitaal en zoeken naar werk bij werkloze jongeren (Spanje)",
+      "referentie": "Fernández-Valera, M.M., Meseguer de Pedro, M., De Cuyper, N., García-Izquierdo, M., & Soler Sanchez, M.I. (2020). Explaining Job Search Behavior in Unemployed Youngsters Beyond Perceived Employability: The Role of Psychological Capital. *Frontiers in Psychology*, 11, 1698.",
+      "jaar": 2020,
+      "url": "https://doi.org/10.3389/fpsyg.2020.01698",
+      "soort": "Samenhang (veerkracht/psychologisch kapitaal → zoeken naar werk)",
+      "effecten": [
+        "arbeidsparticipatie:participatieladder",
+        "arbeidsparticipatie:veerkracht",
+        "arbeidsparticipatie:zelf-effectiviteit-empowerment"
+      ],
+      "bewijsniveau": 2,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 op de gepubliceerde versie (Crossref + OpenAlex, 2026-12-01) | bewijsniveau: observationeel",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-01"
+      },
+      "kernpunten": [
+        "Jongeren met meer psychologisch kapitaal ervaren meer controle over hun zoeken naar werk.",
+        "Die ervaren controle hangt direct samen met de intentie om te zoeken.",
+        "De ervaren kans op werk (employability) blijkt geen voorspeller van zoekgedrag; psychologisch kapitaal wel."
+      ]
+    },
+    {
+      "id": "LIT-frederick-vanderweele-2019-ips-meta-analyse",
+      "titel": "Frederick & VanderWeele (2019) — Supported employment (IPS): meta-analyse van RCT's",
+      "referentie": "Frederick, D.E., & VanderWeele, T.J. (2019). Supported employment: Meta-analysis and review of randomized controlled trials of individual placement and support. *PLOS ONE*, 14(2), e0212208.",
+      "jaar": 2019,
+      "url": "https://doi.org/10.1371/journal.pone.0212208",
+      "soort": "Samenhang (begeleiding op de werkvloer → betaald werk; meta-analyse van RCT's)",
+      "effecten": [
+        "arbeidsparticipatie:participatieladder",
+        "arbeidsparticipatie:mentale-gezondheid"
+      ],
+      "bewijsniveau": 4,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 op de gepubliceerde versie (Crossref + OpenAlex, 2026-12-01) | bewijsniveau: meta-analyse van RCT's",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-01"
+      },
+      "kernpunten": [
+        "Deelnemers aan IPS vinden vaker betaald werk dan bij gebruikelijke zorg (relatief risico 1,63; 95%-BI 1,46–1,82).",
+        "Ze houden het werk langer vast en verdienen meer (effectgroottes rond 0,5).",
+        "Op kwaliteit van leven, algemeen functioneren en mentale gezondheid is geen effect aangetoond: de betrouwbaarheidsintervallen bevatten nul."
+      ]
+    },
+    {
+      "id": "LIT-geuns-2011-schuldhulpverlening-loont",
+      "titel": "Geuns, Jungmann & Kruis (2011) — Schuldhulpverlening loont!",
+      "referentie": "Geuns, R. van, Jungmann, N., & Kruis, G. (2011, update 2014). *Schuldhulpverlening loont! Een onderzoek naar de kosten en baten van schuldhulpverlening*. Amsterdam/Utrecht: Regioplan / Hogeschool Utrecht.",
+      "jaar": 2011,
+      "url": "https://www.regioplan.nl/wp-content/uploads/data/file/rapporten-2100-2199/2120-Schuldhulpverlening-loont_een-onderzoek-naar-de-kosten-en-baten-van-schuldhulpverlening.pdf",
+      "soort": "Monetarisering (NL-anker)",
+      "effecten": [
+        "arbeidsparticipatie:financiele-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-gse-schwarzer-jerusalem-1995",
+      "titel": "Schwarzer & Jerusalem (1995) — General Self-Efficacy Scale (NL-versie Teeuw 1994)",
+      "referentie": "Schwarzer, R., & Jerusalem, M. (1995). Generalized Self-Efficacy scale. In J. Weinman, S. Wright, & M. Johnston (red.), *Measures in health psychology: A user's portfolio* (pp. 35–37). NFER-NELSON.",
+      "jaar": 1995,
+      "url": "http://userpage.fu-berlin.de/~health/dutch.htm",
+      "soort": "Meetinstrument",
+      "effecten": [
+        "arbeidsparticipatie:zelf-effectiviteit-empowerment"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-harter-2002-engagement-business-outcomes",
+      "titel": "Harter, Schmidt & Hayes (2002) — Bevlogenheid en bedrijfsuitkomsten",
+      "referentie": "Harter, J. K., Schmidt, F. L., & Hayes, T. L. (2002). Business-unit-level relationship between employee satisfaction, employee engagement, and business outcomes: A meta-analysis. *Journal of Applied Psychology*, 87(2): 268–279.",
+      "jaar": 2002,
+      "url": "https://doi.org/10.1037/0021-9010.87.2.268",
+      "soort": "Samenhang / Monetarisering (effectgroottes organisationele uitkomsten)",
+      "effecten": [
+        "arbeidsparticipatie:werkgeluk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-heatherton-1991-fagerstrom",
+      "titel": "Heatherton et al. (1991) — Fagerström Test for Nicotine Dependence (FTND)",
+      "referentie": "Heatherton, T. F., Kozlowski, L. T., Frecker, R. C., & Fagerström, K.-O. (1991). The Fagerström Test for Nicotine Dependence: A revision of the Fagerström Tolerance Questionnaire. *British Journal of Addiction*, 86(9), 1119–1127.",
+      "jaar": 1991,
+      "url": "https://doi.org/10.1111/j.1360-0443.1991.tb01879.x",
+      "soort": "Instrument (screeningvragenlijst nicotineafhankelijkheid)",
+      "effecten": [
+        "arbeidsparticipatie:gezonde-leefstijl"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-heckman-kautz-2012-soft-skills",
+      "titel": "Heckman & Kautz (2012) — Hard evidence on soft skills",
+      "referentie": "Heckman, J. J., & Kautz, T. (2012). Hard evidence on soft skills. *Labour Economics*, 19(4), 451–464.",
+      "jaar": 2012,
+      "url": "https://doi.org/10.1016/j.labeco.2012.05.014",
+      "soort": "Samenhang / Monetarisering (causale en economische onderbouwing soft skills → arbeidsmarkt- en gezondheidsuitkomsten).",
+      "effecten": [
+        "arbeidsparticipatie:sociale-vaardigheden",
+        "arbeidsparticipatie:arbeidsvaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-helliwell-putnam-2004-sociaal-kapitaal-welzijn",
+      "titel": "Helliwell & Putnam (2004) — De sociale context van welzijn",
+      "referentie": "Helliwell, J. F., & Putnam, R. D. (2004). The social context of well-being. *Philosophical Transactions of the Royal Society B*, 359(1449), 1435–1446.",
+      "jaar": 2004,
+      "url": "https://doi.org/10.1098/rstb.2004.1522",
+      "soort": "Samenhang (sociaal kapitaal → subjectief welzijn/gezondheid)",
+      "effecten": [
+        "arbeidsparticipatie:sociale-cohesie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-hill-turiano-2014-purpose-mortality",
+      "titel": "Hill & Turiano (2014) — Doel in het leven en mortaliteit over de levensloop",
+      "referentie": "Hill, P. L., & Turiano, N. A. (2014). Purpose in life as a predictor of mortality across adulthood. *Psychological Science*, 25(7), 1482–1486.",
+      "jaar": 2014,
+      "url": "https://doi.org/10.1177/0956797614531799",
+      "soort": "Samenhang (cohortstudie zingeving → mortaliteit, alle leeftijden)",
+      "effecten": [
+        "arbeidsparticipatie:zingeving"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-holmas-2021-ips-noorwegen",
+      "titel": "Holmås, Monstad & Reme (2021) — IPS en regulier werk: RCT met registerdata (Noorwegen)",
+      "referentie": "Holmås, T.H., Monstad, K., & Reme, S.E. (2021). Regular employment for people with mental illness – An evaluation of the individual placement and support programme. *Social Science &amp; Medicine*, 270, 113691.",
+      "jaar": 2021,
+      "url": "https://doi.org/10.1016/j.socscimed.2021.113691",
+      "soort": "Samenhang (begeleiding op de werkvloer → regulier werk; RCT)",
+      "effecten": [
+        "arbeidsparticipatie:participatieladder",
+        "arbeidsparticipatie:mentale-gezondheid"
+      ],
+      "bewijsniveau": 4,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 op de gepubliceerde versie (Crossref + OpenAlex, 2026-12-01) | bewijsniveau: RCT met registerdata",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-01"
+      },
+      "kernpunten": [
+        "IPS verhoogt de kans op regulier werk gedurende een opvolging van 43 maanden.",
+        "Het effect is het grootst bij jongere deelnemers met een lage opleiding.",
+        "IPS is kosteneffectief ten opzichte van gebruikelijke zorg."
+      ]
+    },
+    {
+      "id": "LIT-holt-lunstad-2015-loneliness-mortality",
+      "titel": "Holt-Lunstad et al. (2015) — Eenzaamheid en sociaal isolement als sterfterisico",
+      "referentie": "Holt-Lunstad, J., Smith, T. B., Baker, M., Harris, T., & Stephenson, D. (2015). Loneliness and social isolation as risk factors for mortality: A meta-analytic review. *Perspectives on Psychological Science*, 10(2), 227–237.",
+      "jaar": 2015,
+      "url": "https://journals.sagepub.com/doi/10.1177/1745691614568352",
+      "soort": "Samenhang (kwantitatieve causale onderbouwing) en monetariseringsbasis.",
+      "effecten": [
+        "arbeidsparticipatie:sociale-contacten"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-home-office-2019-indicators-of-integration",
+      "titel": "UK Home Office (2019) — Indicators of Integration framework (3e editie)",
+      "referentie": "Ndofor-Tah, C., Strang, A., Phillimore, J., Morrice, L., Michael, L., Wood, P., & Simmons, J. (2019). *Home Office Indicators of Integration framework 2019* (3rd ed.). London: UK Home Office.",
+      "jaar": 2019,
+      "url": null,
+      "soort": "Meetinstrument/indicatorenkader",
+      "effecten": [
+        "arbeidsparticipatie:integratie-nieuwkomers"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-house-1988-social-relationships-health",
+      "titel": "House, Landis & Umberson (1988) — Sociale relaties en gezondheid",
+      "referentie": "House, J. S., Landis, K. R., & Umberson, D. (1988). Social relationships and health. *Science*, 241(4865), 540–545.",
+      "jaar": 1988,
+      "url": "https://www.science.org/doi/10.1126/science.3399889",
+      "soort": "Samenhang (causale onderbouwing sociale relaties → gezondheid/sterfte). Ook bruikbaar als conceptuele basis.",
+      "effecten": [
+        "arbeidsparticipatie:sociale-contacten"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-hu-2015-resilience-mental-health-meta",
+      "titel": "Hu, Zhang & Wang (2015) — Meta-analyse veerkracht en mentale gezondheid",
+      "referentie": "Hu, T., Zhang, D., & Wang, J. (2015). A meta-analysis of the trait resilience and mental health. *Personality and Individual Differences*, 76, 18–27.",
+      "jaar": 2015,
+      "url": "https://doi.org/10.1016/j.paid.2014.11.039",
+      "soort": "Samenhang (meta-analyse veerkracht → mentale gezondheid)",
+      "effecten": [
+        "arbeidsparticipatie:veerkracht"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-huber-2011-positieve-gezondheid",
+      "titel": "Huber et al. (2011) — Nieuwe definitie van gezondheid (Positieve Gezondheid)",
+      "referentie": "Huber, M., Knottnerus, J.A., Green, L., van der Horst, H., Jadad, A.R., Kromhout, D., Leonard, B., Lorig, K., Loureiro, M.I., van der Meer, J.W., Schnabel, P., Smith, R., van Weel, C., Smid, H. (2011). How should we define health? *BMJ*, 343: d4163.",
+      "jaar": 2011,
+      "url": "https://doi.org/10.1136/bmj.d4163",
+      "soort": "Concept",
+      "effecten": [
+        "arbeidsparticipatie:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-huber-2016-operationalisatie-positieve-gezondheid",
+      "titel": "Huber et al. (2016) — Operationalisatie van 'positieve gezondheid' (mixed methods)",
+      "referentie": "Huber, M., van Vliet, M., Giezenberg, M., Winkens, B., Heerkens, Y., Dagnelie, P. C., & Knottnerus, J. A. (2016). Towards a 'patient-centred' operationalisation of the new dynamic concept of health: a mixed methods study. *BMJ Open*, 6(1), e010091.",
+      "jaar": 2016,
+      "url": "https://doi.org/10.1136/bmjopen-2015-010091",
+      "soort": "Concept (operationalisatie gezondheidsbegrip)",
+      "effecten": [
+        "arbeidsparticipatie:mentale-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-idler-benyamini-1997-self-rated-health",
+      "titel": "Idler & Benyamini (1997) — Zelfgerapporteerde gezondheid voorspelt sterfte",
+      "referentie": "Idler, E.L., Benyamini, Y. (1997). Self-rated health and mortality: a review of twenty-seven community studies. *Journal of Health and Social Behavior*, 38(1): 21–37.",
+      "jaar": 1997,
+      "url": "https://doi.org/10.2307/2955359",
+      "soort": "Samenhang, Instrument",
+      "effecten": [
+        "arbeidsparticipatie:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-iss-van-deursen-2016-internet-skills-scale",
+      "titel": "Van Deursen, Helsper & Eynon (2016) — Internet Skills Scale (ISS)",
+      "referentie": "Van Deursen, A. J. A. M., Helsper, E. J., & Eynon, R. (2016). Development and validation of the Internet Skills Scale (ISS). *Information, Communication & Society*, 19(6): 804–823.",
+      "jaar": 2016,
+      "url": "https://doi.org/10.1080/1369118X.2015.1078834",
+      "soort": "Meetinstrument",
+      "effecten": [
+        "arbeidsparticipatie:digitale-vaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-judge-2001-satisfaction-performance",
+      "titel": "Judge et al. (2001) — Job satisfaction en job performance: kwalitatieve en kwantitatieve review",
+      "referentie": "Judge, T.A., Thoresen, C.J., Bono, J.E. & Patton, G.K. (2001). The job satisfaction–job performance relationship: A qualitative and quantitative review. *Psychological Bulletin*, 127(3): 376–407.",
+      "jaar": 2001,
+      "url": "https://doi.apa.org/doi/10.1037/0033-2909.127.3.376",
+      "soort": "Samenhang + Monetarisering (effectgrootte productiviteit)",
+      "effecten": [
+        "arbeidsparticipatie:werkgeluk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-kanas-kosyakova-2023-taalcursussen-vluchtelingen",
+      "titel": "Kanas & Kosyakova (2023) — Meer lokale taalcursussen, snellere arbeidsintegratie van vluchtelingen (Duitsland)",
+      "referentie": "Kanas, A., & Kosyakova, Y. (2023). Greater local supply of language courses improves refugees’ labor market integration. *European Societies*, 25(1), 1-36.",
+      "jaar": 2023,
+      "url": "https://doi.org/10.1080/14616696.2022.2096915",
+      "soort": "Samenhang (taalvaardigheid → werk; natuurlijk experiment)",
+      "effecten": [
+        "arbeidsparticipatie:participatieladder",
+        "arbeidsparticipatie:taalvaardigheid",
+        "arbeidsparticipatie:integratie-nieuwkomers"
+      ],
+      "bewijsniveau": 2,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 op de gepubliceerde versie (Crossref + OpenAlex, 2026-12-01) | bewijsniveau: natuurlijk experiment",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-01"
+      },
+      "kernpunten": [
+        "Meer lokaal aanbod van taalcursussen versnelt het leren van de taal en het halen van een taalcertificaat.",
+        "Daardoor komen vluchtelingen sneller aan het werk.",
+        "Beperkte toegang tot cursussen vertraagt de integratie van pas aangekomen migranten."
+      ]
+    },
+    {
+      "id": "LIT-kanfer-2001-job-search-meta",
+      "titel": "Kanfer, Wanberg & Kantrowitz (2001) — Job search, persoonlijkheid en werkuitkomsten (meta-analyse)",
+      "referentie": "Kanfer, R., Wanberg, C. R., & Kantrowitz, T. M. (2001). Job search and employment: A personality–motivational analysis and meta-analytic review. *Journal of Applied Psychology*, 86(5), 837–855.",
+      "jaar": 2001,
+      "url": "https://doi.org/10.1037/0021-9010.86.5.837",
+      "soort": "Samenhang",
+      "effecten": [
+        "arbeidsparticipatie:zelf-effectiviteit-empowerment"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-katz-1963-adl-index",
+      "titel": "Katz et al. (1963) — ADL-index (Activities of Daily Living)",
+      "referentie": "Katz, S., Ford, A. B., Moskowitz, R. W., Jackson, B. A., & Jaffe, M. W. (1963). Studies of illness in the aged. The index of ADL: A standardized measure of biological and psychosocial function. *JAMA*, 185(12), 914–919.",
+      "jaar": 1963,
+      "url": "https://doi.org/10.1001/jama.1963.03060120024016",
+      "soort": "Instrument (functionele assessmentschaal voor basale ADL)",
+      "effecten": [
+        "arbeidsparticipatie:dagelijks-functioneren"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-keyes-2002-mental-health-continuum",
+      "titel": "Keyes (2002) — The Mental Health Continuum: van languishing naar flourishing",
+      "referentie": "Keyes, C. L. M. (2002). The mental health continuum: From languishing to flourishing in life. *Journal of Health and Social Behavior*, 43(2), 207–222.",
+      "jaar": 2002,
+      "url": "https://doi.org/10.2307/3090197",
+      "soort": "Concept + Samenhang (operationalisatie mentale gezondheid; doorwerking op verzuim)",
+      "effecten": [
+        "arbeidsparticipatie:mentale-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-lamers-2011-mhc-sf",
+      "titel": "Lamers et al. (2011) — Psychometrische eigenschappen van de MHC-SF (NL-validatie)",
+      "referentie": "Lamers, S. M. A., Westerhof, G. J., Bohlmeijer, E. T., ten Klooster, P. M., & Keyes, C. L. M. (2011). Evaluating the psychometric properties of the Mental Health Continuum-Short Form (MHC-SF). *Journal of Clinical Psychology*, 67(1), 99–110.",
+      "jaar": 2011,
+      "url": "https://doi.org/10.1002/jclp.20741",
+      "soort": "Instrument (meetinstrument mentale gezondheid)",
+      "effecten": [
+        "arbeidsparticipatie:mentale-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-lancee-2012-2016-bridging-social-capital",
+      "titel": "Lancee (2012/2016) — Bridging social capital en arbeidsmarktsucces van migranten (NL)",
+      "referentie": "Lancee, B. (2012). *Immigrant Performance in the Labour Market: Bonding and Bridging Social Capital*. Amsterdam: Amsterdam University Press.",
+      "jaar": 2012,
+      "url": "https://doi.org/10.1177/1468796815581426",
+      "soort": "Samenhang (causale onderbouwing sociale-contacten-component)",
+      "effecten": [
+        "arbeidsparticipatie:integratie-nieuwkomers"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-lang-2022-taaltraining-werk",
+      "titel": "Lang (2022) — Werkeffecten van taaltraining voor werkloze migranten (Duitsland)",
+      "referentie": "Lang, J. (2022). Employment effects of language training for unemployed immigrants. *Journal of Population Economics*, 35(2), 719-754.",
+      "jaar": 2022,
+      "url": "https://doi.org/10.1007/s00148-021-00832-7",
+      "soort": "Samenhang (taalvaardigheid → werk; instrumentele variabele)",
+      "effecten": [
+        "arbeidsparticipatie:participatieladder",
+        "arbeidsparticipatie:taalvaardigheid",
+        "arbeidsparticipatie:integratie-nieuwkomers"
+      ],
+      "bewijsniveau": 2,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 op de gepubliceerde versie (Crossref + OpenAlex, 2026-12-01) | bewijsniveau: instrumentele variabele",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-01"
+      },
+      "kernpunten": [
+        "Twee jaar na de start ligt de kans op werk van deelnemers ruim 9 procentpunt hoger door de taaltraining.",
+        "Beheersing van de taal van het gastland is een belangrijke factor voor integratie op de arbeidsmarkt.",
+        "De schatting gebruikt verschillen in lokale trainingsintensiteit om toeval van keuze uit te sluiten."
+      ]
+    },
+    {
+      "id": "LIT-lawton-brody-1969-iadl",
+      "titel": "Lawton & Brody (1969) — IADL-schaal (Instrumental Activities of Daily Living)",
+      "referentie": "Lawton, M. P., & Brody, E. M. (1969). Assessment of older people: Self-maintaining and instrumental activities of daily living. *The Gerontologist*, 9(3), 179–186.",
+      "jaar": 1969,
+      "url": "https://doi.org/10.1093/geront/9.3_Part_1.179",
+      "soort": "Instrument (assessmentschaal voor instrumentele ADL)",
+      "effecten": [
+        "arbeidsparticipatie:dagelijks-functioneren"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-li-2018-lifestyle-life-expectancy",
+      "titel": "Li et al. (2018) — Gezonde leefstijl en levensverwachting",
+      "referentie": "Li, Y., Pan, A., Wang, D. D., Liu, X., Dhana, K., Franco, O. H., Kaptoge, S., Di Angelantonio, E., Stampfer, M., Willett, W. C., & Hu, F. B. (2018). Impact of healthy lifestyle factors on life expectancies in the US population. *Circulation*, 138(4), 345–355.",
+      "jaar": 2018,
+      "url": "https://doi.org/10.1161/CIRCULATIONAHA.117.032047",
+      "soort": "Samenhang (cohortstudie leefstijl → levensverwachting/mortaliteit)",
+      "effecten": [
+        "arbeidsparticipatie:gezonde-leefstijl"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-liu-2014-job-search-interventies",
+      "titel": "Liu, Huang & Wang (2014) — Effectiviteit van job-search-interventies (meta-analyse)",
+      "referentie": "Liu, S., Huang, J. L., & Wang, M. (2014). Effectiveness of job search interventions: A meta-analytic review. *Psychological Bulletin*, 140(4), 1009–1041.",
+      "jaar": 2014,
+      "url": "https://doi.org/10.1037/a0035923",
+      "soort": "Samenhang / Monetarisering (uitstroom-pad)",
+      "effecten": [
+        "arbeidsparticipatie:zelf-effectiviteit-empowerment"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-loef-walach-2012-lifestyle-mortality",
+      "titel": "Loef & Walach (2012) — Gecombineerde gezonde leefstijl en mortaliteit",
+      "referentie": "Loef, M., & Walach, H. (2012). The combined effects of healthy lifestyle behaviors on all cause mortality: A systematic review and meta-analysis. *Preventive Medicine*, 55(3), 163–170.",
+      "jaar": 2012,
+      "url": "https://doi.org/10.1016/j.ypmed.2012.06.017",
+      "soort": "Samenhang (meta-analyse leefstijl → mortaliteit)",
+      "effecten": [
+        "arbeidsparticipatie:gezonde-leefstijl"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-marmot-1991-whitehall-ii",
+      "titel": "Marmot et al. (1991) — Whitehall II: sociale gradiënt in gezondheid en werk",
+      "referentie": "Marmot, M.G., Smith, G.D., Stansfeld, S., Patel, C., North, F., Head, J., White, I., Brunner, E. & Feeney, A. (1991). Health inequalities among British civil servants: the Whitehall II study. *The Lancet*, 337(8754): 1387–1393.",
+      "jaar": 1991,
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/014067369193068K",
+      "soort": "Samenhang (sociale gradiënt arbeid–gezondheid)",
+      "effecten": [
+        "arbeidsparticipatie:participatieladder"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-mcquaid-lindsay-2005-employability-concept",
+      "titel": "McQuaid & Lindsay (2005) — The concept of employability",
+      "referentie": "McQuaid, R. W., & Lindsay, C. (2005). The concept of employability. *Urban Studies*, 42(2), 197–219.",
+      "jaar": 2005,
+      "url": "https://doi.org/10.1080/0042098042000316100",
+      "soort": "Concept (theoretisch raamwerk) + Kritiek (op smalle, individuele opvattingen van employability).",
+      "effecten": [
+        "arbeidsparticipatie:arbeidsvaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-morici-2022-loopbaanbegeleiding-vluchtelingen",
+      "titel": "Morici e.a. (2022) — Loopbaanbegeleiding voor vluchtelingen en zelf-effectiviteit in werk en zoeken (Italië)",
+      "referentie": "Morici, R., Massaro, D., Brajda Bruno, F., & Boerchi, D. (2022). Increasing Refugees’ Work and Job Search Self-Efficacy Perceptions by Developing Career Adaptability. *Social Sciences*, 11(5), 197.",
+      "jaar": 2022,
+      "url": "https://doi.org/10.3390/socsci11050197",
+      "soort": "Samenhang (begeleiding → zelf-effectiviteit; voor/na)",
+      "effecten": [
+        "arbeidsparticipatie:participatieladder",
+        "arbeidsparticipatie:zelf-effectiviteit-empowerment",
+        "arbeidsparticipatie:integratie-nieuwkomers"
+      ],
+      "bewijsniveau": 2,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 op de gepubliceerde versie (Crossref + OpenAlex, 2026-12-01) | bewijsniveau: voor/na zonder controlegroep",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-01"
+      },
+      "kernpunten": [
+        "Na de loopbaanbegeleiding namen loopbaanaanpassing, zelf-effectiviteit in werk en zelf-effectiviteit in zoeken allemaal toe.",
+        "De toename in loopbaanaanpassing ging samen met de toename in zelf-effectiviteit.",
+        "De vragenlijst was beschikbaar in drie talen."
+      ]
+    },
+    {
+      "id": "LIT-nibud-2017-personeel-met-schulden",
+      "titel": "Nibud (Madern & Schonewille, 2017) — Personeel met schulden",
+      "referentie": "Madern, T., & Schonewille, J. (2017). *Personeel met schulden. Een onderzoek onder werkgevers en werknemers*. Utrecht: Nibud. (update 2022)",
+      "jaar": null,
+      "url": "https://www.nibud.nl/onderzoeksrapporten/personeel-met-schulden-2017/",
+      "soort": "Monetarisering (werkgeverskosten)",
+      "effecten": [
+        "arbeidsparticipatie:financiele-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-orth-2012-self-esteem-life-outcomes",
+      "titel": "Orth, Robins & Widaman (2012) — Zelfvertrouwen voorspelt levensloopuitkomsten",
+      "referentie": "Orth, U., Robins, R. W., & Widaman, K. F. (2012). Life-span development of self-esteem and its effects on important life outcomes. *Journal of Personality and Social Psychology*, 102(6), 1271–1288.",
+      "jaar": 2012,
+      "url": "https://doi.org/10.1037/a0025558",
+      "soort": "Samenhang",
+      "effecten": [
+        "arbeidsparticipatie:zelfvertrouwen"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-paul-moser-2009-unemployment-mental-health",
+      "titel": "Paul & Moser (2009) — Werkloosheid en mentale gezondheid: meta-analyse",
+      "referentie": "Paul, K.I. & Moser, K. (2009). Unemployment impairs mental health: Meta-analyses. *Journal of Vocational Behavior*, 74(3): 264–282.",
+      "jaar": 2009,
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0001879109000037",
+      "soort": "Samenhang (causale onderbouwing) + Monetarisering (effectgrootte)",
+      "effecten": [
+        "arbeidsparticipatie:participatieladder",
+        "arbeidsparticipatie:mentale-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-pwc-2018-kosten-laaggeletterdheid",
+      "titel": "PwC (2018) — Maatschappelijke kosten van laaggeletterdheid",
+      "referentie": "PwC (2018). *Maatschappelijke kosten van laaggeletterdheid*. In opdracht van Stichting Lezen en Schrijven.",
+      "jaar": 2018,
+      "url": null,
+      "soort": "Monetarisering (macro-anker)",
+      "effecten": [
+        "arbeidsparticipatie:taalvaardigheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-rappaport-1987-empowerment",
+      "titel": "Rappaport (1987) — Terms of empowerment / exemplars of prevention",
+      "referentie": "Rappaport, J. (1987). Terms of empowerment / exemplars of prevention: Toward a theory for community psychology. *American Journal of Community Psychology*, 15(2), 121–148.",
+      "jaar": 1987,
+      "url": "https://doi.org/10.1007/BF00919275",
+      "soort": "Concept (definitie en kader)",
+      "effecten": [
+        "arbeidsparticipatie:zelf-effectiviteit-empowerment"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-richardson-2013-schulden-gezondheid",
+      "titel": "Richardson, Elliott & Roberts (2013) — Schulden en geestelijke/lichamelijke gezondheid",
+      "referentie": "Richardson, T., Elliott, P., & Roberts, R. (2013). The relationship between personal unsecured debt and mental and physical health: A systematic review and meta-analysis. *Clinical Psychology Review*, 33(8), 1148–1162.",
+      "jaar": 2013,
+      "url": "https://doi.org/10.1016/j.cpr.2013.08.009",
+      "soort": "Samenhang (schulden → mentale/fysieke gezondheid)",
+      "effecten": [
+        "arbeidsparticipatie:financiele-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-riggio-1986-ssi",
+      "titel": "Riggio (1986) — Social Skills Inventory",
+      "referentie": "Riggio, R. E. (1986). Assessment of basic social skills. *Journal of Personality and Social Psychology*, 51(3), 649–660.",
+      "jaar": 1986,
+      "url": "https://doi.org/10.1037/0022-3514.51.3.649",
+      "soort": "Instrument (gevalideerd meetinstrument) + Concept (zes-dimensionaal model van sociale vaardigheden).",
+      "effecten": [
+        "arbeidsparticipatie:sociale-vaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-rivm-2019-kosten-psychische-aandoeningen",
+      "titel": "RIVM (2019) — Ruim 25 miljard in 2017 uitgegeven aan psychische aandoeningen",
+      "referentie": "RIVM (2019). *Ruim 25 miljard in 2017 uitgegeven aan psychische aandoeningen*. Publicatiedatum 29-10-2019. Gebaseerd op de Kosten van Ziekten-studie 2017 (volksgezondheidenzorg.info / statline.rivm.nl).",
+      "jaar": 2019,
+      "url": null,
+      "soort": "Monetarisering / context (macro-zorguitgaven)",
+      "effecten": [
+        "arbeidsparticipatie:mentale-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-rossler-2019-voorspellers-werk-ips",
+      "titel": "Rössler e.a. (2019) — Voorspellers van werk bij mensen met een psychische aandoening (IPS, multicenter RCT)",
+      "referentie": "Rössler, W., Ujeyl, M., Kawohl, W., Nordt, C., Lasalvia, A., Haker, H., & Hengartner, M.P. (2019). Predictors of Employment for People With Mental Illness: Results of a Multicenter Randomized Trial on the Effectiveness of Placement Budgets for Supported Employment. *Frontiers in Psychiatry*, 10, 518.",
+      "jaar": 2019,
+      "url": "https://doi.org/10.3389/fpsyt.2019.00518",
+      "soort": "Samenhang (persoonskenmerken → werk vinden en houden)",
+      "effecten": [
+        "arbeidsparticipatie:participatieladder",
+        "arbeidsparticipatie:mentale-gezondheid",
+        "arbeidsparticipatie:zelfvertrouwen"
+      ],
+      "bewijsniveau": 2,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 op de gepubliceerde versie (Crossref + OpenAlex, 2026-12-01) | bewijsniveau: voorspellers binnen een RCT (observationeel)",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-01"
+      },
+      "kernpunten": [
+        "Van 15 onderzochte kenmerken voorspellen alleen algemeen functioneren (GAF) en ernst van de aandoening (CGI) of iemand werk vindt (≥ 1 dag) en houdt (> 3 maanden).",
+        "Beter functioneren en een lichtere aandoening verhogen de kans op werk vinden en houden.",
+        "Rolbeperking, kwaliteit van leven, zelfvertrouwen en opleidingsniveau voorspellen werk niet."
+      ]
+    },
+    {
+      "id": "LIT-rses-franck-2008-rosenberg-nl",
+      "titel": "Franck, De Raedt, Barbez & Rosseel (2008) — Nederlandse validatie van de Rosenberg Self-Esteem Scale",
+      "referentie": "Franck, E., De Raedt, R., Barbez, C., & Rosseel, Y. (2008). Psychometric properties of the Dutch Rosenberg Self-Esteem Scale. *Psychologica Belgica*, 48(1), 25–35.",
+      "jaar": 2008,
+      "url": "https://doi.org/10.5334/pb-48-1-25",
+      "soort": "Meetinstrument",
+      "effecten": [
+        "arbeidsparticipatie:zelfvertrouwen"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-russell-1996-ucla-loneliness",
+      "titel": "Russell (1996) — UCLA Loneliness Scale versie 3",
+      "referentie": "Russell, D. W. (1996). UCLA Loneliness Scale (Version 3): Reliability, validity, and factor structure. *Journal of Personality Assessment*, 66(1), 20–40.",
+      "jaar": 1996,
+      "url": "https://www.tandfonline.com/doi/abs/10.1207/s15327752jpa6601_2",
+      "soort": "Instrument (internationaal gevalideerde eenzaamheidsschaal).",
+      "effecten": [
+        "arbeidsparticipatie:sociale-contacten"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-ryff-1989-psychological-wellbeing",
+      "titel": "Ryff (1989) — Psychologisch welbevinden: zes-dimensionaal model",
+      "referentie": "Ryff, C. D. (1989). Happiness is everything, or is it? Explorations on the meaning of psychological well-being. *Journal of Personality and Social Psychology*, 57(6), 1069–1081.",
+      "jaar": 1989,
+      "url": "https://doi.org/10.1037/0022-3514.57.6.1069",
+      "soort": "Concept en instrument (Scales of Psychological Well-Being, SPWB)",
+      "effecten": [
+        "arbeidsparticipatie:persoonlijke-ontwikkeling"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-sampson-1997-collective-efficacy",
+      "titel": "Sampson, Raudenbush & Earls (1997) — Collective efficacy en buurtgeweld",
+      "referentie": "Sampson, R. J., Raudenbush, S. W., & Earls, F. (1997). Neighborhoods and violent crime: A multilevel study of collective efficacy. *Science*, 277(5328), 918–924.",
+      "jaar": 1997,
+      "url": "https://www.science.org/doi/10.1126/science.277.5328.918",
+      "soort": "Concept (introductie collective efficacy) en samenhang (cohesie → veiligheid).",
+      "effecten": [
+        "arbeidsparticipatie:sociale-cohesie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-saunders-1993-audit",
+      "titel": "Saunders et al. (1993) — AUDIT (Alcohol Use Disorders Identification Test)",
+      "referentie": "Saunders, J. B., Aasland, O. G., Babor, T. F., De La Fuente, J. R., & Grant, M. (1993). Development of the Alcohol Use Disorders Identification Test (AUDIT): WHO collaborative project on early detection of persons with harmful alcohol consumption-II. *Addiction*, 88(6), 791–804.",
+      "jaar": 1993,
+      "url": "https://doi.org/10.1111/j.1360-0443.1993.tb02093.x",
+      "soort": "Instrument (screeningvragenlijst, WHO-gevalideerd)",
+      "effecten": [
+        "arbeidsparticipatie:gezonde-leefstijl"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-schlachter-2026-zelfstigma-zoekeffectiviteit",
+      "titel": "Schlachter e.a. (2026) — Zelfstigma en job-search self-efficacy bij werklozen met psychische klachten",
+      "referentie": "Schlachter, S., Gantner, M., Gralla, M., Pumptow, M., Adam, S.H., Erschens, R., … Rüsch, N. (2026). Job-search self-efficacy in unemployed individuals with mental health issues: investigating the role of self-stigma with variable-centered and person-centered approaches. *BMC Psychology*, 14(1), 487.",
+      "jaar": 2026,
+      "url": "https://doi.org/10.1186/s40359-026-04193-2",
+      "soort": "Samenhang (zelf-effectiviteit → zoeken naar werk)",
+      "effecten": [
+        "arbeidsparticipatie:participatieladder",
+        "arbeidsparticipatie:zelf-effectiviteit-empowerment",
+        "arbeidsparticipatie:mentale-gezondheid"
+      ],
+      "bewijsniveau": 2,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 op de gepubliceerde versie (Crossref + OpenAlex, 2026-12-01) | bewijsniveau: observationeel",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-01"
+      },
+      "kernpunten": [
+        "Zelfstigma hangt samen met een lagere job-search self-efficacy.",
+        "Via die lagere zelf-effectiviteit hangt zelfstigma indirect samen met minder zoeken naar werk.",
+        "De auteurs zien aanknopingspunten voor interventies tegen zelfstigma binnen re-integratie."
+      ]
+    },
+    {
+      "id": "LIT-sci-2-chavis-2008-sense-of-community",
+      "titel": "Chavis, Lee & Acosta (2008) — Sense of Community Index 2 (SCI-2)",
+      "referentie": "Chavis, D. M., Lee, K. S., & Acosta, J. D. (2008). *The Sense of Community (SCI) Revised: The Reliability and Validity of the Sense of Community Index 2 (SCI-2)*. Community Science. (gepresenteerd 2nd International Community Psychology Conference, Lissabon)",
+      "jaar": 2008,
+      "url": "https://www.senseofcommunity.com/",
+      "soort": "Meetinstrument (alternatief)",
+      "effecten": [
+        "arbeidsparticipatie:sociale-cohesie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-scp-cohortmonitor-statushouders",
+      "titel": "SCP/WODC — Cohortmonitor integratie statushouders (Maliepaard 2017; Dagevos 2018)",
+      "referentie": "Maliepaard, M., Witkamp, B., & Jennissen, R. (2017). *Een kwestie van tijd? De integratie van asielmigranten: een cohortonderzoek*. WODC-Cahier 2017-3. Den Haag: WODC/SCP.",
+      "jaar": null,
+      "url": null,
+      "soort": "Samenhang/context (NL-longitudinale uitkomstcijfers)",
+      "effecten": [
+        "arbeidsparticipatie:integratie-nieuwkomers"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-sowislo-orth-2013-self-esteem-depression",
+      "titel": "Sowislo & Orth (2013) — Laag zelfvertrouwen voorspelt depressie (meta-analyse)",
+      "referentie": "Sowislo, J. F., & Orth, U. (2013). Does low self-esteem predict depression and anxiety? A meta-analysis of longitudinal studies. *Psychological Bulletin*, 139(1), 213–240.",
+      "jaar": 2013,
+      "url": "https://doi.org/10.1037/a0028931",
+      "soort": "Samenhang (causale onderbouwing mediator)",
+      "effecten": [
+        "arbeidsparticipatie:zelfvertrouwen"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-stajkovic-luthans-1998-self-efficacy-performance",
+      "titel": "Stajkovic & Luthans (1998) — Zelf-effectiviteit en werkprestaties (meta-analyse)",
+      "referentie": "Stajkovic, A. D., & Luthans, F. (1998). Self-efficacy and work-related performance: A meta-analysis. *Psychological Bulletin*, 124(2), 240–261.",
+      "jaar": 1998,
+      "url": "https://doi.org/10.1037/0033-2909.124.2.240",
+      "soort": "Samenhang (causale onderbouwing arbeidsproductiviteit)",
+      "effecten": [
+        "arbeidsparticipatie:zelf-effectiviteit-empowerment"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-steger-2006-mlq",
+      "titel": "Steger et al. (2006) — Meaning in Life Questionnaire (MLQ)",
+      "referentie": "Steger, M. F., Frazier, P., Oishi, S., & Kaler, M. (2006). The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life. *Journal of Counseling Psychology*, 53(1), 80–93.",
+      "jaar": 2006,
+      "url": "https://doi.org/10.1037/0022-0167.53.1.80",
+      "soort": "Instrument (zelfrapportage zingeving, twee subschalen)",
+      "effecten": [
+        "arbeidsparticipatie:zingeving"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-sutton-2016-self-awareness",
+      "titel": "Sutton (2016) — Self-Awareness Outcomes Questionnaire (SAOQ)",
+      "referentie": "Sutton, A. (2016). Measuring the Effects of Self-Awareness: Construction of the Self-Awareness Outcomes Questionnaire. *Europe's Journal of Psychology*, 12(4), 645–658.",
+      "jaar": 2016,
+      "url": "https://doi.org/10.5964/ejop.v12i4.1178",
+      "soort": "Instrument (zelfrapportage-instrument voor self-awareness outcomes)",
+      "effecten": [
+        "arbeidsparticipatie:zelfbewustzijn"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-sweet-2013-debt-health",
+      "titel": "Sweet et al. (2013) — Huishoudschulden en gezondheid",
+      "referentie": "Sweet, E., Nandi, A., Adam, E.K. & McDade, T.W. (2013). The high price of debt: Household financial debt and its impact on mental and physical health. *Social Science & Medicine*, 91: 94–100.",
+      "jaar": 2013,
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0277953613002839",
+      "soort": "Samenhang (financiële gezondheid → mentale en fysieke gezondheid)",
+      "effecten": [
+        "arbeidsparticipatie:financiele-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-uwes-9-schaufeli-2006-bevlogenheid",
+      "titel": "Schaufeli, Bakker & Salanova (2006) — UWES-9: meetinstrument voor bevlogenheid",
+      "referentie": "Schaufeli, W. B., Bakker, A. B., & Salanova, M. (2006). The measurement of work engagement with a short questionnaire: A cross-national study. *Educational and Psychological Measurement*, 66(4): 701–716.",
+      "jaar": 2006,
+      "url": "https://doi.org/10.1177/0013164405282471",
+      "soort": "Meetinstrument",
+      "effecten": [
+        "arbeidsparticipatie:werkgeluk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-van-der-heijde-2006-employability",
+      "titel": "Van der Heijde & Van der Heijden (2006) — Competentie-gebaseerd employability-meetinstrument",
+      "referentie": "Van der Heijde, C. M., & Van der Heijden, B. I. J. M. (2006). A competence-based and multidimensional operationalization and measurement of employability. *Human Resource Management*, 45(3), 449–476.",
+      "jaar": 2006,
+      "url": "https://doi.org/10.1002/hrm.20119",
+      "soort": "Instrument (gevalideerde meetschaal) + Concept (vijf-dimensionaal model van employability).",
+      "effecten": [
+        "arbeidsparticipatie:arbeidsvaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-van-deursen-2014-digital-divide",
+      "titel": "Van Deursen & Van Dijk (2014) — Digital divide en internetvaardigheden",
+      "referentie": "Van Deursen, A. J. A. M., & Van Dijk, J. A. G. M. (2014). The digital divide shifts to differences in usage. *New Media & Society*, 16(3), 507–526.",
+      "jaar": 2014,
+      "url": "https://doi.org/10.1177/1461444813487959",
+      "soort": "Samenhang/Concept (verklarend kader digitale ongelijkheid → maatschappelijke gevolgen)",
+      "effecten": [
+        "arbeidsparticipatie:digitale-vaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-van-dierendonck-2004-ryff-nl",
+      "titel": "Van Dierendonck (2004) — Nederlandse validatie van de Ryff Scales of Psychological Well-Being",
+      "referentie": "Van Dierendonck, D. (2004). The construct validity of Ryff's Scales of Psychological Well-Being and its extension with spiritual well-being. *Personality and Individual Differences*, 36(3), 629–643.",
+      "jaar": 2004,
+      "url": "https://doi.org/10.1016/S0191-8869(03",
+      "soort": "Instrument (NL-validatie Ryff-schalen), gedeeltelijk Concept",
+      "effecten": [
+        "arbeidsparticipatie:persoonlijke-ontwikkeling",
+        "arbeidsparticipatie:zingeving"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-versteegh-2016-eq-5d-5l-nl",
+      "titel": "Versteegh et al. (2016) — Nederlands waardenset EQ-5D-5L",
+      "referentie": "Versteegh, M.M., Vermeulen, K.M., Evers, S.M.A.A., de Wit, G.A., Prenger, R., Stolk, E.A. (2016). Dutch tariff for the five-level version of EQ-5D. *Value in Health*, 19(4): 343–352.",
+      "jaar": 2016,
+      "url": "https://doi.org/10.1016/j.jval.2016.01.003",
+      "soort": "Instrument, Monetarisering",
+      "effecten": [
+        "arbeidsparticipatie:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-ware-sherbourne-1992-sf-36",
+      "titel": "Ware & Sherbourne (1992) — SF-36 Health Survey",
+      "referentie": "Ware, J.E., Sherbourne, C.D. (1992). The MOS 36-item Short-Form Health Survey (SF-36): I. Conceptual framework and item selection. *Medical Care*, 30(6): 473–483.",
+      "jaar": 1992,
+      "url": "https://doi.org/10.1097/00005650-199206000-00002",
+      "soort": "Instrument",
+      "effecten": [
+        "arbeidsparticipatie:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-wendel-vos-2003-squash",
+      "titel": "Wendel-Vos et al. (2003) — SQUASH-vragenlijst (NL)",
+      "referentie": "Wendel-Vos, G. C. W., Schuit, A. J., Saris, W. H. M., & Kromhout, D. (2003). Reproducibility and relative validity of the Short Questionnaire to Assess Health-enhancing physical activity. *Journal of Clinical Epidemiology*, 56(12), 1163–1169.",
+      "jaar": 2003,
+      "url": "https://doi.org/10.1016/S0895-4356(03",
+      "soort": "Instrument (gevalideerde Nederlandstalige vragenlijst voor lichamelijke activiteit)",
+      "effecten": [
+        "arbeidsparticipatie:gezonde-leefstijl"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-who-2022-world-mental-health-report",
+      "titel": "WHO (2022) — World Mental Health Report: Transforming Mental Health for All",
+      "referentie": "World Health Organization (2022). *World Mental Health Report: Transforming Mental Health for All*. Genève: WHO.",
+      "jaar": 2022,
+      "url": null,
+      "soort": "Concept + Samenhang + Monetarisering (internationaal beleidskader)",
+      "effecten": [
+        "arbeidsparticipatie:mentale-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-yang-2024-werkloosheid-mentale-gezondheid",
+      "titel": "Yang e.a. (2024) — Werkloosheid en mentale gezondheid in 201 landen (1970–2020)",
+      "referentie": "Yang, Y., Niu, L., Amin, S., & Yasin, I. (2024). Unemployment and mental health: a global study of unemployment’s influence on diverse mental disorders. *Frontiers in Public Health*, 12, 1440403.",
+      "jaar": 2024,
+      "url": "https://doi.org/10.3389/fpubh.2024.1440403",
+      "soort": "Samenhang (werkloosheid → psychische aandoeningen; landenpanel)",
+      "effecten": [
+        "arbeidsparticipatie:participatieladder",
+        "arbeidsparticipatie:mentale-gezondheid"
+      ],
+      "bewijsniveau": 2,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 op de gepubliceerde versie (Crossref + OpenAlex, 2026-12-01) | bewijsniveau: landenpanel",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-01"
+      },
+      "kernpunten": [
+        "Werkloosheid hangt significant samen met meer psychische aandoeningen, vooral angst, depressie en bipolaire stoornis.",
+        "Werkloosheid hangt ook samen met meer middelengebruik en eetstoornissen.",
+        "De patronen verschillen naar demografische groepen."
+      ]
+    },
+    {
+      "id": "LIT-yao-van-ours-2015-taalvaardigheid-arbeidsmarkt-nl",
+      "titel": "Yao & van Ours (2015) — Taalvaardigheid en arbeidsmarktpositie van migranten in Nederland",
+      "referentie": "Yao, Y., & van Ours, J. C. (2015). Language skills and labor market performance of immigrants in the Netherlands. *Labour Economics*, 34, 76–85.",
+      "jaar": 2015,
+      "url": "https://doi.org/10.1016/j.labeco.2015.03.005",
+      "soort": "Samenhang/Monetarisering (causale NL-effectgrootte)",
+      "effecten": [
+        "arbeidsparticipatie:taalvaardigheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-zimmerman-1995-psychological-empowerment",
+      "titel": "Zimmerman (1995) — Psychological empowerment",
+      "referentie": "Zimmerman, M. A. (1995). Psychological empowerment: Issues and illustrations. *American Journal of Community Psychology*, 23(5), 581–599.",
+      "jaar": 1995,
+      "url": "https://doi.org/10.1007/BF02506983",
+      "soort": "Concept (operationalisering)",
+      "effecten": [
+        "arbeidsparticipatie:zelf-effectiviteit-empowerment"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    }
+  ]
+}
