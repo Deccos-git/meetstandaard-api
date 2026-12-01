@@ -99,6 +99,14 @@ class TestOpenbaarheid(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.bouw(openbaarheid="openbaar", bewijsniveau="7", bevestigd_door="Gijs", bevestigd_op="2026-11-30")
 
+    def test_een_niet_commerciele_licentie_kan_niet_openbaar_zijn(self):
+        # Besluit 2026-12-01: NC telt niet als openbaar (de Deccos-app is een betaald product).
+        for waarom in ("OA gold, cc-by-nc", "CC BY-NC-SA 3.0 IGO", "cc-by-nc-nd"):
+            with self.assertRaises(ValueError):
+                self.bouw(openbaarheid="openbaar", openbaarheid_waarom=waarom, bevestigd_door="Gijs", bevestigd_op="2026-12-01")
+        doc = self.bouw(openbaarheid="openbaar", openbaarheid_waarom="OA gold, cc-by", bevestigd_door="Gijs", bevestigd_op="2026-12-01")
+        self.assertEqual(doc["literatuur"][0]["openbaarheid"], "openbaar")
+
     def test_een_bron_zonder_rij_in_het_csv_breekt_de_build(self):
         with tempfile.TemporaryDirectory() as tmp:
             kb = maak_kennisbank(tmp)

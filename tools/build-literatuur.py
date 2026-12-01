@@ -2,7 +2,8 @@
 
 Bron van de inhoud: de Kennisbank (wiki/20-bronnen/wetenschappelijk/**.md). Bron van de openbaarheid en
 het bewijsniveau: literatuur/literatuur-<sector>.csv, bijgehouden door een mens. Zonder bevestiging (wie en
-wanneer) is een bron 'niet-openbaar' — de regel valt dicht. Alleen een bevestigd 'openbaar' krijgt zijn
+wanneer) is een bron 'niet-openbaar' — de regel valt dicht. 'Openbaar' = een open licentie zonder NC (CC BY, CC BY-SA,
+CC0; besluit 2026-12-01); vrij te lezen zonder zo'n licentie = 'alleen-verwijzing'. Alleen een bevestigd 'openbaar' krijgt zijn
 kernpunten mee; lokale paden (raw/, 'Lokaal:') komen nooit in de uitvoer.
 
 Gebruik:
@@ -105,6 +106,10 @@ def openbaarheid_van(rij):
         return "niet-openbaar", {"waarom": "niet vastgelegd"}, None
     if o not in OPENBAARHEDEN:
         raise ValueError(f"{rij['bestand']}: onbekende openbaarheid '{o}'")
+    # Besluit 2026-12-01: een niet-commerciële licentie (CC BY-NC…) is niet openbaar voor de Deccos-app (betaald
+    # product); zo'n bron is hooguit alleen-verwijzing.
+    if o == "openbaar" and re.search(r"\bnc\b|by-nc", (rij.get("openbaarheid_waarom") or "").lower()):
+        raise ValueError(f"{rij['bestand']}: een NC-licentie kan niet 'openbaar' zijn — kies alleen-verwijzing")
     niveau = (rij.get("bewijsniveau") or "").strip()
     if niveau and niveau not in ("1", "2", "3", "4"):
         raise ValueError(f"{rij['bestand']}: bewijsniveau moet 1–4 zijn, niet '{niveau}'")
