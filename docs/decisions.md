@@ -66,6 +66,18 @@ Two effects are cross-sector **only if their question sets are exactly identical
 - A derived value is self-maintaining: rewording a question drops that effect out automatically, so a wording change elsewhere cannot silently make a stale flag wrong.
 - Implementation (an instrument hash on each effect) is deferred until the new arbeidsparticipatie wording is public — comparing against the current data would measure wording that is about to change.
 
+### Implementation (2026-12-01)
+
+The new arbeidsparticipatie wording is public (1.1–1.3), so the deferral is over.
+
+- **Route, not a field.** `GET .../api/v1/meetstandaard/vergelijkbaarheid` returns every effect of every published version with its key, plus the keys shared by more than one sector. The key is *not* added to the version documents: they are immutable (ADR-001), and a pinned version is cached for a year.
+- **Read from Firestore,** not from `functions/data/`, so it describes what is actually served.
+- **What the key covers** (`functions/vergelijkbaarheid.js`): per statement the text as read (whitespace normalised, case kept), the right-hand pole of a bipolar pair, `negatiefGeformuleerd`, and the scale range (`1-5`). Order is ignored, since an effect score is a mean. `richting` is free text and is left out; `negatiefGeformuleerd` carries the same fact as a boolean.
+- **No guessing:** an effect without statements, or with a scale from which no range can be read, has key `null` and is not comparable.
+- **Versioned rule:** keys start with `vs1:`. A change to the normalisation becomes `vs2`, so a stored key never silently changes meaning.
+- **First measurement:** 16 shared groups, all between two sectors, none across three. Wijkbedrijven 0.1–0.3 shares mentale gezondheid with arbeidsparticipatie **0.9**, not with 1.1+ — the workbook column says "ja" without saying with which version.
+- **First consumer:** the Deccos app, to show on the sector page of a new sector what another sector already found for the same pair of effects.
+
 ---
 
 ## ADR-004: The panel is read-only; authoring belongs in the workbook

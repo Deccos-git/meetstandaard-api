@@ -261,7 +261,7 @@ The same concept is deliberately measured with different instruments per sector 
 
 ✅ Derive it from the instrument — hash each effect's normalised, sorted question set; identical hash across sectors means cross-sector. Self-maintaining: reword one question and the effect correctly drops out.
 
-Measured against current data, **exactly one** effect qualifies (`arbeidsvaardigheden`, 4/4). See `docs/decisions.md#adr-003`.
+Measured 2026-08-17, **exactly one** effect qualified (`arbeidsvaardigheden`, 4/4). After the september-2026 set reached every sector, the derived key (`GET .../api/v1/meetstandaard/vergelijkbaarheid`, 2026-12-01) finds **16 groups**, all pairs of two sectors and none spanning three. Use that route; never compare names or read the workbook column. See `docs/decisions.md#adr-003`.
 
 ---
 
