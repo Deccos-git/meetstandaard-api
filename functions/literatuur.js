@@ -1,4 +1,5 @@
 import arbeidsparticipatie01 from "./data/literatuur-arbeidsparticipatie-0.1.json" with { type: "json" };
+import arbeidsparticipatie02 from "./data/literatuur-arbeidsparticipatie-0.2.json" with { type: "json" };
 import { handleVersionedResource, sendCached, sendError } from "./versionedResource.js";
 
 // Het literatuurregister per sector: wetenschappelijke bronnen over verbanden ("zelfvertrouwen hangt samen
@@ -18,7 +19,8 @@ export const REGISTERS = {
     sector: "arbeidsparticipatie",
     label: "Arbeidsparticipatie",
     collection: "LiteratuurArbeidsparticipatie",
-    documenten: [arbeidsparticipatie01],
+    // 0.2 (2026-12-01): 13 open verbandbronnen (CC BY 4.0) bevestigd.
+    documenten: [arbeidsparticipatie01, arbeidsparticipatie02],
   },
 };
 
