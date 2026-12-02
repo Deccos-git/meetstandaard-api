@@ -1,5 +1,6 @@
 import arbeidsparticipatie01 from "./data/literatuur-arbeidsparticipatie-0.1.json" with { type: "json" };
 import arbeidsparticipatie02 from "./data/literatuur-arbeidsparticipatie-0.2.json" with { type: "json" };
+import energiearmoede01 from "./data/literatuur-energiearmoede-0.1.json" with { type: "json" };
 import { handleVersionedResource, sendCached, sendError } from "./versionedResource.js";
 
 // Het literatuurregister per sector: wetenschappelijke bronnen over verbanden ("zelfvertrouwen hangt samen
@@ -21,6 +22,13 @@ export const REGISTERS = {
     collection: "LiteratuurArbeidsparticipatie",
     // 0.2 (2026-12-01): 13 open verbandbronnen (CC BY 4.0) bevestigd.
     documenten: [arbeidsparticipatie01, arbeidsparticipatie02],
+  },
+  energiearmoede: {
+    sector: "energiearmoede",
+    label: "Energiearmoede",
+    collection: "LiteratuurEnergiearmoede",
+    // 0.1 (2026-12-02): 182 bronnen uit de Kennisbank (wiki/bronnen), 20 open verbandbronnen (CC BY) bevestigd.
+    documenten: [energiearmoede01],
   },
 };
 
