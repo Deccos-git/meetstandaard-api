@@ -17,6 +17,7 @@ import arbeidsparticipatie11 from "./data/meetstandaard-arbeidsparticipatie-1.1.
 import arbeidsparticipatie12 from "./data/meetstandaard-arbeidsparticipatie-1.2.json" with { type: "json" };
 import arbeidsparticipatie13 from "./data/meetstandaard-arbeidsparticipatie-1.3.json" with { type: "json" };
 import gelijkeKansen10 from "./data/meetstandaard-gelijke-kansen-1.0.json" with { type: "json" };
+import gelijkeKansen11 from "./data/meetstandaard-gelijke-kansen-1.1.json" with { type: "json" };
 import arbeidsvaardigheden09 from "./data/meetstandaard-arbeidsvaardigheden-0.9.json" with { type: "json" };
 import wijkbedrijven01 from "./data/meetstandaard-wijkbedrijven-0.1.json" with { type: "json" };
 import wijkbedrijven02 from "./data/meetstandaard-wijkbedrijven-0.2.json" with { type: "json" };
@@ -85,7 +86,7 @@ export const STANDAARDEN = {
     sector: "gelijke-kansen",
     label: "Gelijke kansen",
     collection: "MeetstandaardGelijkeKansen",
-    documenten: [gelijkeKansen10],
+    documenten: [gelijkeKansen10, gelijkeKansen11],
   },
 };
 
@@ -103,6 +104,8 @@ export const MEETSTANDAARD_ARBEIDSPARTICIPATIE_1_3 = arbeidsparticipatie13;
 export const MEETSTANDAARD_WIJKBEDRIJVEN_0_1 = wijkbedrijven01;
 export const MEETSTANDAARD_WIJKBEDRIJVEN_0_2 = wijkbedrijven02;
 export const MEETSTANDAARD_WIJKBEDRIJVEN_0_3 = wijkbedrijven03;
+export const MEETSTANDAARD_GELIJKE_KANSEN_1_0 = gelijkeKansen10;
+export const MEETSTANDAARD_GELIJKE_KANSEN_1_1 = gelijkeKansen11;
 export const INTERVENTIEBIBLIOTHEEK_MILIEU_CIRCULARITEIT_0_9 = milieuCirculariteit09;
 
 const basePath = (request) => {
