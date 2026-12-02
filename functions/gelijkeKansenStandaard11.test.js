@@ -50,8 +50,20 @@ test("1.1: effecten, ids, effectIds, volgorde, polariteit en bedragen gelijk aan
   );
   const vragen = (d) => d.effecten.map((e) => e.stellingen.map((s) => [s.nummer, s.stelling.trim(), s.richting, s.bronId]));
   assert.deepEqual(vragen(doc), vragen(vorige));
-  assert.deepEqual(doc.effecten.map((e) => e.monetarisering), vorige.effecten.map((e) => e.monetarisering));
+  const zonderScore = (m) => ({ ...m, niveaus: m.niveaus.map(({ score, ...n }) => n) });
+  assert.deepEqual(doc.effecten.map((e) => zonderScore(e.monetarisering)), vorige.effecten.map((e) => e.monetarisering));
   assert.deepEqual(doc.controle, vorige.controle);
+});
+
+// Consumers read `score` (every workbook-built document has it); the 1.0 snapshot
+// only had `niveau`, which exportEffectenStandaard.js took from the source's
+// `score`. Without it, Fysieke gezondheid and Gezonde leefstijl price at €0.
+test("1.1: elk niveau met een bedrag draagt score, gelijk aan het niveau", () => {
+  const niveaus = doc.effecten.flatMap((e) => e.monetarisering.niveaus.map((n) => [e.id, n]));
+  assert.equal(niveaus.length, 10);
+  for (const [id, n] of niveaus) assert.equal(n.score, n.niveau, `${id} niveau ${n.niveau}`);
+  const eff01 = doc.effecten.find((e) => e.id === "EFF-01").monetarisering.niveaus;
+  assert.deepEqual(eff01.map((n) => [n.score, n.totaleWaardeIndicatief]), [[1, -17500], [2, -8500], [3, -3000], [4, 0], [5, 2000]]);
 });
 
 test("corrigeerGelijkeKansen: verandert alleen wat 1.1 belooft", () => {

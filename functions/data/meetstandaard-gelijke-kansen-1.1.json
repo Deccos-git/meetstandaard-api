@@ -7,7 +7,7 @@
     "releasedAt": "2026-12-02",
     "source": "meetstandaard-gelijke-kansen-1.0.json met correcties",
     "generatedBy": "functions/gelijkeKansen11.js",
-    "toelichting": "Versie 1.1 is 1.0 met twee correcties: een typfout in EFF-04, nu 'sociale verbondenheid' (naam, slug en uid), en spaties aan het begin of eind van tien stellingen. Effecten, effectIds, stellingen, polariteit en bedragen zijn verder gelijk. Momentopname van de standaard zoals die in de dashboarddatabase staat, gepubliceerd zodat de versie uit de API komt in plaats van uit de frontend. Dit document is armer dan een uit een workbook gegenereerde standaard: er zijn geen proxies per stakeholder, geen overlapgroepen en geen bronvermelding per stelling. Zie `controle` voor wat ontbreekt. Een stelling met `herkomstRichting: \"afgeleid\"` had geen polariteit in de bron; die is ingevuld volgens de conventie dat alleen omgepoolde stellingen werden gemarkeerd (zie docs/decisions.md#adr-008). Vastgelegd en afgeleid zijn opzettelijk uit elkaar te houden."
+    "toelichting": "Versie 1.1 is 1.0 met drie correcties: een typfout in EFF-04, nu 'sociale verbondenheid' (naam, slug en uid), spaties aan het begin of eind van tien stellingen weg, en elk niveau draagt naast 'niveau' ook 'score' (dezelfde waarde). Effecten, effectIds, stellingen, polariteit en bedragen zijn verder gelijk. Momentopname van de standaard zoals die in de dashboarddatabase staat, gepubliceerd zodat de versie uit de API komt in plaats van uit de frontend. Dit document is armer dan een uit een workbook gegenereerde standaard: er zijn geen proxies per stakeholder, geen overlapgroepen en geen bronvermelding per stelling. Zie `controle` voor wat ontbreekt. Een stelling met `herkomstRichting: \"afgeleid\"` had geen polariteit in de bron; die is ingevuld volgens de conventie dat alleen omgepoolde stellingen werden gemarkeerd (zie docs/decisions.md#adr-008). Vastgelegd en afgeleid zijn opzettelijk uit elkaar te houden."
   },
   "effecten": [
     {
@@ -105,30 +105,35 @@
         "niveaus": [
           {
             "niveau": 1,
+            "score": 1,
             "totaleWaardeIndicatief": -17500,
             "onderbouwing": "Fysieke gezondheid uitwerking Notebook LM",
             "proxies": []
           },
           {
             "niveau": 2,
+            "score": 2,
             "totaleWaardeIndicatief": -8500,
             "onderbouwing": "Link notebook",
             "proxies": []
           },
           {
             "niveau": 3,
+            "score": 3,
             "totaleWaardeIndicatief": -3000,
             "onderbouwing": null,
             "proxies": []
           },
           {
             "niveau": 4,
+            "score": 4,
             "totaleWaardeIndicatief": 0,
             "onderbouwing": null,
             "proxies": []
           },
           {
             "niveau": 5,
+            "score": 5,
             "totaleWaardeIndicatief": 2000,
             "onderbouwing": null,
             "proxies": []
@@ -255,30 +260,35 @@
         "niveaus": [
           {
             "niveau": 1,
+            "score": 1,
             "totaleWaardeIndicatief": -15000,
             "onderbouwing": "Gezonde leefstijl uitwerking Notebook LM",
             "proxies": []
           },
           {
             "niveau": 2,
+            "score": 2,
             "totaleWaardeIndicatief": -6000,
             "onderbouwing": "https://notebooklm.google.com/notebook/8f13c7fc-576c-4b85-90a6-da32819101a5",
             "proxies": []
           },
           {
             "niveau": 3,
+            "score": 3,
             "totaleWaardeIndicatief": -2500,
             "onderbouwing": null,
             "proxies": []
           },
           {
             "niveau": 4,
+            "score": 4,
             "totaleWaardeIndicatief": 0,
             "onderbouwing": null,
             "proxies": []
           },
           {
             "niveau": 5,
+            "score": 5,
             "totaleWaardeIndicatief": 2000,
             "onderbouwing": null,
             "proxies": []

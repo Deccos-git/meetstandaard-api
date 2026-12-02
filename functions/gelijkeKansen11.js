@@ -9,6 +9,9 @@
  *
  * - EFF-04 'sochale' -> 'sociale' in name, slug and uid.
  * - Leading/trailing spaces removed from every text in the effecten.
+ * - Every niveau gets `score` next to `niveau`. Consumers read `score` (every
+ *   workbook-built document has it); exportEffectenStandaard.js took `niveau` from
+ *   the source's `score`, so this restores a field, it invents nothing.
  *
  * effectId stays: the app migrates its organisations from that id to the uid.
  *
@@ -35,13 +38,24 @@ const herstelTypfout = (effect) => {
   return { ...effect, effect: vervang(effect.effect), slug: vervang(effect.slug), uid: vervang(effect.uid) };
 };
 
+const metScore = (effect) => ({
+  ...effect,
+  monetarisering: {
+    ...effect.monetarisering,
+    niveaus: effect.monetarisering.niveaus.map(({ niveau, ...rest }) => {
+      if (!Number.isInteger(niveau)) throw new Error(`${effect.id}: niveau ${niveau} is geen geheel getal`);
+      return { niveau, score: niveau, ...rest };
+    }),
+  },
+});
+
 /**
  * @param {object} vorige - The published 1.0 document (not mutated)
  * @param {{ version: string, releasedAt: string }} meta
  * @returns {object} The 1.1 document
  */
 export const corrigeerGelijkeKansen = (vorige, { version, releasedAt }) => {
-  const effecten = trimAlles(vorige.effecten).map(herstelTypfout);
+  const effecten = trimAlles(vorige.effecten).map(herstelTypfout).map(metScore);
   const overgebleven = JSON.stringify(effecten).includes(TYPFOUT);
   if (overgebleven) throw new Error(`'${TYPFOUT}' staat nog ergens anders dan in naam, slug of uid`);
   return {
@@ -53,8 +67,8 @@ export const corrigeerGelijkeKansen = (vorige, { version, releasedAt }) => {
       source: `meetstandaard-gelijke-kansen-${vorige.meta.version}.json met correcties`,
       generatedBy: "functions/gelijkeKansen11.js",
       toelichting:
-        `Versie ${version} is ${vorige.meta.version} met twee correcties: een typfout in EFF-04, nu 'sociale verbondenheid' (naam, slug en uid), ` +
-        `en spaties aan het begin of eind van tien stellingen. Effecten, effectIds, stellingen, polariteit en bedragen ` +
+        `Versie ${version} is ${vorige.meta.version} met drie correcties: een typfout in EFF-04, nu 'sociale verbondenheid' (naam, slug en uid), ` +
+        `spaties aan het begin of eind van tien stellingen weg, en elk niveau draagt naast 'niveau' ook 'score' (dezelfde waarde). Effecten, effectIds, stellingen, polariteit en bedragen ` +
         `zijn verder gelijk. ${vorige.meta.toelichting}`,
     },
     effecten,
