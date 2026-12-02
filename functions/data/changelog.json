@@ -328,16 +328,17 @@
         "versie": "1.1",
         "datum": "2026-12-02",
         "soort": "publicatie",
-        "samenvatting": "Twee correcties op 1.0 voordat de app de sector pint: de typfout in EFF-04 en spaties rond tien stellingen. Effecten, effectIds, polariteit en bedragen gelijk aan 1.0.",
+        "samenvatting": "Drie correcties op 1.0 voordat de app de sector pint: de typfout in EFF-04, spaties rond tien stellingen, en 'score' naast 'niveau' bij de bedragen. Effecten, effectIds, polariteit en bedragen gelijk aan 1.0.",
         "wijzigingen": [
           "EFF-04 heet nu 'Sociale contacten, sociale cohesie, sociale verbondenheid'; slug en uid volgen (gelijke-kansen:sociale-contacten-sociale-cohesie-sociale-verbondenheid). De andere negen uids zijn gelijk aan 1.0.",
           "Tien stellingen beginnen of eindigen niet meer met een spatie (EFF-01 #2, EFF-02 #1, #3, #4, #5, EFF-03 #2, EFF-04 #3, #4, #5, EFF-05 #2). De tekst is verder gelijk.",
+          "Elk niveau met een bedrag draagt nu 'score' naast 'niveau' (dezelfde waarde, 10 niveaus bij EFF-01 en EFF-02). Afnemers lezen 'score'; zonder dat veld kwamen deze effecten in de app op €0. De momentopname nam 'niveau' al uit de 'score' van de bron.",
           "Gemaakt uit het gepubliceerde 1.0 met functions/gelijkeKansen11.js, niet uit het werkbestand: dat loopt sinds de overlapregel van 2026-10-13 voor op 1.0.",
           "EFF-03 t/m EFF-10 hebben nog steeds geen bedragen; er is geen bron voor."
         ],
         "besluiten": [],
         "feedback": [],
-        "commit": "2afc89f"
+        "commit": "0f45e5a"
       },
       {
         "versie": "1.0",
