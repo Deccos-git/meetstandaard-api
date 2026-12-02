@@ -1,0 +1,3117 @@
+{
+  "meta": {
+    "sector": "energiearmoede",
+    "version": "0.1",
+    "gegenereerdOp": "2026-12-02",
+    "bron": "Kennisbank wiki/bronnen + literatuur/literatuur-energiearmoede.csv",
+    "regel": "Alleen een door een mens bevestigd 'openbaar' telt en heeft kernpunten; al het andere is niet-openbaar of alleen-verwijzing.",
+    "tellers": {
+      "totaal": 182,
+      "openbaar": 20,
+      "alleenVerwijzing": 0,
+      "nietOpenbaar": 162,
+      "nietVastgelegd": 162
+    }
+  },
+  "literatuur": [
+    {
+      "id": "LIT-1998astajkovicluthans-psychbull",
+      "titel": "Stajkovic & Luthans (1998) — Self-Efficacy and Work-Related Performance",
+      "referentie": "Stajkovic & Luthans (1998) — Self-Efficacy and Work-Related Performance",
+      "jaar": 1998,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:geholpenheid-eigen-regie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-201512-cfpb-financial-well-being-user-guide-scale",
+      "titel": "CFPB – Measuring Financial Well-Being: A Guide to Using the CFPB Financial Well-Being Scale (2015)",
+      "referentie": "CFPB – Measuring Financial Well-Being: A Guide to Using the CFPB Financial Well-Being Scale (2015)",
+      "jaar": 2015,
+      "url": null,
+      "soort": "meetinstrument",
+      "effecten": [
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-2016-advisory-letter-on-the-mental-health-of-refugees-201601",
+      "titel": "Gezondheidsraad – Advisory letter on the Mental Health of Refugees (2016)",
+      "referentie": "Gezondheidsraad – Advisory letter on the Mental Health of Refugees (2016)",
+      "jaar": 2016,
+      "url": null,
+      "soort": "beleidsrapport",
+      "effecten": [
+        "energiearmoede:integratie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-2025-the-wellby-well-being-valuation-method-in-the-united-kingdom-en",
+      "titel": "OECD (2025) – The WELLBY Well-being Valuation Method in the United Kingdom",
+      "referentie": "OECD (2025) – The WELLBY Well-being Valuation Method in the United Kingdom",
+      "jaar": 2025,
+      "url": null,
+      "soort": "beleidsrapport",
+      "effecten": [
+        "energiearmoede:woontevredenheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-abrahamse-2005-energiebesparing",
+      "titel": "Abrahamse e.a. (2005) – review interventiestudies huishoudelijke energiebesparing",
+      "referentie": "Abrahamse, W., Steg, L., Vlek, C., & Rothengatter, T. (2005). A review of intervention studies",
+      "jaar": 2005,
+      "url": null,
+      "soort": "wetenschappelijk artikel (review)",
+      "effecten": [
+        "energiearmoede:duurzaam-energiegebruik"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-abrahamse-e-a-2007-the-effect-of-tailored-information-goal-setting-and",
+      "titel": "Abrahamse e.a. (2007) – Tailored information, goal setting en feedback",
+      "referentie": "Abrahamse e.a. (2007) – Tailored information, goal setting en feedback",
+      "jaar": 2007,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:duurzaam-energiegebruik"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-adams-e-a-2006-a-systematic-review-of-the-health-social-and-financial",
+      "titel": "Adams e.a. (2006) – Welfare rights advice in healthcare settings",
+      "referentie": "Adams, J., White, M., Moffatt, S., Howel, D., & Mackintosh, J. (2006). A systematic review of the health, social and financial impacts of welfare rights advice delivered in healthcare settings. *BMC Public Health*, 6(1), 81.",
+      "jaar": 2006,
+      "url": "https://doi.org/10.1186/1471-2458-6-81",
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-adhvaryu-e-a-2023-returns-to-on-the-job-soft-skills-training",
+      "titel": "Adhvaryu, Kala & Nyshadham (2019/2023) – Returns to On-the-job Soft Skills Training",
+      "referentie": "Adhvaryu, Kala & Nyshadham (2019/2023) – Returns to On-the-job Soft Skills Training",
+      "jaar": 2019,
+      "url": null,
+      "soort": "wetenschappelijk artikel (RCT/working paper)",
+      "effecten": [
+        "energiearmoede:arbeidsvaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-af1979-factsheet-delphistudie-definitie-mentale-gezondheid",
+      "titel": "Trimbos/RIVM – Factsheet Delphistudie 'Definitie Mentale Gezondheid' (2022)",
+      "referentie": "Trimbos/RIVM – Factsheet Delphistudie 'Definitie Mentale Gezondheid' (2022)",
+      "jaar": 2022,
+      "url": null,
+      "soort": "beleidsrapport (factsheet in opdracht van VWS)",
+      "effecten": [
+        "energiearmoede:mentale-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-ager-en-strang-2008-understanding-integration-a-conceptual-framework-1",
+      "titel": "Ager & Strang (2008) – Understanding Integration: A Conceptual Framework",
+      "referentie": "Ager & Strang (2008) – Understanding Integration: A Conceptual Framework",
+      "jaar": 2008,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:integratie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-ahn-e-a-2013-the-impact-of-chronic-disease-self-management-programs-he",
+      "titel": "Ahn e.a. (2013) — Impact of Chronic Disease Self-Management Programs",
+      "referentie": "Ahn e.a. (2013) — Impact of Chronic Disease Self-Management Programs",
+      "jaar": 2013,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:geholpenheid-eigen-regie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-al-tarazi-e-a-insights-of-residents-satisfaction-and-well-being-associ",
+      "titel": "Al-Tarazi e.a. (2025) – Residents' Satisfaction and Well-being & Architectural Design of Domestic Buildings",
+      "referentie": "Al-Tarazi e.a. (2025) – Residents' Satisfaction and Well-being & Architectural Design of Domestic Buildings",
+      "jaar": 2025,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:woontevredenheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-allcott-2011-social-norms-and-energy-conservation",
+      "titel": "Allcott (2011) – Social norms and energy conservation",
+      "referentie": "Allcott (2011) – Social norms and energy conservation",
+      "jaar": 2011,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:duurzaam-energiegebruik"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-andrews-e-a-2025-adult-skills-and-productivity-new-evidence-from-piaac",
+      "titel": "Andrews, Égert & de La Maisonneuve (2025) – Adult skills and productivity: New evidence from PIAAC 2023",
+      "referentie": "Andrews, Égert & de La Maisonneuve (2025) – Adult skills and productivity: New evidence from PIAAC 2023",
+      "jaar": 2025,
+      "url": null,
+      "soort": "wetenschappelijk artikel (OECD Economics Department Working Paper No. 1834)",
+      "effecten": [
+        "energiearmoede:arbeidsvaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-aydin-e-a-2018-information-provision-energy-consumption-field-experiment",
+      "titel": "Aydin e.a. (2018) – Information provision and energy consumption: Evidence from a field experiment",
+      "referentie": "Aydin, E., Brounen, D., & Kok, N. (2018). Information provision and energy consumption: Evidence from a field experiment. *Energy Economics*, 71, 403–410.",
+      "jaar": 2018,
+      "url": "https://doi.org/10.1016/j.eneco.2018.03.008",
+      "soort": "wetenschappelijk artikel (veldexperiment)",
+      "effecten": [
+        "energiearmoede:duurzaam-energiegebruik"
+      ],
+      "bewijsniveau": 2,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 (Crossref en OpenAlex) | bewijsniveau: veldexperiment (toewijzing niet in de samenvatting) | deelvragen A2, A3",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-02"
+      },
+      "kernpunten": [
+        "Deelnemers kregen in twee fasen verbruiksfeedback via een in-home display (abstract).",
+        "Informatie verlaagde het elektriciteitsverbruik met gemiddeld ongeveer 20% ten opzichte van niet-behandelde huishoudens (abstract).",
+        "Het effect verschilt naar tijdstip en binnen de groep: de meeste besparing valt buiten de piekuren en bij oudere huishoudens die sterk op besparen gericht zijn (abstract)."
+      ]
+    },
+    {
+      "id": "LIT-balestra-en-sultan-2013-home-sweet-home-the-determinants-of-residentia",
+      "titel": "Balestra & Sultan (2013) – Home Sweet Home: The Determinants of Residential Satisfaction and its Relation with Well-being",
+      "referentie": "Balestra & Sultan (2013) – Home Sweet Home: The Determinants of Residential Satisfaction and its Relation with Well-being",
+      "jaar": 2013,
+      "url": null,
+      "soort": "beleidsrapport (OECD working paper)",
+      "effecten": [
+        "energiearmoede:woontevredenheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-bandura-1977-self-efficacy-toward-a-unifying-theory-of-behavioral-chan",
+      "titel": "Bandura (1977) — Self-efficacy: Toward a Unifying Theory of Behavioral Change",
+      "referentie": "Bandura (1977) — Self-efficacy: Toward a Unifying Theory of Behavioral Change",
+      "jaar": 1977,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:geholpenheid-eigen-regie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-baranyi-e-a-2020-the-longitudinal-associations-of-perceived-neighborho",
+      "titel": "Baranyi e.a. (2020) — Perceived Neighborhood Disorder, Lack of Social Cohesion and Depression",
+      "referentie": "Baranyi e.a. (2020) — Perceived Neighborhood Disorder, Lack of Social Cohesion and Depression",
+      "jaar": 2020,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:buurtcohesie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-basu-e-a-2015-cost-effectiveness-of-the-chronic-disease-self-managemen",
+      "titel": "Basu e.a. (2015) — Cost-Effectiveness of the Chronic Disease Self-Management Program",
+      "referentie": "Basu e.a. (2015) — Cost-Effectiveness of the Chronic Disease Self-Management Program",
+      "jaar": 2015,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:geholpenheid-eigen-regie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-bdaa68d1-en",
+      "titel": "OECD (2024) — Survey of Adult Skills 2023, Country Note Nederland",
+      "referentie": "OECD (2024) — Survey of Adult Skills 2023, Country Note Nederland",
+      "jaar": 2024,
+      "url": null,
+      "soort": "beleidsrapport (OECD PIAAC country note)",
+      "effecten": [
+        "energiearmoede:persoonlijke-ontwikkeling"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-beis-2020-heat-energy-efficiency-smart-technology-and-health-a-review",
+      "titel": "BEIS/RAND Europe (2020) – Heat, energy efficiency, smart technology and health",
+      "referentie": "BEIS/RAND Europe (2020) – Heat, energy efficiency, smart technology and health",
+      "jaar": 2020,
+      "url": null,
+      "soort": "beleidsrapport (evidence review)",
+      "effecten": [
+        "energiearmoede:duurzaam-energiegebruik"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-berretta-e-a-2021-residential-energy-efficiency-interventions-meta-analysis",
+      "titel": "Berretta e.a. (2021) – Residential energy efficiency interventions: A meta-analysis of effectiveness studies",
+      "referentie": "Berretta, M., Furgeson, J., Wu, Y., Zamawe, C., Hamilton, I., & Eyers, J. (2021). Residential energy efficiency interventions: A meta-analysis of effectiveness studies. *Campbell Systematic Reviews*, 17(4), cl2.1206.",
+      "jaar": 2021,
+      "url": "https://doi.org/10.1002/cl2.1206",
+      "soort": "wetenschappelijk artikel (systematische review en meta-analyse, Campbell Collaboration)",
+      "effecten": [
+        "energiearmoede:duurzaam-energiegebruik",
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": 4,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 (Crossref en OpenAlex) | bewijsniveau: meta-analyse (RCT's en quasi-experimenten) | deelvragen A1, A2",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-02"
+      },
+      "kernpunten": [
+        "Primaire uitkomsten: energiegebruik, betaalbaarheid van energie, CO2-uitstoot en luchtkwaliteit; 16 studies (RCT's en quasi-experimenten) (abstract).",
+        "Twee studies naar efficiënte verlichting vonden een significante daling van het elektriciteitsgebruik (Hedges' g = −0,29; 95%-BI −0,48 tot −0,10), beide niet met laag risico op bias (abstract).",
+        "Zolder- en dakisolatie gaf gemiddeld een klein, niet-significant effect; twee studies installeerden waarschijnlijk weinig isolatie (minder dan 75 mm) (abstract).",
+        "Een pakket maatregelen verlaagde het energiegebruik significant (Hedges' g = −0,36); in de twee studies met laag risico op bias, vooral bij lage inkomens, g = −0,16 (abstract).",
+        "Hetzelfde soort maatregel gaf in verschillende studies verschillende effecten: het effect hangt af van uitvoering en context (abstract).",
+        "Ingenieursmodellen overschatten vaak de werkelijke besparing (abstract, achtergrond)."
+      ]
+    },
+    {
+      "id": "LIT-bijlage-1-analyse-toereikendheid-inkomen-op-sociaal-minimum",
+      "titel": "Bijlage 1 – Analyse toereikendheid inkomen op sociaal minimum (kabinet, 2025)",
+      "referentie": "Bijlage 1 – Analyse toereikendheid inkomen op sociaal minimum (kabinet, 2025)",
+      "jaar": 2025,
+      "url": null,
+      "soort": "beleidsrapport",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-bijlage-13-onderzoeksrapport-internationale-verkenning-beleidsinterven",
+      "titel": "Knol e.a. – Problematische schulden: internationale verkenning beleidsinterventies (2024)",
+      "referentie": "Knol e.a. – Problematische schulden: internationale verkenning beleidsinterventies (2024)",
+      "jaar": 2024,
+      "url": null,
+      "soort": "beleidsrapport",
+      "effecten": [
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-boevink-e-a-2017-empowerment-according-to-persons-with-severe-mental-i",
+      "titel": "Boevink e.a. (2017) — Netherlands Empowerment List (NEL)",
+      "referentie": "Boevink e.a. (2017) — Netherlands Empowerment List (NEL)",
+      "jaar": 2017,
+      "url": null,
+      "soort": "wetenschappelijk artikel (meetinstrument-ontwikkeling)",
+      "effecten": [
+        "energiearmoede:persoonlijke-ontwikkeling"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-bonaiuto-e-a-1999-multidimensional-perception-of-residential-environme",
+      "titel": "Bonaiuto e.a. (1999) – Multidimensional Perception of Residential Environment Quality and Neighbourhood Attachment",
+      "referentie": "Bonaiuto e.a. (1999) – Multidimensional Perception of Residential Environment Quality and Neighbourhood Attachment",
+      "jaar": 1999,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:woontevredenheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-botha-en-dahmann-2023-locus-of-control-self-control-and-health-outcome",
+      "titel": "Botha & Dahmann (2023) — Locus of control, self-control, and health outcomes",
+      "referentie": "Botha, F., & Dahmann, S. C. (2024). Locus of control, self-control, and health outcomes. *SSM - Population Health*, 25, 101566.",
+      "jaar": 2023,
+      "url": "https://doi.org/10.1016/j.ssmph.2023.101566",
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:geholpenheid-eigen-regie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-brady-e-a-2013-a-meta-analysis-of-health-status-health-behaviors-and-h",
+      "titel": "Brady e.a. (2013) — Meta-Analysis of CDSMP Outcomes",
+      "referentie": "Brady e.a. (2013) — Meta-Analysis of CDSMP Outcomes",
+      "jaar": 2013,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:geholpenheid-eigen-regie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-breedvelt-e-a-2022-the-effects-of-neighbourhood-social-cohesion-on-pre",
+      "titel": "Breedvelt e.a. (2022) — Neighbourhood Social Cohesion and Preventing Depression/Anxiety in Young People",
+      "referentie": "Breedvelt e.a. (2022) — Neighbourhood Social Cohesion and Preventing Depression/Anxiety in Young People",
+      "jaar": 2022,
+      "url": null,
+      "soort": "wetenschappelijk artikel (review)",
+      "effecten": [
+        "energiearmoede:buurtcohesie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-buckner-john-1988-the-development-of-an-instrument-to-measure-neighbor",
+      "titel": "Buckner (1988) — Neighborhood Cohesion Instrument",
+      "referentie": "Buckner (1988) — Neighborhood Cohesion Instrument",
+      "jaar": 1988,
+      "url": null,
+      "soort": "wetenschappelijk artikel (meetinstrument-ontwikkeling)",
+      "effecten": [
+        "energiearmoede:buurtcohesie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-burley-e-a-2022-healthcare-income-maximisation-review",
+      "titel": "Burley e.a. (2022) – Connecting Healthcare with Income Maximisation Services: A Systematic Review on the Health, Wellbeing and Financial Impacts for Families with Young Children",
+      "referentie": "Burley, J., Samir, N., Price, A., Parker, A., Zhu, A., Eapen, V., Contreras-Suarez, D., Schreurs, N., Lawson, K., Lingam, R., Grace, R., Raman, S., Kemp, L., Bishop, R., Goldfeld, S., & Woolfenden, S. (2022). Connecting Healthcare with Income Maximisation Services: A Systematic Review on the Health, Wellbeing and Financial Impacts for Families with Young Children. *International Journal of Environmental Research and Public Health*, 19(11), 6425.",
+      "jaar": 2022,
+      "url": "https://doi.org/10.3390/ijerph19116425",
+      "soort": "wetenschappelijk artikel (systematische review, PRISMA)",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk",
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": 3,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 (Crossref en OpenAlex) | bewijsniveau: systematische review | deelvragen A4",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-02"
+      },
+      "kernpunten": [
+        "Zes studies (vijf unieke steekproeven), samen 11.603 gezinnen in hoge-inkomenslanden (abstract).",
+        "Een Schotse voor-nameting (4.805 doorverwijzingen door wijkverpleegkundigen en verloskundigen naar geldadvies) rapporteerde een gemiddelde jaarlijkse opbrengst van £1.661 en £1.919 per persoon (abstract).",
+        "Een andere Britse voor-nameting met financieel adviseurs in eerstelijnscentra rapporteerde gemiddeld £1.058 per persoon per jaar (abstract).",
+        "De enige RCT vond geen effect op financiële uitkomsten of gezondheid van de moeder, wel kleine tot middelgrote effecten op gezondheid en welzijn van het kind (abstract).",
+        "Hoog risico op bias in de meeste studies; onvoldoende bewijs om de effectiviteit te beoordelen (abstract)."
+      ]
+    },
+    {
+      "id": "LIT-cail-e-a-2024-changes-in-perceived-neighborhood-social-cohesion-and-se",
+      "titel": "Cail e.a. (2024) — Changes in Perceived Neighborhood Social Cohesion and Self-Assessed Health",
+      "referentie": "Cail, V., Oude Groeniger, J., Beenackers, M. A., & van Lenthe, F. J. (2024). Changes in perceived neighborhood social cohesion and self-assessed health: 17-year follow-up of the Dutch GLOBE study. *European Journal of Public Health*, 34(6), 1079–1085.",
+      "jaar": 2024,
+      "url": "https://doi.org/10.1093/eurpub/ckae168",
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:buurtcohesie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-cail-e-a-2026-exploring-how-the-interplay-between-neighborhood-percept",
+      "titel": "Cail e.a. (2026) — Interplay Between Neighborhood Perceptions and Social Cohesion and Self-Assessed Health",
+      "referentie": "Cail, V., Oude Groeniger, J., Beenackers, M. A., & van Lenthe, F. J. (2026). Exploring How the Interplay Between Neighborhood Perceptions and Social Cohesion Relates to Self-Assessed Health: A Four-Way Decomposition with a 10-Year Follow Up. *Journal of Urban Health*, 103(2), 406–415.",
+      "jaar": 2026,
+      "url": "https://doi.org/10.1007/s11524-026-01083-1",
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:buurtcohesie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-card-e-a-2010-active-labour-market-policy-evaluations-a-meta-analysis",
+      "titel": "Card, Kluve & Weber (2010) – Active Labour Market Policy Evaluations: A Meta-Analysis",
+      "referentie": "Card, Kluve & Weber (2010) – Active Labour Market Policy Evaluations: A Meta-Analysis",
+      "jaar": 2010,
+      "url": null,
+      "soort": "wetenschappelijk artikel (meta-analyse, The Economic Journal)",
+      "effecten": [
+        "energiearmoede:arbeidsvaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-card-e-a-what-works-a-meta-analysis-of-recent-active-labor-market-prog",
+      "titel": "Card, Kluve & Weber (2015) – What Works? A Meta-Analysis of Recent Active Labor Market Program Evaluations",
+      "referentie": "Card, Kluve & Weber (2015) – What Works? A Meta-Analysis of Recent Active Labor Market Program Evaluations",
+      "jaar": 2015,
+      "url": null,
+      "soort": "wetenschappelijk artikel (meta-analyse, IZA Discussion Paper No. 9236; later JEEA)",
+      "effecten": [
+        "energiearmoede:arbeidsvaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-cbs-methodology-report-energy-poverty-monitor",
+      "titel": "CBS (2023) – Methodology Report Energy Poverty Monitor",
+      "referentie": "CBS (2023) – Methodology Report Energy Poverty Monitor",
+      "jaar": 2023,
+      "url": null,
+      "soort": "meetinstrument (methodologierapport)",
+      "effecten": [
+        "energiearmoede:duurzaam-energiegebruik"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-chen-e-a-2001-validation-of-a-new-general-self-efficacy-scale",
+      "titel": "Chen e.a. (2001) — Validation of a New General Self-Efficacy Scale",
+      "referentie": "Chen e.a. (2001) — Validation of a New General Self-Efficacy Scale",
+      "jaar": 2001,
+      "url": null,
+      "soort": "meetinstrument",
+      "effecten": [
+        "energiearmoede:geholpenheid-eigen-regie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-christensen-e-a-2020-the-cost-of-mental-disorders-a-systematic-review",
+      "titel": "Christensen e.a. (2020) – The cost of mental disorders: a systematic review",
+      "referentie": "Christensen e.a. (2020) – The cost of mental disorders: a systematic review",
+      "jaar": 2020,
+      "url": null,
+      "soort": "wetenschappelijk artikel (systematische review, Epidemiology and Psychiatric Sciences)",
+      "effecten": [
+        "energiearmoede:mentale-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-christensen-e-a-2022-the-cost-of-mental-disorders-in-denmark-a-registe",
+      "titel": "Christensen e.a. (2022) – The cost of mental disorders in Denmark: a register-based study",
+      "referentie": "Christensen, M. K., McGrath, J. J., Momen, N. C., Whiteford, H. A., Weye, N., Agerbo, E., Pedersen, C. B., Mortensen, P. B., Plana-Ripoll, O., & Iburg, K. M. (2022). The cost of mental disorders in Denmark: a register-based study. *npj Mental Health Research*, 1(1), 1.",
+      "jaar": 2022,
+      "url": "https://doi.org/10.1038/s44184-022-00001-y",
+      "soort": "wetenschappelijk artikel (npj Mental Health Research)",
+      "effecten": [
+        "energiearmoede:mentale-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-clark-e-a-2011-neighborhood-cohesion-is-associated-with-reduced-risk-o",
+      "titel": "Clark e.a. (2011) — Neighborhood Cohesion and Reduced Risk of Stroke Mortality",
+      "referentie": "Clark e.a. (2011) — Neighborhood Cohesion and Reduced Risk of Stroke Mortality",
+      "jaar": 2011,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:buurtcohesie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-co2-interventiebibliotheek",
+      "titel": "CO2 reductie + monetarisatie (interventiebibliotheek)",
+      "referentie": "CO2 reductie + monetarisatie (interventiebibliotheek)",
+      "jaar": null,
+      "url": null,
+      "soort": "rekenmodel + kostenbron",
+      "effecten": [
+        "energiearmoede:co2-reductie",
+        "energiearmoede:duurzaam-energiegebruik"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-coyne-en-denny-2021-retrofit-effectiveness-ireland",
+      "titel": "Coyne & Denny (2021) – Retrofit effectiveness: Evidence from a nationwide residential energy efficiency programme",
+      "referentie": "Coyne, B., & Denny, E. (2021). Retrofit effectiveness: Evidence from a nationwide residential energy efficiency programme. *Energy Policy*, 159, 112576.",
+      "jaar": 2021,
+      "url": "https://doi.org/10.1016/j.enpol.2021.112576",
+      "soort": "wetenschappelijk artikel (difference-in-differences, registerdata)",
+      "effecten": [
+        "energiearmoede:duurzaam-energiegebruik",
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": 2,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 (Crossref en OpenAlex) | bewijsniveau: difference-in-differences (quasi-experimenteel) | deelvragen A1",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-02"
+      },
+      "kernpunten": [
+        "Energiedata van de hele woning van 8.572 huishoudens over twee jaar, in een algemene woningsteekproef die niet onevenredig in energiearmoede leeft (abstract).",
+        "Renovaties verlagen het energiegebruik met gemiddeld 1.091 kWh per jaar (gegeneraliseerde difference-in-differences) (abstract).",
+        "De grootte van de besparing hangt af van de geïnstalleerde maatregelen (abstract).",
+        "Een tweede controlegroep (woningen die eerder gerenoveerd waren) vangt zelfselectie op (abstract).",
+        "Veel energie-efficiëntietechnieken leveren minder op dan beloofd; de studie wijst op onbedoelde gevolgen van renovatiebeleid (abstract)."
+      ]
+    },
+    {
+      "id": "LIT-cpb-2023-onbenut-recht-een-onderzoek-naar-het-niet-gebruik-van-de-huur",
+      "titel": "CPB (2025) – Onbenut recht: niet-gebruik van huur-, zorgtoeslag en kindgebonden budget",
+      "referentie": "CPB (2025) – Onbenut recht: niet-gebruik van huur-, zorgtoeslag en kindgebonden budget",
+      "jaar": 2025,
+      "url": null,
+      "soort": "beleidsrapport (CPB-publicatie)",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-cpb-discussion-paper-428-problematic-debts-and-ill-health",
+      "titel": "Roos, Diepstraten & Douven – Problematic debts and ill health (CPB, 2021)",
+      "referentie": "Roos, Diepstraten & Douven – Problematic debts and ill health (CPB, 2021)",
+      "jaar": 2021,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-cramm-e-a-2013-the-importance-of-general-self-efficacy-for-the-quality",
+      "titel": "Cramm e.a. (2013) — General Self-Efficacy and Quality of Life of Adolescents",
+      "referentie": "Cramm e.a. (2013) — General Self-Efficacy and Quality of Life of Adolescents",
+      "jaar": 2013,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:geholpenheid-eigen-regie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-cramm-e-a-2013-the-importance-of-neighborhood-social-cohesion-and-soci",
+      "titel": "Cramm e.a. (2013) – Neighborhood social cohesion, social capital en welbevinden ouderen",
+      "referentie": "Cramm e.a. (2013) – Neighborhood social cohesion, social capital en welbevinden ouderen",
+      "jaar": 2013,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-cramm-nieboer-2015-cohesie",
+      "titel": "Cramm & Nieboer (2015) - Sociale cohesie en welbevinden ouderen",
+      "referentie": "Cramm, J. M., & Nieboer, A. P. (2015). Social cohesion and belonging predict the well-being of community-dwelling older people. *BMC Geriatrics*, 15(1), 30.",
+      "jaar": 2015,
+      "url": "https://doi.org/10.1186/s12877-015-0027-y",
+      "soort": "wetenschappelijk artikel (peer-reviewed, BMC Geriatrics)",
+      "effecten": [
+        "energiearmoede:buurtcohesie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-dagevos-met-beleid-vooruit",
+      "titel": "Dagevos e.a. (WODC, 2024) – Met beleid vooruit?",
+      "referentie": "Dagevos e.a. (WODC, 2024) – Met beleid vooruit?",
+      "jaar": 2024,
+      "url": null,
+      "soort": "beleidsrapport",
+      "effecten": [
+        "energiearmoede:integratie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-dagevos-met-beleid-vooruit-bijlagen",
+      "titel": "Dagevos e.a. (WODC, 2024) – Met beleid vooruit? Bijlagen",
+      "referentie": "Dagevos e.a. (WODC, 2024) – Met beleid vooruit? Bijlagen",
+      "jaar": 2024,
+      "url": null,
+      "soort": "beleidsrapport (bijlagen/methodische onderbouwing)",
+      "effecten": [
+        "energiearmoede:integratie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-dare-e-a-2023-how-executive-functioning-and-financial-self-efficacy-pr",
+      "titel": "Dare e.a. (2023) — Financial Self-efficacy and Subjective Financial Well-Being",
+      "referentie": "Dare, S. E., van Dijk, W. W., van Dijk, E., van Dillen, L. F., Gallucci, M., & Simonse, O. (2022). How Executive Functioning and Financial Self-efficacy Predict Subjective Financial Well-Being via Positive Financial Behaviors. *Journal of Family and Economic Issues*, 44(2), 232–248.",
+      "jaar": 2023,
+      "url": "https://doi.org/10.1007/s10834-022-09845-0",
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:geholpenheid-eigen-regie"
+      ],
+      "bewijsniveau": 2,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 (Crossref, doi 10.1007/s10834-022-09845-0) | bewijsniveau: cross-sectionele survey (preregistratie) | deelvraag A5",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-02"
+      },
+      "kernpunten": [
+        "Financiële self-efficacy is sterk positief gerelateerd aan financieel welzijn via positief financieel gedrag (abstract).",
+        "Executief functioneren bleek niet gerelateerd aan financieel welzijn via financieel gedrag, en modereerde niet (abstract).",
+        "Financieel welzijn gemeten als twee componenten: huidige financiële stress en verwachte toekomstige zekerheid (abstract)."
+      ]
+    },
+    {
+      "id": "LIT-de-boer-e-a-2020-how-are-lifestyle-factors-associated-with-socioeconom",
+      "titel": "De Boer e.a. (2020) — Lifestyle en sociaaleconomische verschillen in zorgkosten",
+      "referentie": "De Boer e.a. (2020) — Lifestyle en sociaaleconomische verschillen in zorgkosten",
+      "jaar": 2020,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-de-klerk-e-a-2023-zicht-op-zorgen-kerncijfers-over-de-problemen-hulpbr",
+      "titel": "De Klerk e.a. (2023) – Zicht op zorgen (SCP)",
+      "referentie": "De Klerk e.a. (2023) – Zicht op zorgen (SCP)",
+      "jaar": 2023,
+      "url": null,
+      "soort": "beleidsrapport (SCP-publicatie)",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-de-oliveira-e-a-2023-the-role-of-mental-health-on-workplace-productivi",
+      "titel": "De Oliveira e.a. (2023) – The Role of Mental Health on Workplace Productivity",
+      "referentie": "De Oliveira e.a. (2023) – The Role of Mental Health on Workplace Productivity",
+      "jaar": 2023,
+      "url": null,
+      "soort": "wetenschappelijk artikel (critical review, Applied Health Economics and Health Policy)",
+      "effecten": [
+        "energiearmoede:mentale-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-dekker-e-a-2011-residential-satisfaction-housing-estates-european-cities",
+      "titel": "Dekker e.a. (2011) – Residential Satisfaction in Housing Estates in European Cities: A Multi-level Research Approach",
+      "referentie": "Dekker, K., de Vos, S., Musterd, S., & van Kempen, R. (2011). Residential Satisfaction in Housing Estates in European Cities: A Multi-level Research Approach. *Housing Studies*, 26(04), 479–499.",
+      "jaar": 2011,
+      "url": "https://doi.org/10.1080/02673037.2011.559751",
+      "soort": "wetenschappelijk artikel (multilevelanalyse, surveydata)",
+      "effecten": [
+        "energiearmoede:woontevredenheid",
+        "energiearmoede:buurtcohesie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-delmas-e-a-information-strategies-and-energy-conservation-behavior-a-m",
+      "titel": "Delmas e.a. (2013) – Information strategies and energy conservation behavior (meta-analyse)",
+      "referentie": "Delmas e.a. (2013) – Information strategies and energy conservation behavior (meta-analyse)",
+      "jaar": 2013,
+      "url": null,
+      "soort": "wetenschappelijk artikel (meta-analyse / working paper UCLA)",
+      "effecten": [
+        "energiearmoede:duurzaam-energiegebruik"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-deloitte-nl-fsi-financie-le-gezondheid-van-nederlandse-huishoudens-in",
+      "titel": "Deloitte – Financiële gezondheid van Nederlandse huishoudens in 2025 (5 jaar onderzoek, 2026)",
+      "referentie": "Deloitte – Financiële gezondheid van Nederlandse huishoudens in 2025 (5 jaar onderzoek, 2026)",
+      "jaar": 2026,
+      "url": null,
+      "soort": "praktijkrapport",
+      "effecten": [
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-deloitte-nl-fsi-financiele-gezondheid-nederland-rapport",
+      "titel": "Deloitte – Herstel van Balans: De financiële gezondheid van Nederland in onzekere tijden (2023)",
+      "referentie": "Deloitte – Herstel van Balans: De financiële gezondheid van Nederland in onzekere tijden (2023)",
+      "jaar": 2023,
+      "url": null,
+      "soort": "praktijkrapport",
+      "effecten": [
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-dineen-griffin-e-a-2019-helping-patients-help-themselves-a-systematic",
+      "titel": "Dineen-Griffin e.a. (2019) — Helping Patients Help Themselves",
+      "referentie": "Dineen-Griffin e.a. (2019) — Helping Patients Help Themselves",
+      "jaar": 2019,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:geholpenheid-eigen-regie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-ding-e-a-2017-the-economic-burden-of-physical-inactivity-a-systematic",
+      "titel": "Ding e.a. (2017) — The Economic Burden of Physical Inactivity",
+      "referentie": "Ding e.a. (2017) — The Economic Burden of Physical Inactivity",
+      "jaar": 2017,
+      "url": null,
+      "soort": "wetenschappelijk artikel (systematische review)",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-drewry-e-a-2023-a-systematic-review-of-electronic-community-resource-r",
+      "titel": "Drewry e.a. (2023) – Systematic review of Electronic Community Resource Referral Systems",
+      "referentie": "Drewry e.a. (2023) – Systematic review of Electronic Community Resource Referral Systems",
+      "jaar": 2023,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-duijvestijn-e-a-2023-impact-of-physical-activity-on-healthcare-costs-a",
+      "titel": "Duijvestijn e.a. (2023) — Impact of Physical Activity on Healthcare Costs",
+      "referentie": "Duijvestijn, M., de Wit, G. A., van Gils, P. F., & Wendel-Vos, G. C. W. (2023). Impact of physical activity on healthcare costs: a systematic review. *BMC Health Services Research*, 23(1), 572.",
+      "jaar": 2023,
+      "url": "https://doi.org/10.1186/s12913-023-09556-8",
+      "soort": "wetenschappelijk artikel (systematische review)",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-ehsan-e-a-2019-social-capital-and-health-a-systematic-review-of-system",
+      "titel": "Ehsan e.a. (2019) – Social capital and health: a systematic review of systematic reviews",
+      "referentie": "Ehsan e.a. (2019) – Social capital and health: a systematic review of systematic reviews",
+      "jaar": 2019,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-engstrom-e-a-2019-increasing-take-up-housing-allowance-field-experiment",
+      "titel": "Engström e.a. (2019) – Increasing the Take-Up of the Housing Allowance Among Swedish Pensioners: A Field Experiment",
+      "referentie": "Engström, P., Forsell, E., Hagen, J., & Stefánsson, A. (2019). Increasing the take-up of the housing allowance among Swedish pensioners: a field experiment. *International Tax and Public Finance*, 26(6), 1353–1382.",
+      "jaar": 2019,
+      "url": "https://doi.org/10.1007/s10797-019-09538-9",
+      "soort": "wetenschappelijk artikel (gerandomiseerd veldexperiment)",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk",
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": 4,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 (Crossref en OpenAlex) | bewijsniveau: gerandomiseerd veldexperiment (RCT) | deelvragen A4",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-02"
+      },
+      "kernpunten": [
+        "Eenvoudige informatiebrieven verhoogden het aantal aanvragen en de toekenning significant (abstract).",
+        "Aanvraagpercentage in de controlegroep 1,4%, in de behandelgroepen 9,9 tot 12,1% (abstract).",
+        "In de controlegroep werden bijna 3 van de 4 aanvragen toegekend, in de behandelgroepen werd tot 50% afgewezen, vooral door vermogen dat de uitvoerder vooraf niet kan zien (abstract).",
+        "Informatiecampagnes om niet-gebruik te verminderen moeten zorgvuldig worden opgezet als de doelgroep niet precies bekend is (abstract)."
+      ]
+    },
+    {
+      "id": "LIT-ettman-e-a-2023-financial-strain-depression-us-scoping-review",
+      "titel": "Ettman e.a. (2023) – Financial strain and depression in the U.S.: a scoping review",
+      "referentie": "Ettman, C. K., Fan, A. Y., Philips, A. P., Adam, G. P., Ringlein, G., Clark, M. A., Wilson, I. B., Vivier, P. M., & Galea, S. (2023). Financial strain and depression in the U.S.: a scoping review. *Translational Psychiatry*, 13(1), 168.",
+      "jaar": 2023,
+      "url": "https://doi.org/10.1038/s41398-023-02460-z",
+      "soort": "wetenschappelijk artikel (scoping review van longitudinale studies)",
+      "effecten": [
+        "energiearmoede:financiele-gezondheid",
+        "energiearmoede:mentale-gezondheid"
+      ],
+      "bewijsniveau": 3,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 (Crossref en OpenAlex) | bewijsniveau: review (scoping review) | deelvragen A6",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-02"
+      },
+      "kernpunten": [
+        "58 longitudinale, kwantitatieve studies bij volwassenen in de VS (abstract).",
+        "83% van de studies (48) vond een significant positief verband tussen geldstress en depressie; acht hadden gemengde resultaten, één geen verband (abstract).",
+        "Vijf studies toetsten interventies; werkzaam waren hulp om de financiële situatie te verbeteren (bijv. werk vinden), cognitieve gedragstechnieken en het inschakelen van steun (abstract).",
+        "Depressie werd consistent gedefinieerd, geldstress niet (abstract)."
+      ]
+    },
+    {
+      "id": "LIT-evidence-review-sectoral-employment-2222022-0",
+      "titel": "J-PAL/Poverty Action Lab (2022) – Sectoral employment programs as a path to quality jobs",
+      "referentie": "J-PAL/Poverty Action Lab (2022) – Sectoral employment programs as a path to quality jobs",
+      "jaar": 2022,
+      "url": null,
+      "soort": "beleidsrapport (evidence-review van RCT-bewijs)",
+      "effecten": [
+        "energiearmoede:arbeidsvaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-financial-wellbeing-2023",
+      "titel": "Cebr voor Aegon – Financial Wellbeing & Productivity in the Workplace (2023)",
+      "referentie": "Cebr voor Aegon – Financial Wellbeing & Productivity in the Workplace (2023)",
+      "jaar": 2023,
+      "url": null,
+      "soort": "praktijkrapport",
+      "effecten": [
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-florence-2025-from-data-to-skills-policy",
+      "titel": "OECD (2025) – From data to skills policy: How the Survey of Adult Skills supports policymaking",
+      "referentie": "OECD (2025) – From data to skills policy: How the Survey of Adult Skills supports policymaking",
+      "jaar": 2025,
+      "url": null,
+      "soort": "beleidsrapport (OECD-beleidsbrochure)",
+      "effecten": [
+        "energiearmoede:arbeidsvaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-fmr-71",
+      "titel": "Forced Migration Review, nr. 71 (2023) – Socio-economic integration",
+      "referentie": "Forced Migration Review, nr. 71 (2023) – Socio-economic integration",
+      "jaar": 2023,
+      "url": null,
+      "soort": "praktijkrapport (vaktijdschrift/artikelbundel)",
+      "effecten": [
+        "energiearmoede:integratie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-fone-e-a-2006-an-ecometric-analysis-of-neighbourhood-cohesion",
+      "titel": "Fone e.a. (2006) — An Ecometric Analysis of Neighbourhood Cohesion",
+      "referentie": "Fone, D. L., Farewell, D. M., & Dunstan, F. D. (2006). An ecometric analysis of neighbourhood cohesion. *Population Health Metrics*, 4(1), 17.",
+      "jaar": 2006,
+      "url": "https://doi.org/10.1186/1478-7954-4-17",
+      "soort": "meetinstrument",
+      "effecten": [
+        "energiearmoede:buurtcohesie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-gebruik-en-niet-gebruik-van-toeslagen-in-nederland",
+      "titel": "Berkhout e.a. (CPB, 2019) – Gebruik (en niet-gebruik) van toeslagen in Nederland",
+      "referentie": "Berkhout e.a. (CPB, 2019) – Gebruik (en niet-gebruik) van toeslagen in Nederland",
+      "jaar": 2019,
+      "url": null,
+      "soort": "beleidsrapport (CPB-achtergronddocument)",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-geelen-e-a-2019-apps-energy-saving-smart-meter-netherlands",
+      "titel": "Geelen e.a. (2019) – The use of apps to promote energy saving: a study of smart meter–related feedback in the Netherlands",
+      "referentie": "Geelen, D., Mugge, R., Silvester, S., & Bulters, A. (2019). The use of apps to promote energy saving: a study of smart meter–related feedback in the Netherlands. *Energy Efficiency*, 12(6), 1635–1660.",
+      "jaar": 2019,
+      "url": "https://doi.org/10.1007/s12053-019-09777-z",
+      "soort": "wetenschappelijk artikel (mixed methods: verbruiksmeting, vragenlijst, interviews)",
+      "effecten": [
+        "energiearmoede:duurzaam-energiegebruik"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-glenn-e-a-2021-community-strategies-financial-strain-rapid-review",
+      "titel": "Glenn e.a. (2021) – Community intervention strategies to reduce the impact of financial strain and promote financial well-being: a comprehensive rapid review",
+      "referentie": "Glenn, N. M., Allen Scott, L., Hokanson, T., Gustafson, K., Stoops, M. A., Day, B., & Nykiforuk, C. I. J. (2021). Community intervention strategies to reduce the impact of financial strain and promote financial well-being: a comprehensive rapid review. *Global Health Promotion*, 28(1), 42–50.",
+      "jaar": 2021,
+      "url": "https://doi.org/10.1177/1757975920984182",
+      "soort": "wetenschappelijk artikel (rapid review met omgevingsscan en interviews)",
+      "effecten": [
+        "energiearmoede:financiele-gezondheid",
+        "energiearmoede:geholpenheid-eigen-regie",
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-greene-e-a-2015-when-patient-activation-levels-change-health-outcomes",
+      "titel": "Greene e.a. (2015) – When Patient Activation Levels Change, Health Outcomes and Costs Change, Too",
+      "referentie": "Greene e.a. (2015) – When Patient Activation Levels Change, Health Outcomes and Costs Change, Too",
+      "jaar": 2015,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-grey-e-a-2017-energy-efficiency-investments-low-income-areas-wales",
+      "titel": "Grey e.a. (2017) – The short-term health and psychosocial impacts of domestic energy efficiency investments in low-income areas: a controlled before and after study",
+      "referentie": "Grey, C. N. B., Jiang, S., Nascimento, C., Rodgers, S. E., Johnson, R., Lyons, R. A., & Poortinga, W. (2017). The short-term health and psychosocial impacts of domestic energy efficiency investments in low-income areas: a controlled before and after study. *BMC Public Health*, 17(1), 140.",
+      "jaar": 2017,
+      "url": "https://doi.org/10.1186/s12889-017-4075-4",
+      "soort": "wetenschappelijk artikel (quasi-experimenteel, gecontroleerde voor- en nameting)",
+      "effecten": [
+        "energiearmoede:financiele-gezondheid",
+        "energiearmoede:woontevredenheid",
+        "energiearmoede:fysieke-gezondheid",
+        "energiearmoede:mentale-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-guideline-for-economic-evaluations-in-healthcare",
+      "titel": "Guideline for economic evaluations in healthcare (2024)",
+      "referentie": "Guideline for economic evaluations in healthcare (2024)",
+      "jaar": 2024,
+      "url": null,
+      "soort": "beleidsrapport / methodische richtlijn",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-guo-e-a-2007-treatment-costs-related-to-bipolar-disorder-and-comorbid",
+      "titel": "Guo e.a. (2007) – Treatment Costs Related to Bipolar Disorder and Comorbid Conditions (Medicaid)",
+      "referentie": "Guo e.a. (2007) – Treatment Costs Related to Bipolar Disorder and Comorbid Conditions (Medicaid)",
+      "jaar": 2007,
+      "url": null,
+      "soort": "wetenschappelijk artikel (Psychiatric Services)",
+      "effecten": [
+        "energiearmoede:mentale-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-haighton-e-a-2019-do-well-domiciliary-welfare-rights-advice-rct",
+      "titel": "Haighton e.a. (2019) – Randomised controlled trial with economic and process evaluations of domiciliary welfare rights advice for socioeconomically disadvantaged older people recruited via primary health care (the Do-Well study)",
+      "referentie": "Haighton, C., Moffatt, S., Howel, D., Steer, M., Becker, F., Bryant, A., Lawson, S., McColl, E., Vale, L., Milne, E., Aspray, T., & White, M. (2019). Randomised controlled trial with economic and process evaluations of domiciliary welfare rights advice for socioeconomically disadvantaged older people recruited via primary health care (the Do-Well study). *Public Health Research*, 7(3), 1–228.",
+      "jaar": 2019,
+      "url": "https://doi.org/10.3310/phr07030",
+      "soort": "wetenschappelijk rapport (pragmatische RCT met economische en procesevaluatie, NIHR)",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk",
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-halling-en-baekgaard-2024-administrative-burden-in-citizen-state-inter",
+      "titel": "Halling & Baekgaard (2024) – Administrative Burden in Citizen–State Interactions",
+      "referentie": "Halling & Baekgaard (2024) – Administrative Burden in Citizen–State Interactions",
+      "jaar": 2024,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-handboek-milieuprijzen-2023",
+      "titel": "CE Delft (2023) – Handboek Milieuprijzen 2023",
+      "referentie": "CE Delft (2023) – Handboek Milieuprijzen 2023",
+      "jaar": 2023,
+      "url": null,
+      "soort": "beleidsrapport / meetinstrument (kengetallen)",
+      "effecten": [
+        "energiearmoede:duurzaam-energiegebruik"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-hanse-n-e-a-2025-self-rated-health-as-a-predictor-of-mortality-and-hea",
+      "titel": "Hansén e.a. (2025) — Self-rated health als voorspeller van sterfte en zorggebruik",
+      "referentie": "Hansén e.a. (2025) — Self-rated health als voorspeller van sterfte en zorggebruik",
+      "jaar": 2025,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-hays-e-a-2017-two-item-promis-global-physical-and-mental-health-scales",
+      "titel": "Hays e.a. (2017) — Two-item PROMIS® global physical and mental health scales",
+      "referentie": "Hays, R. D., Schalet, B. D., Spritzer, K. L., & Cella, D. (2017). Two-item PROMIS® global physical and mental health scales. *Journal of Patient-Reported Outcomes*, 1(1), 2.",
+      "jaar": 2017,
+      "url": "https://doi.org/10.1186/s41687-017-0003-8",
+      "soort": "meetinstrument (validatiestudie)",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-honicke-e-a-2023-the-self-efficacy-and-academic-performance-reciprocal",
+      "titel": "Honicke e.a. (2023) — Self-efficacy and Academic Performance Reciprocal Relationship",
+      "referentie": "Honicke e.a. (2023) — Self-efficacy and Academic Performance Reciprocal Relationship",
+      "jaar": 2023,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:geholpenheid-eigen-regie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-howden-chapman-e-a-2008-improved-home-heating-asthma-rct",
+      "titel": "Howden-Chapman e.a. (2008) – Effects of improved home heating on asthma in community dwelling children: randomised controlled trial",
+      "referentie": "Howden-Chapman, P., Pierse, N., Nicholls, S., Gillespie-Bennett, J., Viggers, H., Cunningham, M., Phipps, R., Boulic, M., Fjallstrom, P., Free, S., Chapman, R., Lloyd, B., Wickens, K., Shields, D., Baker, M., Cunningham, C., Woodward, A., Bullen, C., & Crane, J. (2008). Effects of improved home heating on asthma in community dwelling children: randomised controlled trial. *BMJ*, 337, a1411.",
+      "jaar": 2008,
+      "url": "https://doi.org/10.1136/bmj.a1411",
+      "soort": "wetenschappelijk artikel (gerandomiseerd gecontroleerd onderzoek)",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-hu-e-a-2022-housing-difficulties-health-life-satisfaction",
+      "titel": "Hu e.a. (2022) – Housing difficulties, health status and life satisfaction",
+      "referentie": "Hu, M., Su, Y., & Yu, X. (2022). Housing difficulties, health status and life satisfaction. *Frontiers in Psychology*, 13, 1024875.",
+      "jaar": 2022,
+      "url": "https://doi.org/10.3389/fpsyg.2022.1024875",
+      "soort": "wetenschappelijk artikel (paneldata, China Family Panel Studies)",
+      "effecten": [
+        "energiearmoede:woontevredenheid",
+        "energiearmoede:fysieke-gezondheid",
+        "energiearmoede:mentale-gezondheid"
+      ],
+      "bewijsniveau": 2,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 (Crossref en OpenAlex) | bewijsniveau: paneldata (observationeel) | deelvragen B3",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-02"
+      },
+      "kernpunten": [
+        "Huishoudens met woonproblemen zijn minder tevreden met hun leven dan huishoudens zonder, na correctie voor demografische en sociaaleconomische kenmerken en county- en jaar-fixed effects (abstract).",
+        "Woonproblemen schaden de fysieke en psychische gezondheid, wat het lagere welzijn deels verklaart (abstract).",
+        "Ook na correctie voor gezondheid blijft levenstevredenheid negatief samenhangen met woonproblemen (abstract)."
+      ]
+    },
+    {
+      "id": "LIT-huang-e-a-2023-relationship-between-self-efficacy-social-rhythm-and-me",
+      "titel": "Huang e.a. (2023)",
+      "referentie": "Huang e.a. (2023)",
+      "jaar": 2023,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:geholpenheid-eigen-regie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-infographic-wat-levert-sport-en-bewegen-op",
+      "titel": "Infographic — Wat levert sporten en bewegen op? (Kenniscentrum Sport & Bewegen, 2021)",
+      "referentie": "Infographic — Wat levert sporten en bewegen op? (Kenniscentrum Sport & Bewegen, 2021)",
+      "jaar": 2021,
+      "url": null,
+      "soort": "praktijkrapport (infographic)",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-integratie-en-samenleven-2024",
+      "titel": "CBS (2024) – Integratie en samenleven 2024",
+      "referentie": "CBS (2024) – Integratie en samenleven 2024",
+      "jaar": 2024,
+      "url": null,
+      "soort": "beleidsrapport (statistiekpublicatie)",
+      "effecten": [
+        "energiearmoede:integratie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-jannesari-e-a-2020-post-migration-social-environmental-factors-associa",
+      "titel": "Jannesari e.a. (2020) – Post-migration Social–Environmental Factors and Mental Health of Asylum Seekers",
+      "referentie": "Jannesari, S., Hatch, S., Prina, M., & Oram, S. (2020). Post-migration Social–Environmental Factors Associated with Mental Health Problems Among Asylum Seekers: A Systematic Review. *Journal of Immigrant and Minority Health*, 22(5), 1055–1064.",
+      "jaar": 2020,
+      "url": "https://doi.org/10.1007/s10903-020-01025-2",
+      "soort": "wetenschappelijk artikel (systematische review)",
+      "effecten": [
+        "energiearmoede:integratie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-kadden-en-litt-2011-the-role-of-self-efficacy-in-the-treatment-of-subs",
+      "titel": "Kadden en Litt (2011)",
+      "referentie": "Kadden en Litt (2011)",
+      "jaar": 2011,
+      "url": null,
+      "soort": "wetenschappelijk artikel (review)",
+      "effecten": [
+        "energiearmoede:geholpenheid-eigen-regie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-kanfer-e-a-2001-job-search-and-employment-a-personality-motivational-a",
+      "titel": "Kanfer, Wanberg & Kantrowitz (2001) — Job search: personality-motivational meta-analyse",
+      "referentie": "Kanfer, Wanberg & Kantrowitz (2001) — Job search: personality-motivational meta-analyse",
+      "jaar": 2001,
+      "url": null,
+      "soort": "wetenschappelijk artikel (meta-analyse)",
+      "effecten": [
+        "energiearmoede:persoonlijke-ontwikkeling"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-kansrijk-integratiebeleid",
+      "titel": "Kansrijk integratiebeleid op de arbeidsmarkt (CPB & SCP, 2020)",
+      "referentie": "Centraal Planbureau & Sociaal en Cultureel Planbureau (2020). *Kansrijk integratiebeleid op de",
+      "jaar": 2020,
+      "url": null,
+      "soort": "beleidsrapport (Kansrijk Beleid 2020, CPB & SCP)",
+      "effecten": [
+        "energiearmoede:integratie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-kari-e-a-2023-the-individual-level-productivity-costs-of-physical-inac",
+      "titel": "Kari e.a. (2023) — The Individual-Level Productivity Costs of Physical Inactivity",
+      "referentie": "Kari e.a. (2023) — The Individual-Level Productivity Costs of Physical Inactivity",
+      "jaar": 2023,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-kepper-e-a-2019-the-neighborhood-social-environment-and-physical-activ",
+      "titel": "Kepper e.a. (2019) — The Neighborhood Social Environment and Physical Activity (Scoping Review)",
+      "referentie": "Kepper e.a. (2019) — The Neighborhood Social Environment and Physical Activity (Scoping Review)",
+      "jaar": 2019,
+      "url": null,
+      "soort": "wetenschappelijk artikel (review)",
+      "effecten": [
+        "energiearmoede:buurtcohesie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-kesavayuth-2019-locus",
+      "titel": "Kesavayuth e.a. (2019) - Locus of control, gezondheid en zorggebruik",
+      "referentie": "Kesavayuth, D., Poyago-Theotoky, J., Tran, D. B., & Zikos, V. (2019). *Locus of control, health and",
+      "jaar": 2019,
+      "url": null,
+      "soort": "wetenschappelijk artikel (peer-reviewed, econometrisch panelonderzoek)",
+      "effecten": [
+        "energiearmoede:geholpenheid-eigen-regie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-kiely-e-a-2022-effect-of-social-prescribing-link-workers-on-health-out",
+      "titel": "Kiely e.a. (2022) – Effect of social prescribing link workers on health outcomes and costs",
+      "referentie": "Kiely e.a. (2022) – Effect of social prescribing link workers on health outcomes and costs",
+      "jaar": 2022,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-kim-e-a-2020-perceived-neighborhood-social-cohesion-and-subsequent-hea",
+      "titel": "Kim e.a. (2020) — Perceived Neighborhood Social Cohesion and Subsequent Health/Well-Being in Older Adults",
+      "referentie": "Kim e.a. (2020) — Perceived Neighborhood Social Cohesion and Subsequent Health/Well-Being in Older Adults",
+      "jaar": 2020,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:buurtcohesie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-kim-en-sim-2026-residential-satisfaction-urban-regeneration-multilevel",
+      "titel": "Kim & Sim (2026) – Residential Satisfaction in Urban Regeneration Areas: A Multilevel Approach to Individual- and Neighborhood-Level Factors",
+      "referentie": "Kim, E. J., & Sim, H. (2026). Residential Satisfaction in Urban Regeneration Areas: A Multilevel Approach to Individual- and Neighborhood-Level Factors. *Buildings*, 16(1), 213.",
+      "jaar": 2026,
+      "url": "https://doi.org/10.3390/buildings16010213",
+      "soort": "wetenschappelijk artikel (multilevel, survey en GIS)",
+      "effecten": [
+        "energiearmoede:woontevredenheid",
+        "energiearmoede:buurtcohesie"
+      ],
+      "bewijsniveau": 2,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 (Crossref en OpenAlex) | bewijsniveau: cross-sectioneel surveyonderzoek (observationeel) | deelvragen B4",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-02"
+      },
+      "kernpunten": [
+        "Survey onder 281 volwassen bewoners bij zes buurtvoorzieningen in herstructureringswijken in Daegu, met wijkkenmerken uit GIS (abstract).",
+        "Bewoners die actiever meededen aan activiteiten in de wijk rapporteerden een hogere woontevredenheid (abstract).",
+        "Leeftijdsintegratie in de buurt hing ook samen met hogere tevredenheid (abstract).",
+        "Minder oude woningen en meer groen en water in de wijk hingen samen met hogere woontevredenheid (abstract)."
+      ]
+    },
+    {
+      "id": "LIT-kluve-e-a-2016-do-youth-employment-programs-improve-labor-market-outco",
+      "titel": "Kluve e.a. (2016) – Do Youth Employment Programs Improve Labor Market Outcomes? A Systematic Review",
+      "referentie": "Kluve e.a. (2016) – Do Youth Employment Programs Improve Labor Market Outcomes? A Systematic Review",
+      "jaar": 2016,
+      "url": null,
+      "soort": "wetenschappelijk artikel (systematische review/meta-analyse, IZA Discussion Paper No. 10263)",
+      "effecten": [
+        "energiearmoede:arbeidsvaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-knochelmann-e-a-2020-income-housing-satisfaction-self-rated-health-soep",
+      "titel": "Knöchelmann e.a. (2020) – Income and housing satisfaction and their association with self-rated health in different life stages. A fixed effects analysis using a German panel study",
+      "referentie": "Knöchelmann, A., Seifert, N., Günther, S., Moor, I., & Richter, M. (2020). Income and housing satisfaction and their association with self-rated health in different life stages. A fixed effects analysis using a German panel study. *BMJ Open*, 10(6), e034294.",
+      "jaar": 2020,
+      "url": "https://doi.org/10.1136/bmjopen-2019-034294",
+      "soort": "wetenschappelijk artikel (paneldata, fixed effects)",
+      "effecten": [
+        "energiearmoede:woontevredenheid",
+        "energiearmoede:fysieke-gezondheid",
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-kong-e-a-2026-energy-efficiency-retrofit-older-renters-review",
+      "titel": "Kong e.a. (2026) – Impacts of energy efficiency retrofit interventions on the health and wellbeing of older people who rent their homes: a literature review",
+      "referentie": "Kong, W., Mansour, A., Li, A., & Mason, K. (2026). Impacts of energy efficiency retrofit interventions on the health and wellbeing of older people who rent their homes: a literature review. *Journal of Housing and the Built Environment*, 41(5), 3211–3240.",
+      "jaar": 2026,
+      "url": "https://doi.org/10.1007/s10901-026-10342-1",
+      "soort": "wetenschappelijk artikel (literatuurreview, systematische zoektocht)",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid",
+        "energiearmoede:mentale-gezondheid"
+      ],
+      "bewijsniveau": 3,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 (Crossref en OpenAlex) | bewijsniveau: review (systematische zoektocht, narratieve synthese) | deelvragen B2",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-02"
+      },
+      "kernpunten": [
+        "Zeven studies in de VS, het VK en Spanje; interventies van ramen en deuren vervangen tot weatherisation-programma's (abstract).",
+        "Mentale gezondheid verbeterde bescheiden; het bewijs voor hart- en vaatgezondheid was inconsistent (abstract).",
+        "Spouwmuurisolatie zonder voldoende ventilatie hing samen met slechtere mentale, luchtweg- en algemene gezondheid (abstract).",
+        "Renovaties hingen samen met beter welzijn bij oudere huurders, maar sommige maatregelen kunnen schaden als ze niet goed worden uitgevoerd (abstract)."
+      ]
+    },
+    {
+      "id": "LIT-korteling-e-a-2026-trends-in-the-economic-burden-of-mental-disorders-o",
+      "titel": "Korteling e.a. (2025) – Trends in the economic burden of mental disorders over twelve years (NEMESIS)",
+      "referentie": "Korteling e.a. (2025) – Trends in the economic burden of mental disorders over twelve years (NEMESIS)",
+      "jaar": 2025,
+      "url": null,
+      "soort": "wetenschappelijk artikel (The European Journal of Health Economics, gepubliceerd 2025)",
+      "effecten": [
+        "energiearmoede:mentale-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-kosten-schuldenproblematiek",
+      "titel": "De maatschappelijke kosten van schuldenproblematiek",
+      "referentie": "Jungmann, N., Oomkens, R., Vroonhof, P., Beulen, M., Boog, J., & Van Horssen, C. (2024). *De",
+      "jaar": null,
+      "url": null,
+      "soort": "beleidsrapport (interdepartementaal beleidsonderzoek / IBO)",
+      "effecten": [],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-krhs-sectoral-jole-final",
+      "titel": "Katz, Roth, Hendra & Schaberg (2020/2021) – Why Do Sectoral Employment Programs Work?",
+      "referentie": "Katz, Roth, Hendra & Schaberg (2020/2021) – Why Do Sectoral Employment Programs Work?",
+      "jaar": 2020,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:arbeidsvaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-lazo-green-e-a-2024-interventions-for-cold-homes-rapid-review",
+      "titel": "Lazo Green e.a. (2024) – Interventions for cold homes: a rapid review of the health impacts",
+      "referentie": "Lazo Green, K., Tan, M. M. C., Johnson, E. E., Ahmed, N., Eastaugh, C., Beyer, F., Craig, D., Spiers, G. F., & Hanratty, B. (2024). Interventions for cold homes: a rapid review of the health impacts. *European Journal of Public Health*, 34(4), 682–695.",
+      "jaar": 2024,
+      "url": "https://doi.org/10.1093/eurpub/ckae058",
+      "soort": "wetenschappelijk artikel (rapid review)",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid",
+        "energiearmoede:mentale-gezondheid",
+        "energiearmoede:woontevredenheid",
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": 3,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 (Crossref en OpenAlex) | bewijsniveau: review (rapid review) | deelvragen B2, B1, A1",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-02"
+      },
+      "kernpunten": [
+        "18 studies (19 publicaties) naar structurele, financiële of gedragsinterventies om woningen warmer te maken, bij volwassenen (abstract).",
+        "Structurele interventies hingen samen met betere mentale gezondheid en kwaliteit van leven en minder zorggebruik (abstract).",
+        "Structurele interventies hingen ook samen met meer tevredenheid over de binnentemperatuur, meer sociale contacten en minder financiële problemen (abstract).",
+        "Het effect op fysieke gezondheid verschilde naar leeftijd, geslacht en chronische aandoeningen; welke groepen het meest baat hebben is onduidelijk (abstract).",
+        "Het bewijs voor gedragsinterventies was inconsistent; over financiële interventies is weinig bekend (abstract)."
+      ]
+    },
+    {
+      "id": "LIT-levy-en-janke-2016-health-literacy-and-access-to-care",
+      "titel": "Levy & Janke (2016) – Health Literacy and Access to Care",
+      "referentie": "Levy & Janke (2016) – Health Literacy and Access to Care",
+      "jaar": 2016,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-lins-en-carvalho-2016-sf-36-total-score-as-a-single-measure-of-health",
+      "titel": "Lins en Carvalho (2016) — SF-36 total score als enkele maat voor kwaliteit van leven",
+      "referentie": "Lins en Carvalho (2016) — SF-36 total score als enkele maat voor kwaliteit van leven",
+      "jaar": 2016,
+      "url": null,
+      "soort": "meetinstrument (scoping review)",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-lone-en-bhat-2022-impact-of-financial-literacy-on-financial-well-being",
+      "titel": "Lone en Bhat (2022)",
+      "referentie": "Lone en Bhat (2022)",
+      "jaar": 2022,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:geholpenheid-eigen-regie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-losina-e-a-2017-physical-activity-and-unplanned-illness-related-work-a",
+      "titel": "Losina e.a. (2017) — Bewegen en ongepland ziekteverzuim",
+      "referentie": "Losina e.a. (2017) — Bewegen en ongepland ziekteverzuim",
+      "jaar": 2017,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-lu-e-a-2024-sense-of-belonging-to-community-and-avoidable-hospitalizat",
+      "titel": "Lu e.a. (2024) — Sense of Belonging to Community and Avoidable Hospitalization",
+      "referentie": "Lu e.a. (2024) — Sense of Belonging to Community and Avoidable Hospitalization",
+      "jaar": 2024,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:buurtcohesie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-lynch-e-a-2026-the-health-economics-of-social-prescribing-systematic-r",
+      "titel": "Lynch e.a. (2026) – The Health Economics of Social Prescribing",
+      "referentie": "Lynch e.a. (2026) – The Health Economics of Social Prescribing",
+      "jaar": 2026,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-mcqueen-e-a-2024-a-randomized-controlled-trial-testing-the-effects-of",
+      "titel": "McQueen e.a. (2024) – RCT Social Needs Navigation Intervention",
+      "referentie": "McQueen, A., von Nordheim, D., Caburnay, C., Li, L., Herrick, C., Grimes, L., Broussard, D., Smith, R. E., Lawson, D., Yan, Y., & Kreuter, M. (2024). A Randomized Controlled Trial Testing the Effects of a Social Needs Navigation Intervention on Health Outcomes and Healthcare Utilization among Medicaid Members with Type 2 Diabetes. *International Journal of Environmental Research and Public Health*, 21(7), 936.",
+      "jaar": 2024,
+      "url": "https://doi.org/10.3390/ijerph21070936",
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": 4,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 (Crossref, doi 10.3390/ijerph21070936) | bewijsniveau: RCT | deelvraag A4 (zijdelings: geen effect op gezondheid, sociale behoeften bleven)",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-02"
+      },
+      "kernpunten": [
+        "Deelnemers gerandomiseerd naar usual care (n=239) of social needs navigation (n=234) voor 6 maanden (abstract).",
+        "Navigatiegroep had veel vaker een zorgplan (91,5% vs. 6,7%), maar sociale behoeften bleven in beide groepen bestaan (abstract).",
+        "Geen significante groepsverschillen op HbA1c, kwaliteit van leven of zorggebruik; proactieve verwijzing toonde geen aantoonbare gezondheidswinst in deze steekproef (abstract)."
+      ]
+    },
+    {
+      "id": "LIT-meetstandaard-social-impact",
+      "titel": "Meetstandaard Social Impact - versie 1.0",
+      "referentie": "Meetstandaard Social Impact - versie 1.0",
+      "jaar": null,
+      "url": null,
+      "soort": "meetstandaard/meetinstrument",
+      "effecten": [],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-meijer-e-a-2012-do-neighborhoods-affect-individual-mortality-a-systema",
+      "titel": "Meijer e.a. (2012) — Do Neighborhoods Affect Individual Mortality? (Systematic Review & Meta-Analysis)",
+      "referentie": "Meijer e.a. (2012) — Do Neighborhoods Affect Individual Mortality? (Systematic Review & Meta-Analysis)",
+      "jaar": 2012,
+      "url": null,
+      "soort": "wetenschappelijk artikel (review)",
+      "effecten": [
+        "energiearmoede:buurtcohesie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-middlemiss-e-a-energy-poverty-and-the-energy-transition",
+      "titel": "Middlemiss e.a. – Energy poverty and the energy transition (white paper)",
+      "referentie": "Middlemiss e.a. – Energy poverty and the energy transition (white paper)",
+      "jaar": null,
+      "url": null,
+      "soort": "beleidsrapport (white paper)",
+      "effecten": [
+        "energiearmoede:duurzaam-energiegebruik"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-miller-e-a-2014-financial-capability-meta-analysis-world-bank",
+      "titel": "Miller e.a. (2014) – Can You Help Someone Become Financially Capable? A Meta-Analysis of the Literature",
+      "referentie": "Miller, M., Reichelstein, J., Salas, C., & Zia, B. (2014). Can You Help Someone Become Financially Capable? A Meta-Analysis of the Literature (Policy Research Working Paper No. 6745). World Bank.",
+      "jaar": 2014,
+      "url": "https://doi.org/10.1596/1813-9450-6745",
+      "soort": "werkdocument (meta-analyse, Wereldbank)",
+      "effecten": [
+        "energiearmoede:geholpenheid-eigen-regie",
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-mishra-e-a-2023-the-total-health-gains-and-cost-savings-of-eradicating",
+      "titel": "Mishra e.a. (2023) – The Total Health Gains and Cost Savings of Eradicating Cold Housing in Australia",
+      "referentie": "Mishra e.a. (2023) – The Total Health Gains and Cost Savings of Eradicating Cold Housing in Australia",
+      "jaar": 2023,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:woontevredenheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-mkba-werkwijzer-sociaal-domein",
+      "titel": "UNIVERSEEL_MKBA - Werkwijzer Sociaal domein",
+      "referentie": "UNIVERSEEL_MKBA - Werkwijzer Sociaal domein",
+      "jaar": null,
+      "url": null,
+      "soort": "methode + kostenbron",
+      "effecten": [],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-module-costing-manual",
+      "titel": "Costing manual — Methods and Reference Prices for Economic Evaluations in Healthcare (2024)",
+      "referentie": "Costing manual — Methods and Reference Prices for Economic Evaluations in Healthcare (2024)",
+      "jaar": 2024,
+      "url": null,
+      "soort": "beleidsrapport / methodische richtlijn (kostenhandleiding)",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-monitor-mentale-gezondheid-2025",
+      "titel": "Monitor mentale gezondheid — Landelijke rapportage 2025",
+      "referentie": "van Bon-Martens, M. e.a. (2025). *Monitor mentale gezondheid. Landelijke rapportage 2025.*",
+      "jaar": null,
+      "url": null,
+      "soort": "beleids-/monitorrapport (landelijk)",
+      "effecten": [
+        "energiearmoede:mentale-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-motherway-e-a-2024-energy-efficiency-2024",
+      "titel": "IEA (2024) – Energy Efficiency 2024",
+      "referentie": "IEA (2024) – Energy Efficiency 2024",
+      "jaar": 2024,
+      "url": null,
+      "soort": "beleidsrapport (IEA-marktrapport)",
+      "effecten": [
+        "energiearmoede:duurzaam-energiegebruik"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-moynihan-e-a-2015-administrative-burden-learning-psychological-and-com",
+      "titel": "Moynihan e.a. (2015) – Administrative Burden",
+      "referentie": "Moynihan e.a. (2015) – Administrative Burden",
+      "jaar": 2015,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-mujahid-e-a-2007-assessing-the-measurement-properties-of-neighborhood",
+      "titel": "Mujahid e.a. (2007) — Assessing the Measurement Properties of Neighborhood Scales",
+      "referentie": "Mujahid e.a. (2007) — Assessing the Measurement Properties of Neighborhood Scales",
+      "jaar": 2007,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:buurtcohesie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-nelissen-e-a-2026-financial-strain-depression-nesda",
+      "titel": "Nelissen e.a. (2026) – Caught in a downward spiral? The bidirectional relationship among food insecurity, financial strain, and depression and anxiety: A NESDA study",
+      "referentie": "Nelissen, A. N., Bauduin, S. E., de Bles, N. J., Rius Ottenheim, N., Maas, W. J., Penninx, B. W., van Eeden, W. A., & Giltay, E. J. (2026). Caught in a downward spiral? The bidirectional relationship among food insecurity, financial strain, and depression and anxiety: A NESDA study. *European Psychiatry*, 69(1), e82.",
+      "jaar": 2026,
+      "url": "https://doi.org/10.1192/j.eurpsy.2026.12243",
+      "soort": "wetenschappelijk artikel (longitudinaal cohort, NESDA)",
+      "effecten": [
+        "energiearmoede:financiele-gezondheid",
+        "energiearmoede:mentale-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-ng-e-a-2020-smoking-drinking-diet-and-physical-activity-modifiable-lif",
+      "titel": "Ng e.a. (2020) — Beïnvloedbare leefstijlfactoren en leeftijd tot eerste chronische ziekte",
+      "referentie": "Ng e.a. (2020) — Beïnvloedbare leefstijlfactoren en leeftijd tot eerste chronische ziekte",
+      "jaar": 2020,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-nguyen-e-a-2024-loneliness-and-social-isolation-amongst-refugees-reset",
+      "titel": "Nguyen e.a. (2024) – Loneliness and Social Isolation amongst Resettled Refugees",
+      "referentie": "Nguyen e.a. (2024) – Loneliness and Social Isolation amongst Resettled Refugees",
+      "jaar": 2024,
+      "url": null,
+      "soort": "wetenschappelijk artikel (systematische review)",
+      "effecten": [
+        "energiearmoede:integratie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-nihms482461",
+      "titel": "Sweet, Nandi, Adam & McDade – The High Price of Debt: Household financial debt and its impact on mental and physical health (2013)",
+      "referentie": "Sweet, Nandi, Adam & McDade – The High Price of Debt: Household financial debt and its impact on mental and physical health (2013)",
+      "jaar": 2013,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-oberndorfer-e-a-2022-the-challenges-of-measuring-social-cohesion-in-pu",
+      "titel": "Oberndorfer e.a. (2022) — The challenges of measuring social cohesion in public health research",
+      "referentie": "Oberndorfer e.a. (2022) — The challenges of measuring social cohesion in public health research",
+      "jaar": 2022,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:buurtcohesie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-oecd-2014-mental-health-and-work-netherlands",
+      "titel": "OECD (2014) – Mental Health and Work: Netherlands",
+      "referentie": "OECD (2014) – Mental Health and Work: Netherlands",
+      "jaar": 2014,
+      "url": null,
+      "soort": "beleidsrapport (OECD)",
+      "effecten": [
+        "energiearmoede:mentale-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-oecd-2024-do-adults-have-the-skills-they-need-to-thrive-in-a-changing",
+      "titel": "OECD (2024) – Do Adults Have the Skills They Need to Thrive in a Changing World? (Survey of Adult Skills 2023)",
+      "referentie": "OECD (2024) – Do Adults Have the Skills They Need to Thrive in a Changing World? (Survey of Adult Skills 2023)",
+      "jaar": 2024,
+      "url": null,
+      "soort": "beleidsrapport / meetinstrument (OECD Skills Studies; internationaal survey)",
+      "effecten": [
+        "energiearmoede:arbeidsvaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-oecd-2025-oecd-skills-outlook-2025-building-the-skills-of-the-21st-cen",
+      "titel": "OECD (2025) – OECD Skills Outlook 2025: Building the Skills of the 21st Century for All",
+      "referentie": "OECD (2025) – OECD Skills Outlook 2025: Building the Skills of the 21st Century for All",
+      "jaar": 2025,
+      "url": null,
+      "soort": "beleidsrapport (OECD Skills Outlook)",
+      "effecten": [
+        "energiearmoede:arbeidsvaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-oecd-2025-skills-that-matter-for-success-and-well-being-in-adulthood-e",
+      "titel": "OECD (2025) — Skills that Matter for Success and Well-being in Adulthood",
+      "referentie": "OECD (2025) — Skills that Matter for Success and Well-being in Adulthood",
+      "jaar": 2025,
+      "url": null,
+      "soort": "beleidsrapport (OECD Skills Studies)",
+      "effecten": [
+        "energiearmoede:persoonlijke-ontwikkeling"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-oecd-2025-trends-in-adult-learning-new-data-from-the-2023-survey-of-ad",
+      "titel": "OECD (2025) — Trends in Adult Learning",
+      "referentie": "OECD (2025) — Trends in Adult Learning",
+      "jaar": 2025,
+      "url": null,
+      "soort": "beleidsrapport (OECD Getting Skills Right / PIAAC)",
+      "effecten": [
+        "energiearmoede:persoonlijke-ontwikkeling"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-oecd-2026-how-workers-use-or-don-t-use-their-skills-in-the-workplace",
+      "titel": "OECD (2026) — How Workers Use, or Don't Use, their Skills in the Workplace",
+      "referentie": "OECD (2026) — How Workers Use, or Don't Use, their Skills in the Workplace",
+      "jaar": 2026,
+      "url": null,
+      "soort": "beleidsrapport (OECD Getting Skills Right / PIAAC)",
+      "effecten": [
+        "energiearmoede:persoonlijke-ontwikkeling"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-oecd-en-european-commission-2023-indicators-of-immigrant-integration-2",
+      "titel": "OECD & Europese Commissie (2023) – Indicators of Immigrant Integration: Settling In",
+      "referentie": "OECD & Europese Commissie (2023) – Indicators of Immigrant Integration: Settling In",
+      "jaar": 2023,
+      "url": null,
+      "soort": "beleidsrapport (internationale statistiek/monitoring)",
+      "effecten": [
+        "energiearmoede:integratie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-palacios-e-a-2021-the-impact-of-housing-conditions-on-health-outcomes",
+      "titel": "Palacios e.a. (2021) – The Impact of Housing Conditions on Health Outcomes",
+      "referentie": "Palacios e.a. (2021) – The Impact of Housing Conditions on Health Outcomes",
+      "jaar": 2021,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:woontevredenheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-personal-debt-and-suicidal-ideation",
+      "titel": "Meltzer e.a. – Personal debt and suicidal ideation (2011)",
+      "referentie": "Meltzer e.a. – Personal debt and suicidal ideation (2011)",
+      "jaar": 2011,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-peters-sporten-bewegen",
+      "titel": "De sociaaleconomische waarde van sporten en bewegen (Ecorys, 2021)",
+      "referentie": "Peters, R. (2021). *De sociaaleconomische waarde van sporten en bewegen*. Rotterdam: Ecorys (in opdracht van Kenniscentrum Sport & Bewegen).",
+      "jaar": 2021,
+      "url": null,
+      "soort": "beleidsrapport / praktijkrapport (onderzoek in opdracht van Kenniscentrum Sport & Bewegen)",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-pitkin-derose-en-varda-2009-social-capital-and-health-care-access-a-sy",
+      "titel": "Pitkin Derose & Varda (2009) – Social Capital and Health Care Access",
+      "referentie": "Pitkin Derose & Varda (2009) – Social Capital and Health Care Access",
+      "jaar": 2009,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-prijslijst",
+      "titel": "UNIVERSEEL_Maatschappelijke prijslijst",
+      "referentie": "UNIVERSEEL_Maatschappelijke prijslijst",
+      "jaar": null,
+      "url": null,
+      "soort": "kostenbron (wettelijk/genormeerd)",
+      "effecten": [
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-proper-en-reenen-kosten-en-baten-van-gezondheidsbevordering-op-de-werk",
+      "titel": "Proper, Hamberg-van Reenen & Van den Berg (2012, RIVM) – Kosten en baten van gezondheidsbevordering op de werkplek",
+      "referentie": "Proper, Hamberg-van Reenen & Van den Berg (2012, RIVM) – Kosten en baten van gezondheidsbevordering op de werkplek",
+      "jaar": 2012,
+      "url": null,
+      "soort": "beleidsrapport / praktijkrapport (RIVM briefrapport 270221001/2012)",
+      "effecten": [
+        "energiearmoede:mentale-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-rapport-geldzaken-in-de-praktijk-2024-het-leven-betaalbaar",
+      "titel": "Nibud – Geldzaken in de praktijk 2024: Het leven betaalbaar",
+      "referentie": "Nibud – Geldzaken in de praktijk 2024: Het leven betaalbaar",
+      "jaar": null,
+      "url": null,
+      "soort": "praktijkrapport",
+      "effecten": [
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-reece-e-a-2022-a-review-of-the-effectiveness-and-experiences-of-welfar",
+      "titel": "Reece e.a. (2022) – Welfare Advice Services Co-located in Health Settings",
+      "referentie": "Reece e.a. (2022) – Welfare Advice Services Co-located in Health Settings",
+      "jaar": 2022,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-reinwarth-e-a-2023-self-rated-physical-health-predicts-mortality-in-ag",
+      "titel": "Reinwarth e.a. (2023) — Zelf-gerapporteerde fysieke gezondheid voorspelt sterfte",
+      "referentie": "Reinwarth e.a. (2023) — Zelf-gerapporteerde fysieke gezondheid voorspelt sterfte",
+      "jaar": 2023,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-reinwarth-e-a-2024-change-of-self-rated-physical-health-predicts-morta",
+      "titel": "Reinwarth e.a. (2024) — Verandering in zelf-beoordeelde fysieke gezondheid en sterfte",
+      "referentie": "Reinwarth e.a. (2024) — Verandering in zelf-beoordeelde fysieke gezondheid en sterfte",
+      "jaar": 2024,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-richardson-e-a-2012-psychological-correlates-of-university-students-ac",
+      "titel": "Richardson e.a. (2012)",
+      "referentie": "Richardson e.a. (2012)",
+      "jaar": 2012,
+      "url": null,
+      "soort": "wetenschappelijk artikel (systematische review/meta-analyse)",
+      "effecten": [
+        "energiearmoede:geholpenheid-eigen-regie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-robitschek-e-a-2012-development-and-psychometric-evaluation-of-the-per",
+      "titel": "Robitschek e.a. (2012) — Personal Growth Initiative Scale–II (PGIS-II)",
+      "referentie": "Robitschek e.a. (2012) — Personal Growth Initiative Scale–II (PGIS-II)",
+      "jaar": 2012,
+      "url": null,
+      "soort": "wetenschappelijk artikel (meetinstrument-ontwikkeling)",
+      "effecten": [
+        "energiearmoede:persoonlijke-ontwikkeling"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-rowley-abel-e-a-2025-neighbourhood-social-cohesion-loneliness-and-mult",
+      "titel": "Rowley-Abel e.a. (2025) — Neighbourhood social cohesion, loneliness and multimorbidity",
+      "referentie": "Rowley-Abel e.a. (2025) — Neighbourhood social cohesion, loneliness and multimorbidity",
+      "jaar": 2025,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:buurtcohesie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-ruokamo-e-a-2022-information-nudges-energy-saving-finland-rct",
+      "titel": "Ruokamo e.a. (2022) – The effect of information nudges on energy saving: Observations from a randomized field experiment in Finland",
+      "referentie": "Ruokamo, E., Meriläinen, T., Karhinen, S., Räihä, J., Suur-Uski, P., Timonen, L., & Svento, R. (2022). The effect of information nudges on energy saving: Observations from a randomized field experiment in Finland. *Energy Policy*, 161, 112731.",
+      "jaar": 2022,
+      "url": "https://doi.org/10.1016/j.enpol.2021.112731",
+      "soort": "wetenschappelijk artikel (gerandomiseerd veldexperiment)",
+      "effecten": [
+        "energiearmoede:duurzaam-energiegebruik"
+      ],
+      "bewijsniveau": 4,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 (Crossref en OpenAlex) | bewijsniveau: gerandomiseerd veldexperiment (RCT) | deelvragen A3, A2",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-02"
+      },
+      "kernpunten": [
+        "Opt-in gerandomiseerd veldexperiment; informatie via maandelijkse e-mails en een online energieplatform (abstract).",
+        "Wie toegang had tot verbruiksfeedback en gevarieerde bespaartips (zonder vergelijking met anderen) verbruikte in de winter ongeveer 10% minder stroom (abstract).",
+        "Sterke seizoensverschillen in het effect bij geregistreerde gebruikers van het platform (abstract).",
+        "Huishoudens die weinig interesse hebben in hun verbruik zijn moeilijk tot besparen te bewegen (abstract)."
+      ]
+    },
+    {
+      "id": "LIT-s-rensen-e-a-2012-health-literacy-and-public-health-a-systematic-revie",
+      "titel": "Sørensen e.a. (2012) – Health Literacy and Public Health",
+      "referentie": "Sørensen e.a. (2012) – Health Literacy and Public Health",
+      "jaar": 2012,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-sampson-e-a-1997-neighborhoods-and-violent-crime-a-multilevel-study-of",
+      "titel": "Sampson e.a. (1997) — Neighborhoods and Violent Crime: A Multilevel Study of Collective Efficacy",
+      "referentie": "Sampson e.a. (1997) — Neighborhoods and Violent Crime: A Multilevel Study of Collective Efficacy",
+      "jaar": 1997,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:buurtcohesie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-schuurman-kinderen-in-energiearmoede",
+      "titel": "Schuurman Hess & Van der Wal / TNO (2025) – Kinderen in energiearmoede",
+      "referentie": "Schuurman Hess & Van der Wal / TNO (2025) – Kinderen in energiearmoede",
+      "jaar": 2025,
+      "url": null,
+      "soort": "praktijkrapport (TNO verkennende studie)",
+      "effecten": [
+        "energiearmoede:duurzaam-energiegebruik"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-self-measures-for-self-esteem-rosenberg-self-esteem",
+      "titel": "Rosenberg Self-Esteem Scale (RSES)",
+      "referentie": "Rosenberg Self-Esteem Scale (RSES)",
+      "jaar": null,
+      "url": null,
+      "soort": "meetinstrument (schaaldocumentatie)",
+      "effecten": [
+        "energiearmoede:persoonlijke-ontwikkeling"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-seo-2011-niet-gebruik-inkomensondersteunende-maatregelen",
+      "titel": "SEO (2011) – Niet-gebruik inkomensondersteunende maatregelen",
+      "referentie": "SEO (2011) – Niet-gebruik inkomensondersteunende maatregelen",
+      "jaar": 2011,
+      "url": null,
+      "soort": "beleidsrapport",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-shahid-e-a-2022-impact-of-low-health-literacy-on-patients-health-outco",
+      "titel": "Shahid e.a. (2022) – Impact of Low Health Literacy on Patients' Health Outcomes",
+      "referentie": "Shahid, R., Shoker, M., Chu, L. M., Frehlick, R., Ward, H., & Pahwa, P. (2022). Impact of low health literacy on patients’ health outcomes: a multicenter cohort study. *BMC Health Services Research*, 22(1), 1148.",
+      "jaar": 2022,
+      "url": "https://doi.org/10.1186/s12913-022-08527-9",
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-simetrica-2022-poor-housing",
+      "titel": "The Cost of Poor Housing (Simetrica-Jacobs, 2022)",
+      "referentie": "Simetrica-Jacobs (2022). *The Cost of Poor Housing — Valuing the Impact of Housing Conditions on",
+      "jaar": 2022,
+      "url": null,
+      "soort": "onderzoeksrapport (wellbeing-waardering)",
+      "effecten": [
+        "energiearmoede:woontevredenheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-slagman-2023-niet-gebruik",
+      "titel": "Niet-gebruik inkomensondersteunende regelingen (SZW-synthesestudie, 2023)",
+      "referentie": "Slagman, e.a. (2023). *Niet-gebruik inkomensondersteunende regelingen — een synthesestudie.*",
+      "jaar": 2023,
+      "url": null,
+      "soort": "beleidsonderzoek (in opdracht van het ministerie van SZW)",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-smrke-e-a-2018-residential-satisfaction-questionnaires-a-systematic-re",
+      "titel": "Smrke e.a. (2018) – Residential Satisfaction Questionnaires: A Systematic Review",
+      "referentie": "Smrke, U., Blenkuš, M., & Sočan, G. (2018). Residential satisfaction questionnaires: A systematic review. *Urbani izziv*, 29(2), 67–82.",
+      "jaar": 2018,
+      "url": "https://doi.org/10.5379/urbani-izziv-en-2018-29-02-001",
+      "soort": "wetenschappelijk artikel (systematische review)",
+      "effecten": [
+        "energiearmoede:woontevredenheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-sonke-e-a-2023-social-prescribing-outcomes-a-mapping-review-of-the-evi",
+      "titel": "Sonke e.a. (2023) – Social Prescribing Outcomes: a Mapping Review",
+      "referentie": "Sonke e.a. (2023) – Social Prescribing Outcomes: a Mapping Review",
+      "jaar": 2023,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-sowislo-en-orth-2013-does-low-self-esteem-predict-depression-and-anxie",
+      "titel": "Sowislo & Orth (2013) — Voorspelt laag zelfbeeld depressie en angst?",
+      "referentie": "Sowislo & Orth (2013) — Voorspelt laag zelfbeeld depressie en angst?",
+      "jaar": 2013,
+      "url": null,
+      "soort": "wetenschappelijk artikel (meta-analyse)",
+      "effecten": [
+        "energiearmoede:persoonlijke-ontwikkeling"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-stankuniene-2021-energy-saving-in-households-a-systematic-literature-r",
+      "titel": "Stankuniene (2021) – Energy saving in households (systematic literature review)",
+      "referentie": "Stankuniene (2021) – Energy saving in households (systematic literature review)",
+      "jaar": 2021,
+      "url": null,
+      "soort": "wetenschappelijk artikel (systematische review)",
+      "effecten": [
+        "energiearmoede:duurzaam-energiegebruik"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-tarro-e-a-2020-effectiveness-of-workplace-interventions-for-improving",
+      "titel": "Tarro e.a. (2020) — Effectiviteit van werkplekinterventies (systematische review)",
+      "referentie": "Tarro e.a. (2020) — Effectiviteit van werkplekinterventies (systematische review)",
+      "jaar": 2020,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-taylor-a-network-meta-analysis-of-employment-and-skills-programmes-and",
+      "titel": "Taylor e.a. (2023) – A network meta-analysis of employment and skills interventions for young people (high-income countries)",
+      "referentie": "Taylor e.a. (2023) – A network meta-analysis of employment and skills interventions for young people (high-income countries)",
+      "jaar": 2023,
+      "url": null,
+      "soort": "wetenschappelijk/beleidsrapport (network meta-analyse, technisch rapport)",
+      "effecten": [
+        "energiearmoede:arbeidsvaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-teggart-e-a-2023-effectiveness-of-system-navigation-programs-linking-p",
+      "titel": "Teggart e.a. (2023) – Effectiveness of System Navigation Programs",
+      "referentie": "Teggart, K., Neil-Sztramko, S. E., Nadarajah, A., Wang, A., Moore, C., Carter, N., Adams, J., Jain, K., Petrie, P., Alshaikhahmed, A., Yugendranag, S., & Ganann, R. (2023). Effectiveness of system navigation programs linking primary care with community-based health and social services: a systematic review. *BMC Health Services Research*, 23(1), 450.",
+      "jaar": 2023,
+      "url": "https://doi.org/10.1186/s12913-023-09424-5",
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk"
+      ],
+      "bewijsniveau": 3,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY (OpenAlex 2026-12-02: gepubliceerd in BMC Health Services Research, doi 10.1186/s12913-023-09424-5, cc-by) | bewijsniveau: systematische review | deelvraag A4 (zijdelings: zorg- en sociale uitkomsten)",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-02"
+      },
+      "kernpunten": [
+        "21 studies geïncludeerd; navigatiemodellen waren lekengeleid (n=10), professioneel geleid (n=4), teamgebaseerd (n=6) of zelfnavigatie met lekensteun (n=1) (abstract).",
+        "Teamgebaseerde navigatie leidt mogelijk tot iets passender zorggebruik vs. usual care (3 studies, laag risico op bias) (abstract).",
+        "Leken- of professioneel geleide navigatie kan patiëntervaring met zorgkwaliteit verbeteren (4 studies, matig risico); effecten op mantelzorger-, kosten- en sociale uitkomsten zeer onzeker (abstract)."
+      ]
+    },
+    {
+      "id": "LIT-the-relationship-between-personal-unsecured-debt-a",
+      "titel": "Richardson, Elliott & Roberts – Personal unsecured debt and mental and physical health: a systematic review and meta-analysis (2013)",
+      "referentie": "Richardson, Elliott & Roberts – Personal unsecured debt and mental and physical health: a systematic review and meta-analysis (2013)",
+      "jaar": 2013,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-thomson-e-a-2013-housing-improvements-for-health-campbell-review",
+      "titel": "Thomson e.a. (2013) – Housing Improvements for Health and Associated Socio-Economic Outcomes: A Systematic Review",
+      "referentie": "Thomson, H., Thomas, S., Sellström, E., & Petticrew, M. (2013). Housing Improvements for Health and Associated Socio-Economic Outcomes: A Systematic Review. *Campbell Systematic Reviews*, 9(1).",
+      "jaar": 2013,
+      "url": "https://doi.org/10.4073/csr.2013.2",
+      "soort": "wetenschappelijk artikel (systematische review, Campbell Collaboration)",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid",
+        "energiearmoede:woontevredenheid",
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": 3,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 3.0 (Crossref; OpenAlex: cc-by, diamond OA) | bewijsniveau: systematische review | deelvragen B2, B1, A1",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-02"
+      },
+      "kernpunten": [
+        "39 studies naar verandering in gezondheid na woningverbetering; in hoge-inkomenslanden ging het onder meer om renovatie, herhuisvesting, centrale verwarming en isolatie (abstract).",
+        "Over het geheel lijken verbeteringen van de woning tot betere gezondheid te kunnen leiden (abstract).",
+        "Gezondheidswinst is het waarschijnlijkst als de verbetering gericht is op mensen met een slechte gezondheid en onvoldoende woonomstandigheden, in het bijzonder onvoldoende warmte (abstract).",
+        "Betere en betaalbare warmte is mogelijk een belangrijke reden voor betere gezondheid; die kan ook leiden tot minder schoolverzuim en werkverzuim (abstract).",
+        "Energie-efficiëntie en betaalbare warmte kunnen bewoners in staat stellen meer kamers te verwarmen en meer van de woning te gebruiken (abstract).",
+        "Wijkgerichte programma's die woningen verbeteren ongeacht de behoefte geven niet altijd zichtbare gezondheidswinst (abstract)."
+      ]
+    },
+    {
+      "id": "LIT-thomson-r-e-a-2022-income-changes-mental-health-meta-analysis",
+      "titel": "Thomson e.a. (2022) – How do income changes impact on mental health and wellbeing for working-age adults? A systematic review and meta-analysis",
+      "referentie": "Thomson, R. M., Igelström, E., Purba, A. K., Shimonovich, M., Thomson, H., McCartney, G., Reeves, A., Leyland, A., Pearce, A., & Katikireddi, S. V. (2022). How do income changes impact on mental health and wellbeing for working-age adults? A systematic review and meta-analysis. *The Lancet Public Health*, 7(6), e515–e528.",
+      "jaar": 2022,
+      "url": "https://doi.org/10.1016/S2468-2667(22",
+      "soort": "wetenschappelijk artikel (systematische review en meta-analyse, The Lancet Public Health)",
+      "effecten": [
+        "energiearmoede:financiele-gezondheid",
+        "energiearmoede:mentale-gezondheid"
+      ],
+      "bewijsniveau": 4,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 (Crossref en OpenAlex) | bewijsniveau: meta-analyse | deelvragen A6",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-02"
+      },
+      "kernpunten": [
+        "136 studies narratief gesynthetiseerd (12,5% RCT's), 86 meta-geanalyseerd (abstract).",
+        "Een inkomensstijging die mensen uit armoede haalt, hing samen met 0,13 SD betere mentale gezondheid (95%-BI 0,07 tot 0,20; 18 studies), veel meer dan andere inkomensstijgingen (0,01 SD) (abstract).",
+        "Voor welzijn: 0,38 SD verbetering bij een stijging uit armoede (95%-BI 0,09 tot 0,66), 0,16 bij andere stijgingen (abstract).",
+        "Een daling van het inkomen hing samen met 0,21 SD slechtere mentale gezondheid (95%-BI −0,30 tot −0,13) (abstract).",
+        "Hoge heterogeniteit (I² 79–87%); zekerheid volgens GRADE laag tot zeer laag; inkomensveranderingen hebben waarschijnlijk invloed op mentale gezondheid, vooral bij armoede (abstract)."
+      ]
+    },
+    {
+      "id": "LIT-turiano-e-a-2014-perceived-control-reduces-mortality-risk-at-low-not-h",
+      "titel": "Turiano e.a. (2014)",
+      "referentie": "Turiano e.a. (2014)",
+      "jaar": 2014,
+      "url": null,
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:geholpenheid-eigen-regie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-tushar-en-sooraksa-2023-global-employability-skills-in-the-21st-centur",
+      "titel": "Tushar & Sooraksa (2023) – Global employability skills in the 21st century workplace: A semi-systematic literature review",
+      "referentie": "Tushar, H., & Sooraksa, N. (2023). Global employability skills in the 21st century workplace: A semi-systematic literature review. *Heliyon*, 9(11), e21023.",
+      "jaar": 2023,
+      "url": "https://doi.org/10.1016/j.heliyon.2023.e21023",
+      "soort": "wetenschappelijk artikel (semi-systematische review, Heliyon)",
+      "effecten": [
+        "energiearmoede:arbeidsvaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-unsgsa-financial-health-introduction-for-policymakers",
+      "titel": "UNSGSA Financial Health Working Group – Financial Health: An Introduction for Financial Sector Policymakers (2021)",
+      "referentie": "UNSGSA Financial Health Working Group – Financial Health: An Introduction for Financial Sector Policymakers (2021)",
+      "jaar": 2021,
+      "url": null,
+      "soort": "beleidsrapport",
+      "effecten": [
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-uwv-uitkeringen",
+      "titel": "UNIVERSEEL_UWV Uitkeringen 2025",
+      "referentie": "UNIVERSEEL_UWV Uitkeringen 2025",
+      "jaar": null,
+      "url": null,
+      "soort": "databestand (officiële uitvoeringsdata)",
+      "effecten": [
+        "energiearmoede:mentale-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-van-maurik-e-a-2023-gezondheidskosten-en-energiearmoede-een-empirische",
+      "titel": "van Maurik e.a. (2023) – Gezondheidskosten en energiearmoede: Een empirische analyse voor Nederland",
+      "referentie": "van Maurik e.a. (2023) – Gezondheidskosten en energiearmoede: Een empirische analyse voor Nederland",
+      "jaar": 2023,
+      "url": null,
+      "soort": "beleidsrapport / empirische analyse",
+      "effecten": [
+        "energiearmoede:woontevredenheid",
+        "energiearmoede:fysieke-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-wang-e-a-2022-a-systematic-review-of-associations-between-energy-use-f",
+      "titel": "Wang e.a. (2022) – Associations between energy use, fuel poverty, energy efficiency and health",
+      "referentie": "Wang, C., Wang, J., & Norbäck, D. (2022). A Systematic Review of Associations between Energy Use, Fuel Poverty, Energy Efficiency Improvements and Health. *International Journal of Environmental Research and Public Health*, 19(12), 7393.",
+      "jaar": 2022,
+      "url": "https://doi.org/10.3390/ijerph19127393",
+      "soort": "wetenschappelijk artikel (systematische review, IJERPH)",
+      "effecten": [
+        "energiearmoede:duurzaam-energiegebruik"
+      ],
+      "bewijsniveau": 3,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 (Crossref, doi 10.3390/ijerph19127393) | bewijsniveau: systematische review (68 studies) | deelvraag B2",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-02"
+      },
+      "kernpunten": [
+        "Efficiëntere verwarming en meer thermische isolatie kunnen de gezondheid verbeteren in woningen met brandstofarmoede (abstract).",
+        "Energiebesparing in luchtdichte gebouwen en isolatie zónder mechanische ventilatie kan de gezondheid juist schaden; retrofits kunnen binnenradon (longkanker) verhogen (abstract).",
+        "Mechanische ventilatie lost veel negatieve effecten van luchtdichte gebouwen/retrofits op, maar kan blootstelling aan buitenluchtvervuiling verhogen bij hoge ventilatie (abstract)."
+      ]
+    },
+    {
+      "id": "LIT-wef-future-of-jobs-report-2025",
+      "titel": "WEF – Future of Jobs Report 2025",
+      "referentie": "WEF – Future of Jobs Report 2025",
+      "jaar": null,
+      "url": null,
+      "soort": "beleidsrapport",
+      "effecten": [
+        "energiearmoede:arbeidsvaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-wegener-en-schmidt-2024-wellbeing-at-home-a-mediation-analysis-of-resi",
+      "titel": "Wegener & Schmidt (2024) – Wellbeing at Home: A Mediation Analysis of Residential Satisfaction, Comfort, and Home Attachment",
+      "referentie": "Wegener, B. A., & Schmidt, P. (2023). Wellbeing at home: a mediation analysis of residential satisfaction, comfort, and home attachment. *Journal of Housing and the Built Environment*, 39(1), 103–131.",
+      "jaar": 2024,
+      "url": "https://doi.org/10.1007/s10901-023-10068-4",
+      "soort": "wetenschappelijk artikel",
+      "effecten": [
+        "energiearmoede:woontevredenheid"
+      ],
+      "bewijsniveau": 2,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 (Crossref, doi 10.1007/s10901-023-10068-4) | bewijsniveau: cross-sectionele survey, SEM (14 landen) | deelvraag B1",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-02"
+      },
+      "kernpunten": [
+        "Welzijn thuis kent twee vormen: tevredenheid (cognitief) en huisgehechtheid (gevoeld welzijn) (abstract).",
+        "Fysieke comfortdomeinen (temperatuur, licht, binnenklimaat, geluid) zijn de meest bestudeerde voorspellers van woontevredenheid (p. 103).",
+        "Huisgehechtheid werkt deels of volledig mediërend tussen comfort en tevredenheid, afhankelijk van het type comfort (abstract)."
+      ]
+    },
+    {
+      "id": "LIT-weigold-e-a-2020-personal-growth-initiative-and-mental-health-a-meta-a",
+      "titel": "Weigold e.a. (2020) — Personal Growth Initiative and Mental Health: meta-analyse",
+      "referentie": "Weigold e.a. (2020) — Personal Growth Initiative and Mental Health: meta-analyse",
+      "jaar": 2020,
+      "url": null,
+      "soort": "wetenschappelijk artikel (meta-analyse)",
+      "effecten": [
+        "energiearmoede:persoonlijke-ontwikkeling"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-werkgerelateerde-kosten",
+      "titel": "UNIVERSEEL_Werkgerelateerd + Loonkosten",
+      "referentie": "UNIVERSEEL_Werkgerelateerd + Loonkosten",
+      "jaar": null,
+      "url": null,
+      "soort": "praktijk/kostenbron",
+      "effecten": [
+        "energiearmoede:mentale-gezondheid",
+        "energiearmoede:arbeidsvaardigheden"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-world-health-organization-e-a-2018-who-housing-and-health-guidelines",
+      "titel": "WHO (2018) – Housing and Health Guidelines",
+      "referentie": "WHO (2018) – Housing and Health Guidelines",
+      "jaar": 2018,
+      "url": null,
+      "soort": "beleidsrapport (internationale richtlijn)",
+      "effecten": [
+        "energiearmoede:woontevredenheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-young-en-bates-2022-free-advice-services-health-review",
+      "titel": "Young & Bates (2022) – Maximising the health impacts of free advice services in the UK: A mixed methods systematic review",
+      "referentie": "Young, D., & Bates, G. (2022). Maximising the health impacts of free advice services in the UK: A mixed methods systematic review. *Health & Social Care in the Community*, 30(5), 1713–1725.",
+      "jaar": 2022,
+      "url": "https://doi.org/10.1111/hsc.13777",
+      "soort": "wetenschappelijk artikel (mixed-methods systematische review)",
+      "effecten": [
+        "energiearmoede:wegwijs-in-de-wijk",
+        "energiearmoede:mentale-gezondheid",
+        "energiearmoede:financiele-gezondheid"
+      ],
+      "bewijsniveau": 3,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 (Crossref en OpenAlex) | bewijsniveau: systematische review | deelvragen A4, A6",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-02"
+      },
+      "kernpunten": [
+        "15 artikelen over gratis toegankelijk advies over sociale zekerheid met gezondheidsuitkomsten, met uiteenlopende studieopzet (abstract).",
+        "Adviesdiensten worden breed gezien en gefinancierd als manier om inkomen te maximaliseren; hun effect op gezondheid is minder duidelijk (abstract).",
+        "Verbeteringen in mentale gezondheid en welzijn worden vaak toegeschreven aan adviesdiensten (abstract).",
+        "Er is weinig inzicht in waaróm, en dienstverlening in zorgsettings en samenwerking tussen organisaties lijkt veelbelovend (abstract)."
+      ]
+    },
+    {
+      "id": "LIT-zangheri-e-a-2019-energy-savings-from-feedback-systems-review",
+      "titel": "Zangheri e.a. (2019) – Energy Savings from Feedback Systems: A Meta-Studies' Review",
+      "referentie": "Zangheri, P., Serrenho, T., & Bertoldi, P. (2019). Energy Savings from Feedback Systems: A Meta-Studies’ Review. *Energies*, 12(19), 3788.",
+      "jaar": 2019,
+      "url": "https://doi.org/10.3390/en12193788",
+      "soort": "wetenschappelijk artikel (review van meer dan 70 studies)",
+      "effecten": [
+        "energiearmoede:duurzaam-energiegebruik"
+      ],
+      "bewijsniveau": 3,
+      "openbaarheid": "openbaar",
+      "openbaarheidBron": {
+        "waarom": "CC BY 4.0 (Crossref en OpenAlex) | bewijsniveau: review | deelvragen A3, A2",
+        "door": "Gijs van Beusekom (opdracht in chat, vastgelegd door Claude)",
+        "op": "2026-12-02"
+      },
+      "kernpunten": [
+        "Overzicht van energiebesparing bij verschillende soorten feedback in woningen, op basis van meer dan 70 studies (abstract).",
+        "Feedback op het eigen verbruik kan gedrag veranderen en investeringen in energie-efficiëntie ondersteunen (abstract).",
+        "De besparing verschilt sterk naar hoe, wanneer en aan wie de feedback wordt gegeven (abstract).",
+        "Bespreekt de uitvoering van de EU-richtlijn energie-efficiëntie over facturering en meting (abstract)."
+      ]
+    },
+    {
+      "id": "LIT-zheng-e-a-a-scoping-review-of-job-search-self-efficacy-over-the-past-5",
+      "titel": "Zheng, Mohd Puad & Ab. Jalil (2025) — Scoping review job search self-efficacy",
+      "referentie": "Zheng, Mohd Puad & Ab. Jalil (2025) — Scoping review job search self-efficacy",
+      "jaar": 2025,
+      "url": null,
+      "soort": "wetenschappelijk artikel (systematische scoping review)",
+      "effecten": [
+        "energiearmoede:persoonlijke-ontwikkeling"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-zorg-kostenhandleiding",
+      "titel": "UNIVERSEEL_Zorg - Kostenhandleiding 2024",
+      "referentie": "UNIVERSEEL_Zorg - Kostenhandleiding 2024",
+      "jaar": null,
+      "url": null,
+      "soort": "kostenbron (referentietarieven)",
+      "effecten": [
+        "energiearmoede:fysieke-gezondheid",
+        "energiearmoede:mentale-gezondheid"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    },
+    {
+      "id": "LIT-zorlu-en-hartog-2018-the-impact-of-language-on-socioeconomic-integrati",
+      "titel": "Zorlu & Hartog (2018) – The Impact of Language on Socioeconomic Integration of Immigrants",
+      "referentie": "Zorlu & Hartog (2018) – The Impact of Language on Socioeconomic Integration of Immigrants",
+      "jaar": 2018,
+      "url": null,
+      "soort": "wetenschappelijk artikel (discussion paper)",
+      "effecten": [
+        "energiearmoede:integratie"
+      ],
+      "bewijsniveau": null,
+      "openbaarheid": "niet-openbaar",
+      "openbaarheidBron": {
+        "waarom": "niet vastgelegd"
+      }
+    }
+  ]
+}
