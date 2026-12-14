@@ -482,6 +482,26 @@
         "feedback": [],
         "commit": "7d8c675"
       }
+    ],
+    "vsv": [
+      {
+        "versie": "0.1",
+        "datum": "2026-12-14",
+        "soort": "publicatie",
+        "samenvatting": "Eerste publicatie. Tien effecten met 40 stellingen; alleen de participatieladder is gemonetariseerd (vijf niveaus, tien proxyregels).",
+        "wijzigingen": [
+          "Vijf effecten uit Meetstandaard Social Impact 1.0, met de stellingen letterlijk en in dezelfde volgorde als de vastgestelde set (gelijkgetrokken 2026-12-14): zelfvertrouwen, actieve leerhouding (set: persoonlijke ontwikkeling), arbeidsvaardigheden, sociale steun (set: sociale contacten) en zelf-effectiviteit (set: zelf-effectiviteit/empowerment, vijf stellingen). Arbeidsvaardigheden 4 en actieve leerhouding 3 volgen de vastgestelde tekst en wijken af van de B1-tekst in arbeidsparticipatie en energiearmoede.",
+          "Twee sectorspecifieke effecten uit het meetplan SchoolWerkt: onderwijs- en loopbaanontwikkeling en zicht op onderwijs en arbeid. Twee niet-individuele effecten op ketenniveau: duidelijke routing en samenwerking in de keten.",
+          "De participatieladder (EFF-10) is het enige gemonetariseerde effect: vijf niveaus met elk een situatieschets, bedragen van -21.150 (niveau 1) tot +11.050 (niveau 5) per persoon per jaar. Niveau 4 is niet de nullijn (-5.000).",
+          "De andere negen effecten hebben één niveau '1-5' zonder bedrag: een open punt in de bron, geen nul.",
+          "Of een proxy reëel of overdracht is, staat alleen als tekst in `typeWaardering`; `typePost`, `waarvanReeel` en `waarvanOverdracht` zijn null.",
+          "Overlap zichtbaar gemaakt, niet gecorrigeerd: vier overlapgroepen in `aggregatie`.",
+          "Bron: MSI commit 01c1b9d, workbook `sectoren/vsv/output/meetstandaard.xlsx`."
+        ],
+        "besluiten": [],
+        "feedback": [],
+        "commit": "5cecfc1"
+      }
     ]
   }
 }
