@@ -1,6 +1,6 @@
-// The seven meetstandaarden, for both the public site and the panel.
+// The eight meetstandaarden, for both the public site and the panel.
 //
-// All seven are now published documents: one Firestore collection per standaard,
+// All eight are now published documents: one Firestore collection per standaard,
 // one document per version, generated and seeded via the Admin SDK. The version
 // numbers that used to be hardcoded here for arbeidsparticipatie and gelijke
 // kansen are gone — those two are snapshotted into versioned documents by
@@ -56,6 +56,13 @@ export const STANDAARDEN = [
     omschrijving: 'Effecten van bewonersbedrijven en wijkondernemingen, van buurtcohesie tot arbeidsvaardigheden.',
     collection: 'MeetstandaardWijkbedrijven',
     api: { functie: 'meetstandaard', resource: 'wijkbedrijven' },
+  },
+  {
+    key: 'vsv',
+    label: 'Voortijdig schoolverlaten',
+    omschrijving: 'Effecten van begeleiding van jongeren die zonder startkwalificatie dreigen uit te vallen, van sociale steun tot de participatieladder.',
+    collection: 'MeetstandaardVsv',
+    api: { functie: 'meetstandaard', resource: 'vsv' },
   },
   {
     key: 'participatieladder',

@@ -1,0 +1,2275 @@
+{
+  "meta": {
+    "version": "0.1",
+    "sector": "vsv",
+    "sectorLabel": "Voortijdig schoolverlaten",
+    "releasedAt": "2026-12-14",
+    "source": "Meetstandaard Voortijdig schoolverlaten (meetstandaard.xlsx)",
+    "generatedBy": "tools/build-meetstandaard.py",
+    "toelichting": "Eerste versie van de meetstandaard voortijdig schoolverlaten (vsv). Tien effecten: acht individueel (zelfvertrouwen, actieve leerhouding, arbeidsvaardigheden, sociale steun en zelf-effectiviteit uit Meetstandaard Social Impact 1.0; onderwijs- en loopbaanontwikkeling en zicht op onderwijs en arbeid sectorspecifiek; de participatieladder) en twee niet-individueel op ketenniveau (duidelijke routing, samenwerking in de keten). Alleen de participatieladder (EFF-10) is gemonetariseerd, met vijf niveaus en een situatieschets per niveau. De andere negen effecten hebben één niveau '1-5' zonder bedrag: een open punt in de bron, geen nul. Bij de participatieladder is niveau 4 niet de nullijn; elk niveau is een indicatief bruto bedrag per persoon per jaar, vóór de rekenregels (zie `parameters`). Of een proxy reëel of overdracht is, staat alleen als tekst in `typeWaardering`; `typePost`, `waarvanReeel` en `waarvanOverdracht` zijn daarom null, en een maatschappelijk totaal zonder overdrachten is uit dit document niet af te leiden. Overlap tussen effecten wordt niet verrekend; `aggregatie` en `overlapSterkte` per proxy laten zien waar ze overlappen. Intern geauditeerd (zie `audit`), nog niet in de praktijk gevalideerd; onderdelen gemarkeerd als 'needs verification' (nv) kunnen nog wijzigen. Bron: Kennisbank MSI commit 01c1b9d, workbook sectoren/vsv/output/meetstandaard.xlsx."
+  },
+  "effecten": [
+    {
+      "id": "EFF-01",
+      "slug": "zelfvertrouwen",
+      "uid": "vsv:zelfvertrouwen",
+      "effect": "Zelfvertrouwen",
+      "categorie": "Persoonlijke ontwikkeling",
+      "typeEffect": "individueel",
+      "definitie": "Mate waarin men vertrouwen heeft in het eigen kunnen.",
+      "bronDefinitie": "MSI-meetstandaard (Koppeling Meetstandaard); Rosenberg RSES; Bandura",
+      "doelgroep": "jongeren VSV-traject",
+      "relevantieSector": "Laag zelfvertrouwen belemmert volhouden van onderwijs/werk.",
+      "crossSectorBenchmarkbaar": "ja",
+      "herkomstBestaandeStandaard": "MSI / Arbeidsparticipatie",
+      "monetariseerbaarheid": "mechanisme (niet apart gemonetariseerd; via participatieladder)",
+      "document": "stellingen letterlijk gelijk aan de vastgestelde set (gelijkgetrokken 2026-12-14)",
+      "stellingen": [
+        {
+          "nummer": 1,
+          "stelling": "Ik ben blij met mezelf",
+          "stellingRechts": null,
+          "bron": "Rosenberg Self-Esteem Scale (RSES)",
+          "origineleSchaal": "RSES 4-punts",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": null
+        },
+        {
+          "nummer": 2,
+          "stelling": "Ik vind dat ik een aantal goede eigenschappen bezit",
+          "stellingRechts": null,
+          "bron": "RSES",
+          "origineleSchaal": "RSES 4-punts",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": null
+        },
+        {
+          "nummer": 3,
+          "stelling": "Ik heb het gevoel dat ik een waardevol persoon ben",
+          "stellingRechts": null,
+          "bron": "Rosenberg Self-Esteem Scale (RSES); Meetstandaard Social Impact 1.0 (Meetstandaard Arbeidsparticipatie - september 2026.xlsx, tabblad \"Meetstandaard 1.0\", rij 50)",
+          "origineleSchaal": "RSES 4-punts",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": "Bijgewerkt 2026-12-14 naar de vastgestelde set; was: \"Ik durf nieuwe dingen te proberen, ook wanneer het moeilijk is\"."
+        },
+        {
+          "nummer": 4,
+          "stelling": "Ik zou meer respect voor mezelf willen hebben",
+          "stellingRechts": null,
+          "bron": "RSES",
+          "origineleSchaal": "RSES 4-punts",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "negatief",
+          "negatiefGeformuleerd": true,
+          "letterlijkOvergenomen": true,
+          "toelichting": "reverse-keyed; interne validatie"
+        }
+      ],
+      "situatieschetsen": [],
+      "monetarisering": {
+        "document": "wiki/monetarisering/zelf-effectiviteit.md (patroon); wiki/effecten/ (sectie Monetariseerbaarheid)",
+        "eenheid": null,
+        "niveaus": [
+          {
+            "niveau": "1-5",
+            "score": null,
+            "totaleWaardeIndicatief": null,
+            "eenheid": null,
+            "waarvanReeel": null,
+            "waarvanOverdracht": null,
+            "berekening": "nog geen bedrag; open punt",
+            "belangrijksteAannames": "open punt: nog niet gemonetariseerd (geen uitsluiting wegens overlap). Bij latere monetarisering eigen volledig bedrag; overlap met EFF-10 zichtbaar maken via overlapgroep en sterkte (aggregatiemodel)",
+            "aannamescore": null,
+            "proxies": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "EFF-02",
+      "slug": "actieve-leerhouding",
+      "uid": "vsv:actieve-leerhouding",
+      "effect": "Actieve leerhouding",
+      "categorie": "Persoonlijke ontwikkeling",
+      "typeEffect": "individueel",
+      "definitie": "Proces van zelfverbetering en groei; doelgericht leren.",
+      "bronDefinitie": "MSI-meetstandaard; Psychology Today",
+      "doelgroep": "jongeren VSV-traject",
+      "relevantieSector": "Actieve leerhouding ondersteunt oppakken en afronden opleiding/werk.",
+      "crossSectorBenchmarkbaar": "ja",
+      "herkomstBestaandeStandaard": "MSI / Arbeidsparticipatie",
+      "monetariseerbaarheid": "mechanisme",
+      "document": "stellingen letterlijk gelijk aan Persoonlijke ontwikkeling in de vastgestelde set; stelling 3 verschilt van de B1-tekst in arbeidsparticipatie/energiearmoede",
+      "stellingen": [
+        {
+          "nummer": 1,
+          "stelling": "Ik werk aan mijn doelen om beter te worden",
+          "stellingRechts": null,
+          "bron": "MSI-meetstandaard (Persoonlijke ontwikkeling)",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": null
+        },
+        {
+          "nummer": 2,
+          "stelling": "Wanneer ik een fout maak, leer ik ervan",
+          "stellingRechts": null,
+          "bron": "MSI-meetstandaard",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": null
+        },
+        {
+          "nummer": 3,
+          "stelling": "Ik ben niet gemotiveerd om nieuwe dingen te leren",
+          "stellingRechts": null,
+          "bron": "MSI-meetstandaard",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "negatief",
+          "negatiefGeformuleerd": true,
+          "letterlijkOvergenomen": true,
+          "toelichting": "Vastgestelde tekst (rij 60). Arbeidsparticipatie en energiearmoede gebruiken de B1-tekst \"Ik heb geen zin om nieuwe dingen te leren\"; open punt bij het meetstandaard-team."
+        },
+        {
+          "nummer": 4,
+          "stelling": "Ik weet wat ik moet doen om mijn doelen te bereiken",
+          "stellingRechts": null,
+          "bron": "MSI-meetstandaard",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": null
+        }
+      ],
+      "situatieschetsen": [],
+      "monetarisering": {
+        "document": "wiki/monetarisering/zelf-effectiviteit.md (patroon); wiki/effecten/ (sectie Monetariseerbaarheid)",
+        "eenheid": null,
+        "niveaus": [
+          {
+            "niveau": "1-5",
+            "score": null,
+            "totaleWaardeIndicatief": null,
+            "eenheid": null,
+            "waarvanReeel": null,
+            "waarvanOverdracht": null,
+            "berekening": "nog geen bedrag; open punt",
+            "belangrijksteAannames": "open punt: nog niet gemonetariseerd (geen uitsluiting wegens overlap). Bij latere monetarisering eigen volledig bedrag; overlap met EFF-10 zichtbaar maken via overlapgroep en sterkte (aggregatiemodel)",
+            "aannamescore": null,
+            "proxies": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "EFF-03",
+      "slug": "arbeidsvaardigheden",
+      "uid": "vsv:arbeidsvaardigheden",
+      "effect": "Arbeidsvaardigheden",
+      "categorie": "Vaardigheden",
+      "typeEffect": "individueel",
+      "definitie": "Competenties nodig om succesvol te zijn in een werkomgeving.",
+      "bronDefinitie": "MSI-meetstandaard; O*NET",
+      "doelgroep": "jongeren VSV-traject",
+      "relevantieSector": "Werkfitheid vergroot kans op (behoud van) werk.",
+      "crossSectorBenchmarkbaar": "ja",
+      "herkomstBestaandeStandaard": "MSI / Arbeidsparticipatie",
+      "monetariseerbaarheid": "mechanisme",
+      "document": "stellingen letterlijk gelijk aan de vastgestelde set; stelling 4 verschilt van de B1-tekst in arbeidsparticipatie/energiearmoede",
+      "stellingen": [
+        {
+          "nummer": 1,
+          "stelling": "Ik geef aan wanneer ik iets niet kan of wil",
+          "stellingRechts": null,
+          "bron": "Meetstandaard Social Impact september 2026 (herschrijving benoemd in de updatefeed)",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": "Bijgewerkt 2026-09-21 naar de september-set; was: \"Ik geef aan wanneer ik iets niet kan of wil op mijn werk\"."
+        },
+        {
+          "nummer": 2,
+          "stelling": "Ik kom altijd op tijd bij afspraken",
+          "stellingRechts": null,
+          "bron": "Meetstandaard Social Impact september 2026 (herschrijving benoemd in de updatefeed)",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": "Bijgewerkt 2026-09-21 naar de september-set; was: \"Ik kom altijd op tijd\"."
+        },
+        {
+          "nummer": 3,
+          "stelling": "Ik kan niet goed samenwerken met anderen",
+          "stellingRechts": null,
+          "bron": "Meetstandaard Social Impact september 2026, effect Arbeidsvaardigheden",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "negatief",
+          "negatiefGeformuleerd": true,
+          "letterlijkOvergenomen": true,
+          "toelichting": "Bijgewerkt 2026-09-21 naar de september-set; was: \"Ik kan niet goed samenwerken met mijn collega’s\"."
+        },
+        {
+          "nummer": 4,
+          "stelling": "Ik kan goed omgaan met feedback",
+          "stellingRechts": null,
+          "bron": "MSI-meetstandaard",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": "Vastgestelde tekst (rij 76). Arbeidsparticipatie en energiearmoede gebruiken de B1-tekst \"Ik kan goed omgaan met opmerkingen over mijn werk\"; open punt bij het meetstandaard-team."
+        }
+      ],
+      "situatieschetsen": [],
+      "monetarisering": {
+        "document": "wiki/monetarisering/zelf-effectiviteit.md (patroon); wiki/effecten/ (sectie Monetariseerbaarheid)",
+        "eenheid": null,
+        "niveaus": [
+          {
+            "niveau": "1-5",
+            "score": null,
+            "totaleWaardeIndicatief": null,
+            "eenheid": null,
+            "waarvanReeel": null,
+            "waarvanOverdracht": null,
+            "berekening": "nog geen bedrag; open punt",
+            "belangrijksteAannames": "open punt: nog niet gemonetariseerd (geen uitsluiting wegens overlap). Bij latere monetarisering eigen volledig bedrag; overlap met EFF-10 zichtbaar maken via overlapgroep en sterkte (aggregatiemodel)",
+            "aannamescore": null,
+            "proxies": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "EFF-04",
+      "slug": "sociale-steun",
+      "uid": "vsv:sociale-steun",
+      "effect": "Sociale steun",
+      "categorie": "Sociaal en maatschappelijk",
+      "typeEffect": "individueel",
+      "definitie": "Relaties en interacties die emotionele steun en verbondenheid geven.",
+      "bronDefinitie": "MSI-meetstandaard; Mijn Positieve Gezondheid; Harvard",
+      "doelgroep": "jongeren VSV-traject",
+      "relevantieSector": "Beschermende factor tegen uitval.",
+      "crossSectorBenchmarkbaar": "ja",
+      "herkomstBestaandeStandaard": "MSI / Arbeidsparticipatie (Sociale contacten)",
+      "monetariseerbaarheid": "mechanisme",
+      "document": "stellingen identiek aan MSI Sociale contacten (gelijkheidstoets)",
+      "stellingen": [
+        {
+          "nummer": 1,
+          "stelling": "Ik heb genoeg fijne contacten, zoals familie/vrienden",
+          "stellingRechts": null,
+          "bron": "MSI-meetstandaard (Sociale contacten); MPG",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": false,
+          "toelichting": null
+        },
+        {
+          "nummer": 2,
+          "stelling": "Ik voel me vaak eenzaam, zelfs wanneer ik omringd ben door mensen",
+          "stellingRechts": null,
+          "bron": "MSI-meetstandaard",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "negatief",
+          "negatiefGeformuleerd": true,
+          "letterlijkOvergenomen": false,
+          "toelichting": null
+        },
+        {
+          "nummer": 3,
+          "stelling": "Ik doe vaak leuke dingen met andere mensen",
+          "stellingRechts": null,
+          "bron": "MSI-meetstandaard",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": false,
+          "toelichting": null
+        },
+        {
+          "nummer": 4,
+          "stelling": "Er zijn genoeg mensen op wie ik in moeilijke situaties terug kan vallen",
+          "stellingRechts": null,
+          "bron": "MSI-meetstandaard",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": false,
+          "toelichting": null
+        }
+      ],
+      "situatieschetsen": [],
+      "monetarisering": {
+        "document": "wiki/monetarisering/zelf-effectiviteit.md (patroon); wiki/effecten/ (sectie Monetariseerbaarheid)",
+        "eenheid": null,
+        "niveaus": [
+          {
+            "niveau": "1-5",
+            "score": null,
+            "totaleWaardeIndicatief": null,
+            "eenheid": null,
+            "waarvanReeel": null,
+            "waarvanOverdracht": null,
+            "berekening": "nog geen bedrag; open punt",
+            "belangrijksteAannames": "open punt: nog niet gemonetariseerd (geen uitsluiting wegens overlap). Bij latere monetarisering eigen volledig bedrag; overlap met EFF-10 zichtbaar maken via overlapgroep en sterkte (aggregatiemodel)",
+            "aannamescore": null,
+            "proxies": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "EFF-05",
+      "slug": "zelf-effectiviteit",
+      "uid": "vsv:zelf-effectiviteit",
+      "effect": "Zelf-effectiviteit",
+      "categorie": "Persoonlijke ontwikkeling",
+      "typeEffect": "individueel",
+      "definitie": "Vertrouwen dat eigen handelen tot succesvolle uitkomsten leidt; grip op uitdagende eisen.",
+      "bronDefinitie": "MSI-meetstandaard; Dutch General Self-Efficacy Scale",
+      "doelgroep": "jongeren VSV-traject",
+      "relevantieSector": "Grip ondersteunt het zetten en volhouden van stappen naar opleiding/werk.",
+      "crossSectorBenchmarkbaar": "ja",
+      "herkomstBestaandeStandaard": "MSI / Arbeidsparticipatie",
+      "monetariseerbaarheid": "mechanisme",
+      "document": "vijf stellingen letterlijk gelijk aan Zelf-effectiviteit/ Empowerment in de vastgestelde set (gelijkgetrokken 2026-12-14)",
+      "stellingen": [
+        {
+          "nummer": 1,
+          "stelling": "Als ik moeite doe, kan ik moeilijke problemen oplossen",
+          "stellingRechts": null,
+          "bron": "Dutch General Self-Efficacy Scale; Meetstandaard Social Impact 1.0 (Meetstandaard Arbeidsparticipatie - september 2026.xlsx, tabblad \"Meetstandaard 1.0\", rij 53)",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": "Bijgewerkt 2026-12-14 naar de vastgestelde set; was: \"Het lukt me om moeilijke problemen op te lossen, wanneer ik er genoeg moeite voor doe\"."
+        },
+        {
+          "nummer": 2,
+          "stelling": "Ik weet vaak niet wat ik moet doen in onverwachte situaties",
+          "stellingRechts": null,
+          "bron": "Dutch GSE",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "negatief",
+          "negatiefGeformuleerd": true,
+          "letterlijkOvergenomen": true,
+          "toelichting": null
+        },
+        {
+          "nummer": 3,
+          "stelling": "Het is voor mij makkelijk om vast te houden aan mijn plannen en mijn doel te bereiken",
+          "stellingRechts": null,
+          "bron": "Dutch GSE",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": null
+        },
+        {
+          "nummer": 4,
+          "stelling": "Wat er ook gebeurt, ik kom er wel uit",
+          "stellingRechts": null,
+          "bron": "Dutch GSE",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": null
+        },
+        {
+          "nummer": 5,
+          "stelling": "Ik kan goed voor mezelf opkomen",
+          "stellingRechts": null,
+          "bron": "Netherlands Empowerment List (NEL), Boevink et al. (2017); Meetstandaard Social Impact 1.0 (Meetstandaard Arbeidsparticipatie - september 2026.xlsx, tabblad \"Meetstandaard 1.0\", rij 57)",
+          "origineleSchaal": "NEL, needs verification",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": "Toegevoegd 2026-12-14: vijfde stelling van Zelf-effectiviteit/ Empowerment in de vastgestelde set (ontbrak in VSV)."
+        }
+      ],
+      "situatieschetsen": [],
+      "monetarisering": {
+        "document": "wiki/monetarisering/zelf-effectiviteit.md (patroon); wiki/effecten/ (sectie Monetariseerbaarheid)",
+        "eenheid": null,
+        "niveaus": [
+          {
+            "niveau": "1-5",
+            "score": null,
+            "totaleWaardeIndicatief": null,
+            "eenheid": null,
+            "waarvanReeel": null,
+            "waarvanOverdracht": null,
+            "berekening": "nog geen bedrag; open punt",
+            "belangrijksteAannames": "open punt: nog niet gemonetariseerd (geen uitsluiting wegens overlap). Bij latere monetarisering eigen volledig bedrag; overlap met EFF-10 zichtbaar maken via overlapgroep en sterkte (aggregatiemodel)",
+            "aannamescore": null,
+            "proxies": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "EFF-06",
+      "slug": "onderwijs-en-loopbaanontwikkeling",
+      "uid": "vsv:onderwijs-en-loopbaanontwikkeling",
+      "effect": "Onderwijs- en loopbaanontwikkeling",
+      "categorie": "sector-specifiek",
+      "typeEffect": "individueel",
+      "definitie": "Ervaren vooruitgang in onderwijs- en/of loopbaanontwikkeling.",
+      "bronDefinitie": "Meetplan SchoolWerkt; aanbevolen: Vragenlijst Loopbaancompetenties (Kuijpers)",
+      "doelgroep": "jongeren VSV-traject",
+      "relevantieSector": "Ervaren perspectief op passend onderwijs/werk.",
+      "crossSectorBenchmarkbaar": "nee",
+      "herkomstBestaandeStandaard": "sector-specifiek",
+      "monetariseerbaarheid": "mechanisme",
+      "document": "stellingen needs verification; gevalideerd alternatief voorgesteld (Kuijpers); OJEO-herkomst opvragen",
+      "stellingen": [
+        {
+          "nummer": 1,
+          "stelling": "Ik heb het gevoel dat ik stappen vooruitzet naar opleiding of werk dat bij mij past",
+          "stellingRechts": null,
+          "bron": "Meetplan SchoolWerkt (voorbeeld)",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": false,
+          "toelichting": "needs verification"
+        },
+        {
+          "nummer": 2,
+          "stelling": "Ik heb meer vertrouwen gekregen in mijn mogelijkheden op school of werk",
+          "stellingRechts": null,
+          "bron": "Meetplan SchoolWerkt (voorbeeld)",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": false,
+          "toelichting": "needs verification"
+        },
+        {
+          "nummer": 3,
+          "stelling": "Ik heb het gevoel dat ik beter weet welke opleiding of werk bij mij past",
+          "stellingRechts": null,
+          "bron": "Meetplan SchoolWerkt (voorbeeld)",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": false,
+          "toelichting": "needs verification"
+        }
+      ],
+      "situatieschetsen": [],
+      "monetarisering": {
+        "document": "wiki/monetarisering/zelf-effectiviteit.md (patroon); wiki/effecten/ (sectie Monetariseerbaarheid)",
+        "eenheid": null,
+        "niveaus": [
+          {
+            "niveau": "1-5",
+            "score": null,
+            "totaleWaardeIndicatief": null,
+            "eenheid": null,
+            "waarvanReeel": null,
+            "waarvanOverdracht": null,
+            "berekening": "nog geen bedrag; open punt",
+            "belangrijksteAannames": "open punt: nog niet gemonetariseerd (geen uitsluiting wegens overlap). Bij latere monetarisering eigen volledig bedrag; overlap met EFF-10 zichtbaar maken via overlapgroep en sterkte (aggregatiemodel)",
+            "aannamescore": null,
+            "proxies": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "EFF-07",
+      "slug": "zicht-op-onderwijs-en-arbeid",
+      "uid": "vsv:zicht-op-onderwijs-en-arbeid",
+      "effect": "Zicht op onderwijs en arbeid",
+      "categorie": "sector-specifiek",
+      "typeEffect": "individueel",
+      "definitie": "Ervaren zicht op passend(e) onderwijs/werk en op de stappen daarheen.",
+      "bronDefinitie": "Meetplan SchoolWerkt; aanbevolen: CAAS-NL (van Vianen et al. 2012)",
+      "doelgroep": "jongeren VSV-traject",
+      "relevantieSector": "Zicht op route leidt naar bestemming werk/opleiding.",
+      "crossSectorBenchmarkbaar": "nee (extern wel via CAAS)",
+      "herkomstBestaandeStandaard": "sector-specifiek",
+      "monetariseerbaarheid": "mechanisme",
+      "document": "stellingen needs verification; gevalideerd alternatief voorgesteld (CAAS-NL Concern+Curiosity)",
+      "stellingen": [
+        {
+          "nummer": 1,
+          "stelling": "Ik weet welke opleiding of baan bij mij past",
+          "stellingRechts": null,
+          "bron": "Meetplan SchoolWerkt (voorbeeld)",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": false,
+          "toelichting": "needs verification"
+        },
+        {
+          "nummer": 2,
+          "stelling": "Ik weet waar ik terecht kan voor hulp bij het vinden van een opleiding of werk",
+          "stellingRechts": null,
+          "bron": "Meetplan SchoolWerkt (voorbeeld)",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": false,
+          "toelichting": "needs verification"
+        },
+        {
+          "nummer": 3,
+          "stelling": "Ik weet welke stappen ik moet zetten om een opleiding of werk te vinden",
+          "stellingRechts": null,
+          "bron": "Meetplan SchoolWerkt (voorbeeld)",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": false,
+          "toelichting": "needs verification"
+        },
+        {
+          "nummer": 4,
+          "stelling": "Ik weet hoe ik een opleiding, stage of baan kan zoeken",
+          "stellingRechts": null,
+          "bron": "Meetplan SchoolWerkt (voorbeeld)",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": false,
+          "toelichting": "needs verification"
+        }
+      ],
+      "situatieschetsen": [],
+      "monetarisering": {
+        "document": "wiki/monetarisering/zelf-effectiviteit.md (patroon); wiki/effecten/ (sectie Monetariseerbaarheid)",
+        "eenheid": null,
+        "niveaus": [
+          {
+            "niveau": "1-5",
+            "score": null,
+            "totaleWaardeIndicatief": null,
+            "eenheid": null,
+            "waarvanReeel": null,
+            "waarvanOverdracht": null,
+            "berekening": "nog geen bedrag; open punt",
+            "belangrijksteAannames": "open punt: nog niet gemonetariseerd (geen uitsluiting wegens overlap). Bij latere monetarisering eigen volledig bedrag; overlap met EFF-10 zichtbaar maken via overlapgroep en sterkte (aggregatiemodel)",
+            "aannamescore": null,
+            "proxies": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "EFF-08",
+      "slug": "duidelijke-routing",
+      "uid": "vsv:duidelijke-routing",
+      "effect": "Duidelijke routing",
+      "categorie": "keten/systeem",
+      "typeEffect": "niet-individueel",
+      "definitie": "Mate waarin professionals duidelijke doorgeleidingsroutes kennen en gebruiken.",
+      "bronDefinitie": "Meetplan SchoolWerkt",
+      "doelgroep": "ketenprofessionals",
+      "relevantieSector": "Randvoorwaarde voor realiseren van de individuele effecten.",
+      "crossSectorBenchmarkbaar": "nee",
+      "herkomstBestaandeStandaard": "sector-specifiek",
+      "monetariseerbaarheid": "indicatief, niet-individueel (niet apart gemonetariseerd)",
+      "document": null,
+      "stellingen": [
+        {
+          "nummer": 1,
+          "stelling": "Ik weet naar welke organisatie of voorziening ik een jongere kan doorverwijzen",
+          "stellingRechts": null,
+          "bron": "Meetplan SchoolWerkt (professionals)",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": "niet-individueel"
+        },
+        {
+          "nummer": 2,
+          "stelling": "De routes voor doorgeleiding van jongeren binnen de keten zijn duidelijk",
+          "stellingRechts": null,
+          "bron": "Meetplan SchoolWerkt",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": "niet-individueel"
+        },
+        {
+          "nummer": 3,
+          "stelling": "Ik weet welke stappen ik moet nemen om een jongere naar passende ondersteuning of werk te begeleiden",
+          "stellingRechts": null,
+          "bron": "Meetplan SchoolWerkt",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": "niet-individueel"
+        },
+        {
+          "nummer": 4,
+          "stelling": "Als een organisatie een jongere niet kan helpen, wordt deze goed doorgeleid naar een andere organisatie",
+          "stellingRechts": null,
+          "bron": "Meetplan SchoolWerkt",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": "niet-individueel"
+        }
+      ],
+      "situatieschetsen": [],
+      "monetarisering": {
+        "document": "wiki/monetarisering/participatieladder.md",
+        "eenheid": null,
+        "niveaus": [
+          {
+            "niveau": "1-5",
+            "score": null,
+            "totaleWaardeIndicatief": null,
+            "eenheid": null,
+            "waarvanReeel": null,
+            "waarvanOverdracht": null,
+            "berekening": "nog geen bedrag; open punt",
+            "belangrijksteAannames": "open punt: indicatieve systeembaat nog niet uitgewerkt (geen uitsluiting wegens overlap). Bij latere monetarisering overlap met EFF-10 zichtbaar maken (aggregatiemodel)",
+            "aannamescore": null,
+            "proxies": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "EFF-09",
+      "slug": "samenwerking-in-de-keten",
+      "uid": "vsv:samenwerking-in-de-keten",
+      "effect": "Samenwerking in de keten",
+      "categorie": "keten/systeem",
+      "typeEffect": "niet-individueel",
+      "definitie": "Tevredenheid over en gezamenlijke verantwoordelijkheid voor de ketensamenwerking.",
+      "bronDefinitie": "Meetplan SchoolWerkt",
+      "doelgroep": "ketenprofessionals",
+      "relevantieSector": "Randvoorwaarde voor realiseren van de individuele effecten.",
+      "crossSectorBenchmarkbaar": "nee",
+      "herkomstBestaandeStandaard": "sector-specifiek",
+      "monetariseerbaarheid": "indicatief, niet-individueel",
+      "document": null,
+      "stellingen": [
+        {
+          "nummer": 1,
+          "stelling": "Ik ben tevreden over de samenwerking tussen de verschillende organisaties die betrokken zijn bij de begeleiding van jongeren",
+          "stellingRechts": null,
+          "bron": "Meetplan SchoolWerkt (professionals)",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": "niet-individueel"
+        },
+        {
+          "nummer": 2,
+          "stelling": "De afstemming tussen de organisaties over de begeleiding van jongeren verloopt goed",
+          "stellingRechts": null,
+          "bron": "Meetplan SchoolWerkt",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": "niet-individueel"
+        },
+        {
+          "nummer": 3,
+          "stelling": "Binnen de samenwerking voelen organisaties zich gezamenlijk verantwoordelijk voor het ondersteunen van jongeren",
+          "stellingRechts": null,
+          "bron": "Meetplan SchoolWerkt",
+          "origineleSchaal": "5-punts Likert (1-5)",
+          "gebruikteSchaal": "5-punts Likert (1-5)",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": "niet-individueel"
+        }
+      ],
+      "situatieschetsen": [],
+      "monetarisering": {
+        "document": "wiki/monetarisering/participatieladder.md",
+        "eenheid": null,
+        "niveaus": [
+          {
+            "niveau": "1-5",
+            "score": null,
+            "totaleWaardeIndicatief": null,
+            "eenheid": null,
+            "waarvanReeel": null,
+            "waarvanOverdracht": null,
+            "berekening": "nog geen bedrag; open punt",
+            "belangrijksteAannames": "open punt: indicatieve systeembaat nog niet uitgewerkt (geen uitsluiting wegens overlap). Bij latere monetarisering overlap met EFF-10 zichtbaar maken (aggregatiemodel)",
+            "aannamescore": null,
+            "proxies": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "EFF-10",
+      "slug": "participatieladder",
+      "uid": "vsv:participatieladder",
+      "effect": "Participatieladder",
+      "categorie": "Werk en Economie",
+      "typeEffect": "individueel",
+      "definitie": "Mate van deelname aan samenleving en arbeidsmarkt, van isolement tot regulier werk.",
+      "bronDefinitie": "MSI-meetstandaard / Participatieladder; zusterstandaard Arbeidsparticipatie",
+      "doelgroep": "jongeren VSV, NEET, zonder startkwalificatie",
+      "relevantieSector": "Verankerde gemonetariseerde uitkomst; vat het impactdoel samen.",
+      "crossSectorBenchmarkbaar": "ja",
+      "herkomstBestaandeStandaard": "MSI / Arbeidsparticipatie",
+      "monetariseerbaarheid": "hoog (verankerde uitkomst)",
+      "document": "gemonetariseerd in monetarisering/participatieladder.md",
+      "stellingen": [
+        {
+          "nummer": 1,
+          "stelling": "Ik heb wekelijks contact met mensen buitenshuis",
+          "stellingRechts": null,
+          "bron": "MSI-meetstandaard / Participatieladder",
+          "origineleSchaal": "trede 1-5",
+          "gebruikteSchaal": "trede 1-5",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": "trede 1"
+        },
+        {
+          "nummer": 2,
+          "stelling": "Ik doe mee aan georganiseerde activiteiten",
+          "stellingRechts": null,
+          "bron": "Participatieladder",
+          "origineleSchaal": "trede 1-5",
+          "gebruikteSchaal": "trede 1-5",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": "trede 2"
+        },
+        {
+          "nummer": 3,
+          "stelling": "Ik doe vrijwilligerswerk of volg een opleiding",
+          "stellingRechts": null,
+          "bron": "Participatieladder",
+          "origineleSchaal": "trede 1-5",
+          "gebruikteSchaal": "trede 1-5",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": "trede 3"
+        },
+        {
+          "nummer": 4,
+          "stelling": "Ik heb betaald werk en krijg daarnaast ondersteuning (geld of hulp) vanuit de overheid",
+          "stellingRechts": null,
+          "bron": "Participatieladder",
+          "origineleSchaal": "trede 1-5",
+          "gebruikteSchaal": "trede 1-5",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": "trede 4"
+        },
+        {
+          "nummer": 5,
+          "stelling": "Ik heb betaald werk zonder extra ondersteuning, zoals een uitkering of hulp",
+          "stellingRechts": null,
+          "bron": "Participatieladder",
+          "origineleSchaal": "trede 1-5",
+          "gebruikteSchaal": "trede 1-5",
+          "richting": "positief",
+          "negatiefGeformuleerd": false,
+          "letterlijkOvergenomen": true,
+          "toelichting": "trede 5"
+        }
+      ],
+      "situatieschetsen": [
+        {
+          "niveau": "1",
+          "score": 1,
+          "label": "sterk negatief",
+          "situatieschets": "Geïsoleerd: geen contact buitenshuis behalve functionele bezoeken; contact beperkt tot huisgenoten. Geen onderwijs/werk/vrijwilligerswerk; volledige uitkeringsafhankelijkheid; verhoogd zorggebruik.",
+          "bron": "Arbeidsparticipatie-standaard (Monetarisering); CPB-SCP 2020",
+          "toelichting": "Hoogste maatschappelijke last."
+        },
+        {
+          "niveau": "2",
+          "score": 2,
+          "label": "negatief",
+          "situatieschets": "Minimaal wekelijks informeel contact met buren/kennissen; geen georganiseerde activiteiten, geen onderwijs/werk. Sociaal isolement deels doorbroken; nog geen productieve bijdrage.",
+          "bron": "Arbeidsparticipatie-standaard; CPB-SCP 2020",
+          "toelichting": "Lichte daling zorgbehoefte."
+        },
+        {
+          "niveau": "3",
+          "score": 3,
+          "label": "licht negatief",
+          "situatieschets": "Deelname aan clubs/cursussen of vrijwilligerswerk met verantwoordelijkheid, of het volgen van een opleiding. Productieve bijdrage zonder loon; uitkeringslast deels resterend.",
+          "bron": "Arbeidsparticipatie-standaard; CPB-SCP 2020",
+          "toelichting": "Brede baten stijgen door minder zorg."
+        },
+        {
+          "niveau": "4",
+          "score": 4,
+          "label": "neutraal",
+          "situatieschets": "Betaald werk met ondersteuning (loonkostensubsidie, jobcoach, beschut). Netto bijdrage begint; uitkeringslast daalt scherp; eerste belasting/premies, nog begeleidingskosten.",
+          "bron": "Arbeidsparticipatie-standaard; CPB-SCP 2020",
+          "toelichting": "Afwijking van 'niveau 4 = €0': absolute laddertrede-waardering."
+        },
+        {
+          "niveau": "5",
+          "score": 5,
+          "label": "positief",
+          "situatieschets": "Regulier betaald werk zonder aanvullende uitkering/steun (incl. zzp). Volledige uitkering bespaard; afdracht belasting/premies; zorgkosten minimaal; productiviteit maximaal.",
+          "bron": "Arbeidsparticipatie-standaard; CPB-SCP 2020",
+          "toelichting": "Maximale maatschappelijke baat."
+        }
+      ],
+      "monetarisering": {
+        "document": "wiki/monetarisering/participatieladder.md",
+        "eenheid": "per persoon per jaar",
+        "niveaus": [
+          {
+            "niveau": "1",
+            "score": 1,
+            "totaleWaardeIndicatief": -21150,
+            "eenheid": "per persoon per jaar",
+            "waarvanReeel": null,
+            "waarvanOverdracht": null,
+            "berekening": "uitkeringen -5.600 + inkomstenbelasting -11.050 + zorg/veiligheid -4.500",
+            "belangrijksteAannames": "componenten uit zusterstandaard; toerekening VSV-doelgroep",
+            "aannamescore": null,
+            "proxies": [
+              {
+                "stakeholder": "Gemeente",
+                "proxy": "Bijstand (budgettair, herverdeling)",
+                "bedrag": -5600,
+                "bedragTekst": -5600,
+                "eenheid": "per persoon per jaar",
+                "typePost": null,
+                "typeWaardering": "direct-financieel (overdracht)",
+                "bronBedrag": "Arbeidsparticipatie; Maatschappelijke prijslijst",
+                "onderbouwing": null,
+                "onderbouwingHerschreven": null,
+                "bronEffectProxyRelatie": "CPB-SCP 2020",
+                "toelichtingProxykeuze": "Volledige uitkeringsafhankelijkheid",
+                "berekening": "gewogen uitkering",
+                "aannames": "doelgroeptoerekening",
+                "aannamescore": null,
+                "overlapgroep": "gemeente_bijstand",
+                "overlaptMetEffect": [],
+                "overlapSterkte": "geen"
+              },
+              {
+                "stakeholder": "Rijk",
+                "proxy": "Gederfde inkomstenbelasting/premies",
+                "bedrag": -11050,
+                "bedragTekst": -11050,
+                "eenheid": "per persoon per jaar",
+                "typePost": null,
+                "typeWaardering": "direct-financieel (overdracht)",
+                "bronBedrag": "Arbeidsparticipatie",
+                "onderbouwing": null,
+                "onderbouwingHerschreven": null,
+                "bronEffectProxyRelatie": "CPB-SCP 2020",
+                "toelichtingProxykeuze": "Geen arbeidsinkomen, geen afdracht",
+                "berekening": "geen arbeid",
+                "aannames": null,
+                "aannamescore": null,
+                "overlapgroep": "samenleving_belasting",
+                "overlaptMetEffect": [],
+                "overlapSterkte": "geen"
+              },
+              {
+                "stakeholder": "Samenleving",
+                "proxy": "Zorg-/veiligheidskosten",
+                "bedrag": -4500,
+                "bedragTekst": -4500,
+                "eenheid": "per persoon per jaar",
+                "typePost": null,
+                "typeWaardering": "direct-financieel",
+                "bronBedrag": "Zorg-kostenhandleiding; Maatschappelijke prijslijst",
+                "onderbouwing": null,
+                "onderbouwingHerschreven": null,
+                "bronEffectProxyRelatie": "CPB-SCP 2020",
+                "toelichtingProxykeuze": "Hoge inactiviteit/isolement",
+                "berekening": null,
+                "aannames": "aandeel doelgroep",
+                "aannamescore": null,
+                "overlapgroep": "samenleving_zorg_veiligheid",
+                "overlaptMetEffect": [],
+                "overlapSterkte": "geen"
+              }
+            ]
+          },
+          {
+            "niveau": "2",
+            "score": 2,
+            "totaleWaardeIndicatief": -19500,
+            "eenheid": "per persoon per jaar",
+            "waarvanReeel": null,
+            "waarvanOverdracht": null,
+            "berekening": "-5.600 + -11.050 + -2.850",
+            "belangrijksteAannames": "idem",
+            "aannamescore": null,
+            "proxies": [
+              {
+                "stakeholder": "Gemeente",
+                "proxy": "Bijstand (budgettair, herverdeling)",
+                "bedrag": -5600,
+                "bedragTekst": -5600,
+                "eenheid": "per persoon per jaar",
+                "typePost": null,
+                "typeWaardering": "direct-financieel (overdracht)",
+                "bronBedrag": "Arbeidsparticipatie; Maatschappelijke prijslijst (wiki participatieladder.md, niveau 2)",
+                "onderbouwing": null,
+                "onderbouwingHerschreven": null,
+                "bronEffectProxyRelatie": "CPB-SCP 2020",
+                "toelichtingProxykeuze": "Isolement deels doorbroken; nog geen werk of onderwijs (gelijk aan niveau 1)",
+                "berekening": "gewogen uitkering",
+                "aannames": "doelgroeptoerekening",
+                "aannamescore": null,
+                "overlapgroep": "gemeente_bijstand",
+                "overlaptMetEffect": [],
+                "overlapSterkte": "geen"
+              },
+              {
+                "stakeholder": "Rijk",
+                "proxy": "Gederfde inkomstenbelasting/premies",
+                "bedrag": -11050,
+                "bedragTekst": -11050,
+                "eenheid": "per persoon per jaar",
+                "typePost": null,
+                "typeWaardering": "direct-financieel (overdracht)",
+                "bronBedrag": "Arbeidsparticipatie (wiki participatieladder.md, niveau 2)",
+                "onderbouwing": null,
+                "onderbouwingHerschreven": null,
+                "bronEffectProxyRelatie": "CPB-SCP 2020",
+                "toelichtingProxykeuze": "Isolement deels doorbroken; nog geen werk of onderwijs (gelijk aan niveau 1)",
+                "berekening": "geen arbeid",
+                "aannames": null,
+                "aannamescore": null,
+                "overlapgroep": "samenleving_belasting",
+                "overlaptMetEffect": [],
+                "overlapSterkte": "geen"
+              },
+              {
+                "stakeholder": "Samenleving",
+                "proxy": "Zorg/veiligheid (lager)",
+                "bedrag": -2850,
+                "bedragTekst": -2850,
+                "eenheid": "per persoon per jaar",
+                "typePost": null,
+                "typeWaardering": "direct-financieel",
+                "bronBedrag": "idem",
+                "onderbouwing": null,
+                "onderbouwingHerschreven": null,
+                "bronEffectProxyRelatie": "CPB-SCP 2020",
+                "toelichtingProxykeuze": "Isolement deels doorbroken",
+                "berekening": null,
+                "aannames": null,
+                "aannamescore": null,
+                "overlapgroep": "samenleving_zorg_veiligheid",
+                "overlaptMetEffect": [],
+                "overlapSterkte": "geen"
+              }
+            ]
+          },
+          {
+            "niveau": "3",
+            "score": 3,
+            "totaleWaardeIndicatief": -15000,
+            "eenheid": "per persoon per jaar",
+            "waarvanReeel": null,
+            "waarvanOverdracht": null,
+            "berekening": "vrijwilligerswaarde + zorgbesparing ~2.000; uitkering deels resterend",
+            "belangrijksteAannames": "vrijwilligerswaarde €10/uur",
+            "aannamescore": null,
+            "proxies": [
+              {
+                "stakeholder": "Deelnemer/samenleving (needs verification: niet te splitsen zonder bedragen per component)",
+                "proxy": "Vrijwilligerswaarde + zorgbesparing",
+                "bedrag": -15000,
+                "bedragTekst": -15000,
+                "eenheid": "per persoon per jaar",
+                "typePost": null,
+                "typeWaardering": "gemengd: indirect-financieel (vrijwilligerswaarde) + direct-financieel (zorg, uitkering)",
+                "bronBedrag": "Arbeidsparticipatie",
+                "onderbouwing": null,
+                "onderbouwingHerschreven": null,
+                "bronEffectProxyRelatie": "CPB-SCP 2020",
+                "toelichtingProxykeuze": "Onbetaalde productieve bijdrage",
+                "berekening": "€10/uur + ~2.000 zorg",
+                "aannames": "uren vrijwilligerswerk",
+                "aannamescore": null,
+                "overlapgroep": "samenleving_participatie",
+                "overlaptMetEffect": [],
+                "overlapSterkte": "geen"
+              }
+            ]
+          },
+          {
+            "niveau": "4",
+            "score": 4,
+            "totaleWaardeIndicatief": -5000,
+            "eenheid": "per persoon per jaar",
+            "waarvanReeel": null,
+            "waarvanOverdracht": null,
+            "berekening": "terugverdieneffect uitkering + eerste belasting/premies",
+            "belangrijksteAannames": "begeleidingskosten niet uitgesplitst",
+            "aannamescore": null,
+            "proxies": [
+              {
+                "stakeholder": "Rijk/gemeente (needs verification: niet te splitsen zonder bedragen per component)",
+                "proxy": "Daling uitkering + eerste belasting",
+                "bedrag": -5000,
+                "bedragTekst": -5000,
+                "eenheid": "per persoon per jaar",
+                "typePost": null,
+                "typeWaardering": "direct-financieel (overdracht)",
+                "bronBedrag": "Arbeidsparticipatie",
+                "onderbouwing": null,
+                "onderbouwingHerschreven": null,
+                "bronEffectProxyRelatie": "CPB-SCP 2020",
+                "toelichtingProxykeuze": "Betaald werk met ondersteuning",
+                "berekening": "terugverdieneffect",
+                "aannames": "begeleidingskosten n.v.t.",
+                "aannamescore": null,
+                "overlapgroep": "gemeente_bijstand; samenleving_belasting",
+                "overlaptMetEffect": [],
+                "overlapSterkte": "geen"
+              }
+            ]
+          },
+          {
+            "niveau": "5",
+            "score": 5,
+            "totaleWaardeIndicatief": 11050,
+            "eenheid": "per persoon per jaar",
+            "waarvanReeel": null,
+            "waarvanOverdracht": null,
+            "berekening": "volledige uitkering bespaard + ~11.050 belasting/premies (VSV-band 10.368-18.226)",
+            "belangrijksteAannames": "inkomen 'Geen startkwalificatie' (CBS 2024)",
+            "aannamescore": null,
+            "proxies": [
+              {
+                "stakeholder": "Rijk",
+                "proxy": "Inkomstenbelasting/premies",
+                "bedrag": 11050,
+                "bedragTekst": 11050,
+                "eenheid": "per persoon per jaar",
+                "typePost": null,
+                "typeWaardering": "direct-financieel (overdracht)",
+                "bronBedrag": "Arbeidsparticipatie; CBS 2024 (Geen startkwalificatie)",
+                "onderbouwing": null,
+                "onderbouwingHerschreven": null,
+                "bronEffectProxyRelatie": "CPB-SCP 2020",
+                "toelichtingProxykeuze": "Regulier werk",
+                "berekening": "€29.000 -> €10.368 (VSV)",
+                "aannames": "uren/inkomen doelgroep",
+                "aannamescore": null,
+                "overlapgroep": "samenleving_belasting",
+                "overlaptMetEffect": [],
+                "overlapSterkte": "geen"
+              },
+              {
+                "stakeholder": "Gemeente",
+                "proxy": "Bijstand (geen uitkering op trede 5)",
+                "bedrag": 0,
+                "bedragTekst": "0",
+                "eenheid": "per persoon per jaar",
+                "typePost": null,
+                "typeWaardering": "direct-financieel (overdracht)",
+                "bronBedrag": "Maatschappelijke prijslijst; API-parameters participatieladder 2026.1/2026.2 (trede 5 zonder breakdown)",
+                "onderbouwing": null,
+                "onderbouwingHerschreven": null,
+                "bronEffectProxyRelatie": "CPB-SCP 2020",
+                "toelichtingProxykeuze": "Regulier werk zonder aanvullende uitkering: de uitkeringscomponent is nul. De besparing ten opzichte van trede 1–2 (−5.600 → 0) volgt uit het verschil tussen de 0- en 1-meting en wordt niet als aparte post op trede 5 geboekt.",
+                "berekening": "uitkeringscomponent = €0",
+                "aannames": "herverdeling; bespaarde bijstand (€18.768 bij een alleenstaande 21+) is een verschil tussen treden, geen niveauwaarde (gecorrigeerd 2026-10-13, was +18.768)",
+                "aannamescore": null,
+                "overlapgroep": "gemeente_bijstand",
+                "overlaptMetEffect": [],
+                "overlapSterkte": "geen"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "bronnen": {
+    "bron-02-aanpak-voortijdig-schoolverlaten": {
+      "id": "bron-02-aanpak-voortijdig-schoolverlaten",
+      "apaReferentie": "Rijksoverheid. (2026). *Aanpak voortijdig schoolverlaten (vsv)*. Ministerie van Onderwijs, Cultuur en Wetenschap. Geraadpleegd 29 juni 2026, van https://www.rijksoverheid.nl/onderwerpen/vsv/aanpak-voortijdig-schoolverlaten-vsv",
+      "bestand": "raw/bronnen/02-aanpak-voortijdig-schoolverlaten.md",
+      "typeBron": "beleidspagina",
+      "relevantVoor": [
+        "probleemdefinitie",
+        "doelgroep",
+        "interventies",
+        "stakeholders",
+        "beleidscontext",
+        "monetarisering (kostenkengetallen)"
+      ],
+      "pagina": "Definities, oorzaken, maatregelen, \"Wie doet wat\", budgetten",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 1.0)",
+      "opmerkingen": null
+    },
+    "bron-03-kwetsbare-jongeren-schooluitval-vsv-neet-jikp": {
+      "id": "bron-03-kwetsbare-jongeren-schooluitval-vsv-neet-jikp",
+      "apaReferentie": "DUO Open Onderwijsdata. (2026). *Kwetsbare jongeren en schooluitval: vsv, neet en jikp* [Dashboards]. Dienst Uitvoering Onderwijs. Geraadpleegd 29 juni 2026, van https://duo.nl/open_onderwijsdata/middelbaar-beroepsonderwijs/publicaties/voortijdig-schoolverlaten-rmc.jsp",
+      "bestand": "raw/bronnen/03-kwetsbare-jongeren-schooluitval-vsv-neet-jikp.md",
+      "typeBron": "dashboard; statistische database",
+      "relevantVoor": [
+        "doelgroep",
+        "beleidscontext",
+        "benchmarking",
+        "data-infrastructuur"
+      ],
+      "pagina": "dashboards vsv, neet, jikp; update circa 4x per jaar",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 1.0)",
+      "opmerkingen": null
+    },
+    "bron-04-leerplicht-en-vrijstellingen-2023-2024": {
+      "id": "bron-04-leerplicht-en-vrijstellingen-2023-2024",
+      "apaReferentie": "DUO Open Onderwijsdata. (2025, 27 mei). *Cijfers leerplichttelling beschikbaar 2023-2024* [Dataset]. Dienst Uitvoering Onderwijs. Geraadpleegd 29 juni 2026, van https://www.duo.nl/open_onderwijsdata/nieuws/cijfers-leerplichttelling-beschikbaar-2023-2024-def.jsp",
+      "bestand": "raw/bronnen/04-leerplicht-en-vrijstellingen-2023-2024.md",
+      "typeBron": "dashboard; dataset",
+      "relevantVoor": [
+        "probleemdefinitie",
+        "indicator",
+        "beleidscontext",
+        "benchmarking"
+      ],
+      "pagina": "verzuim per gemeente/provincie/RDP/landelijk; schooljaar 2023-2024",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 1.0)",
+      "opmerkingen": null
+    },
+    "bron-05-voortijdig-schoolverlaten-ingrado-kennisbank": {
+      "id": "bron-05-voortijdig-schoolverlaten-ingrado-kennisbank",
+      "apaReferentie": "Ingrado. (z.j.). *Voortijdig schoolverlaten* [Kennisbankpagina]. Geraadpleegd 29 juni 2026, van https://www.ingrado.nl/kennisbank/voortijdig-schoolverlaten",
+      "bestand": "raw/bronnen/05-voortijdig-schoolverlaten-ingrado-kennisbank.md",
+      "typeBron": "kennisbankpagina",
+      "relevantVoor": [
+        "probleemdefinitie",
+        "sectorlandschap",
+        "interventies",
+        "stakeholders"
+      ],
+      "pagina": "kennisbankthema's en artikelen rond vsv, doorstroompunt, werk, verzuim en privacy",
+      "betrouwbaarheid": "middel (bewijskrachtscore 3.0)",
+      "opmerkingen": null
+    },
+    "bron-06-praatplaat-doorstroompunten": {
+      "id": "bron-06-praatplaat-doorstroompunten",
+      "apaReferentie": "Ingrado. (2026). *Praatplaat voortijdig schoolverlaten en Doorstroompunten* [Visual/praatplaat; niet teruggevonden op 29 juni 2026]. Beoogde vindplaats: https://www.ingrado.nl/kennisbank ; downloadcentrum: https://www.ingrado.nl/downloadcentrum",
+      "bestand": "raw/bronnen/06-praatplaat-doorstroompunten.md (stub; brondocument zelf niet aangetroffen)",
+      "typeBron": "praktijktool; presentatie (visual/praatplaat)",
+      "relevantVoor": [
+        "stakeholders",
+        "sectorlandschap",
+        "sectorcommunicatie"
+      ],
+      "pagina": "beoogd PDF/PowerPoint \"Praatplaat voortijdig schoolverlaten en Doorstroompunten\" — niet teruggevonden",
+      "betrouwbaarheid": "laag (bewijskrachtscore 5.0; lage bewijskracht, hoge sectorwaarde)",
+      "opmerkingen": null
+    },
+    "bron-07-methodische-aanpak-schoolverzuim-mas": {
+      "id": "bron-07-methodische-aanpak-schoolverzuim-mas",
+      "apaReferentie": "Ingrado, Halt, Openbaar Ministerie, & Raad voor de Kinderbescherming. (2026). *Methodische Aanpak Schoolverzuim (MAS)* (versie april 2026). Ingrado. [PDF, raw/bronnen/07-methodische-aanpak-schoolverzuim-mas.pdf]",
+      "bestand": "raw/bronnen/07-methodische-aanpak-schoolverzuim-mas.pdf",
+      "typeBron": "methodiek; toolkit",
+      "relevantVoor": [
+        "interventies",
+        "outputs",
+        "stakeholders",
+        "indicator",
+        "probleemdefinitie"
+      ],
+      "pagina": "Deel 1 Visie (p. 4); Infographic MAS (p. 6); Routes/fasen (p. 7); Fase 1-4 (p. 8-15); Deel 2 Bijlagen 1-12 (p. 26 e.v.), waaronder bijlage 9 signaleringsinstrument schoolverzuim (p. 55)",
+      "betrouwbaarheid": "middel (bewijskrachtscore 3.0)",
+      "opmerkingen": null
+    },
+    "bron-08-routekaart-methodisch-handelen-doorstroompunt": {
+      "id": "bron-08-routekaart-methodisch-handelen-doorstroompunt",
+      "apaReferentie": "Ingrado. (2024). *Naar een routekaart methodisch handelen voor het Doorstroompunt* (versie 2.0). Ingrado. [PDF, raw/bronnen/08-routekaart-methodisch-handelen-doorstroompunt.pdf]",
+      "bestand": "raw/bronnen/08-routekaart-methodisch-handelen-doorstroompunt.pdf",
+      "typeBron": "methodiek; praktijktool",
+      "relevantVoor": [
+        "interventies",
+        "activiteiten",
+        "outputs",
+        "doelgroep",
+        "indicator"
+      ],
+      "pagina": "Inleiding/aanleiding (p. 4-5); uitgangspunten en doelgroepen (p. 6-7); Fase 1 Waarnemen (p. 8-9); Fase 2 Analyseren (p. 10-12, incl. domeinen ZRM/signaleringsinstrument en Big 5 op p. 11); Fase 3 Plannen (p. 14); Fase 4 Handelen (p. 17); Fase 5 Evalueren (p. 19)",
+      "betrouwbaarheid": "middel (bewijskrachtscore 4.0)",
+      "opmerkingen": null
+    },
+    "bron-09-doelgroep-23-27-jaar": {
+      "id": "bron-09-doelgroep-23-27-jaar",
+      "apaReferentie": "Bureau Coen, & Ingrado. (2026). *De doelgroep 23-27 jaar* [Factsheet/praktijkonderzoek]. Ingrado. Geraadpleegd 29 juni 2026, van https://www.ingrado.nl/kennisbank/items/de-doelgroep-23-27-jaar",
+      "bestand": "raw/bronnen/9-doelgroep-23-27-jaar.md",
+      "typeBron": "praktijkonderzoek; factsheet",
+      "relevantVoor": [
+        "doelgroep",
+        "interventies",
+        "sectorcommunicatie"
+      ],
+      "pagina": "factsheet doelgroep 23-27 jaar (kenmerken; vijf tips)",
+      "betrouwbaarheid": "middel (bewijskrachtscore 4.0; lage tot redelijke bewijskracht, hoge sectorwaarde)",
+      "opmerkingen": null
+    },
+    "bron-10-daling-ingezet-minder-schooluitval-mbo": {
+      "id": "bron-10-daling-ingezet-minder-schooluitval-mbo",
+      "apaReferentie": "Rijksoverheid. (2025, 24 maart). *Daling ingezet: minder schooluitval op mbo* [Nieuwsbericht]. Ministerie van Onderwijs, Cultuur en Wetenschap. Geraadpleegd 29 juni 2026, van https://www.rijksoverheid.nl/actueel/nieuws/2025/03/24/daling-ingezet-minder-schooluitval-op-mbo",
+      "bestand": "raw/bronnen/10-daling-ingezet-minder-schooluitval-mbo.md",
+      "typeBron": "nieuwsbericht; beleidscommunicatie",
+      "relevantVoor": [
+        "probleemdefinitie",
+        "beleidscontext",
+        "stakeholders",
+        "monetarisering (kostenkengetallen)"
+      ],
+      "pagina": "cijfers 2022-2024; oorzaken; middelen",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 2.0)",
+      "opmerkingen": null
+    },
+    "bron-11-kabinet-helpt-jongeren-afstand-arbeidsmarkt": {
+      "id": "bron-11-kabinet-helpt-jongeren-afstand-arbeidsmarkt",
+      "apaReferentie": "Rijksoverheid. (2024, 9 december). *Kabinet helpt jongeren met afstand tot de arbeidsmarkt* [Nieuwsbericht]. Ministerie van Onderwijs, Cultuur en Wetenschap. Geraadpleegd 29 juni 2026, van https://www.rijksoverheid.nl/actueel/nieuws/2024/12/09/kabinet-helpt-jongeren-met-afstand-tot-de-arbeidsmarkt",
+      "bestand": "raw/bronnen/11-kabinet-helpt-jongeren-afstand-arbeidsmarkt.md",
+      "typeBron": "nieuwsbericht; beleidsprogramma",
+      "relevantVoor": [
+        "interventies",
+        "stakeholders",
+        "beleidscontext",
+        "doelgroep",
+        "monetarisering (kostenkengetallen)"
+      ],
+      "pagina": "Wet school naar duurzaam werk; langere begeleiding; rol gemeente",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 2.0)",
+      "opmerkingen": null
+    },
+    "bron-12-dijkgraaf-actieplan-voortijdig-schoolverlaten": {
+      "id": "bron-12-dijkgraaf-actieplan-voortijdig-schoolverlaten",
+      "apaReferentie": "Rijksoverheid. (2023, 26 oktober). *Minister Dijkgraaf lanceert actieplan om voortijdig schoolverlaten tegen te gaan* [Nieuwsbericht]. Ministerie van Onderwijs, Cultuur en Wetenschap. Geraadpleegd 29 juni 2026, van https://www.rijksoverheid.nl/actueel/nieuws/2023/10/26/minister-dijkgraaf-lanceert-ac",
+      "bestand": "raw/bronnen/12-dijkgraaf-actieplan-voortijdig-schoolverlaten.md",
+      "typeBron": "nieuwsbericht; beleidsprogramma",
+      "relevantVoor": [
+        "beleidscontext",
+        "interventies",
+        "theory-of-change",
+        "sectorcommunicatie"
+      ],
+      "pagina": "actieplan; hulp in school; praktijkleren; groenpluk",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 2.0)",
+      "opmerkingen": null
+    },
+    "bron-13-kamerbrief-voortgang-actieplan-vsv": {
+      "id": "bron-13-kamerbrief-voortgang-actieplan-vsv",
+      "apaReferentie": "Ministerie van Onderwijs, Cultuur en Wetenschap. (2025, 24 maart). *Kamerbrief over voortgang actieplan voortijdig schoolverlaten* (referentie 51401693). Tweede Kamer der Staten-Generaal.",
+      "bestand": "raw/bronnen/13-kamerbrief-voortgang-actieplan-vsv.pdf",
+      "typeBron": "Kamerbrief",
+      "relevantVoor": [
+        "beleidscontext",
+        "interventies",
+        "stakeholders",
+        "probleemdefinitie",
+        "monetarisering (kostenkengetallen)"
+      ],
+      "pagina": "Kamerbrief 24 maart 2025, referentie 51401693 / 51048843, pagina's 1-8; figuur \"Aantal vsv'ers naar onderwijssoort\"; bijlagen Voortgang op actieplan vsv en Monitor passend onderwijs mbo",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 2.0)",
+      "opmerkingen": null
+    },
+    "bron-14-kamerbrief-uitwerking-actieplan-vsv": {
+      "id": "bron-14-kamerbrief-uitwerking-actieplan-vsv",
+      "apaReferentie": "Ministerie van Onderwijs, Cultuur en Wetenschap. (2023, 26 oktober). *Kamerbrief over uitwerking Actieplan voorkomen voortijdig schoolverlaten en begeleiden naar een kansrijke toekomst* (referentie 42149551). Tweede Kamer der Staten-Generaal.",
+      "bestand": "raw/bronnen/14-kamerbrief-uitwerking-actieplan-vsv.pdf",
+      "typeBron": "Kamerbrief",
+      "relevantVoor": [
+        "beleidscontext",
+        "interventies",
+        "doelgroep",
+        "stakeholders",
+        "probleemdefinitie",
+        "monetarisering (kostenkengetallen)",
+        "ToC-bouwstenen"
+      ],
+      "pagina": "Kamerbrief 26 oktober 2023, referentie 42149551, pagina's 1-14 (gelezen 1-8); vijf hoofdlijnen; kaders Preventieve aanpak doorstroomcoaches en Overstapcoach Zuid-Holland oost",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 2.0)",
+      "opmerkingen": null
+    },
+    "bron-15-nader-rapport-wet-van-school-naar-duurzaam-werk": {
+      "id": "bron-15-nader-rapport-wet-van-school-naar-duurzaam-werk",
+      "apaReferentie": "Ministerie van Onderwijs, Cultuur en Wetenschap. (2024, 3 december). *Nader rapport inzake het voorstel van wet van school naar duurzaam werk* (nr. WJZ/44140448, ID13026). Aan de Koning. Met advies Afdeling advisering Raad van State nr. W05.24.00027/I (6 juni 2024).",
+      "bestand": "raw/bronnen/15-nader-rapport-wet-van-school-naar-duurzaam-werk.pdf",
+      "typeBron": "wetgevingsdocument (nader rapport)",
+      "relevantVoor": [
+        "beleidscontext",
+        "doelgroep",
+        "stakeholders",
+        "interventies",
+        "juridische afbakening"
+      ],
+      "pagina": "Nader rapport nr. WJZ/44140448 (ID13026), advies Raad van State nr. W05.24.00027/I, pagina's 1-6; §1 Inhoud en achtergrond, §2 Aanpak multiproblematiek, §3 Samenwerking in de regio",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 2.0)",
+      "opmerkingen": null
+    },
+    "bron-16-doorstroompunt-regios-contactgegevens": {
+      "id": "bron-16-doorstroompunt-regios-contactgegevens",
+      "apaReferentie": "Rijksoverheid. (2026). *Contactgegevens Doorstroompunt-regio's*. Overheid.nl / Ministerie van Onderwijs, Cultuur en Wetenschap. Geraadpleegd 29 juni 2026, van https://organisaties.overheid.nl/samenwerkingen/30475644/Doorstroompunt-regios/",
+      "bestand": "raw/bronnen/16-doorstroompunt-regios-contactgegevens.md",
+      "typeBron": "contactdatabase / sociale kaart (overheidsoverzicht)",
+      "relevantVoor": [
+        "stakeholders",
+        "sectorlandschap",
+        "regionale samenwerking"
+      ],
+      "pagina": "Regiolijst (Regio 1 t/m 41); contactgegevens per regio; landelijke ondersteuning",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 1.0)",
+      "opmerkingen": null
+    },
+    "bron-17-jongere-zonder-startkwalificatie-minder-vaak-werk": {
+      "id": "bron-17-jongere-zonder-startkwalificatie-minder-vaak-werk",
+      "apaReferentie": "Centraal Bureau voor de Statistiek. (2020, 6 oktober). *Jongere zonder startkwalificatie vindt minder vaak werk*. Geraadpleegd 29 juni 2026, van https://www.cbs.nl/nl-nl/nieuws/2020/41/jongere-zonder-startkwalificatie-vindt-minder-vaak-werk",
+      "bestand": "raw/bronnen/17-jongere-zonder-startkwalificatie-minder-vaak-werk.md",
+      "typeBron": "statistisch nieuwsbericht / data-analyse (CBS)",
+      "relevantVoor": [
+        "probleemdefinitie",
+        "doelgroep",
+        "effectonderbouwing (causale relatie startkwalificatie-werk)",
+        "monetarisering (arbeidsmarkteffecten)"
+      ],
+      "pagina": "Tabellen uitstroom mbo 2007/'08-2008; arbeidsdeelname en dienstverband in 2018",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 1.0)",
+      "opmerkingen": null
+    },
+    "bron-18-cbs-statline-bronnen-vsv": {
+      "id": "bron-18-cbs-statline-bronnen-vsv",
+      "apaReferentie": "Centraal Bureau voor de Statistiek. (2020). *Welke cijfers heeft het CBS over voortijdig schoolverlaters?* StatLine. Geraadpleegd 29 juni 2026, van https://www.cbs.nl/nl-nl/faq/specifiek/welke-cijfers-heeft-het-cbs-over-voortijdig-schoolverlaters",
+      "bestand": "raw/bronnen/18-cbs-statline-bronnen-vsv.md",
+      "typeBron": "statistische database (CBS StatLine) — bronverwijzingen / overzicht",
+      "relevantVoor": [
+        "monetarisering (uitkeringen",
+        "uurloon",
+        "arbeidsmarktpositie)",
+        "indicatoren",
+        "probleemdefinitie",
+        "doelgroep",
+        "benchmarking"
+      ],
+      "pagina": "StatLine-tabellen onder \"Bronnen\"; thema 53450 (achtergrondkenmerken) en thema 58920 (arbeidsmarkt)",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 1.0)",
+      "opmerkingen": null
+    },
+    "bron-19-dropout-prevention-campbell-review": {
+      "id": "bron-19-dropout-prevention-campbell-review",
+      "apaReferentie": "Wilson, S. J., Tanner-Smith, E. E., Lipsey, M. W., Steinka-Fry, K., & Morrison, J. (2011). *Dropout prevention and intervention programs: Effects on school completion and dropout among school-aged children and youth*. Campbell Systematic Reviews, 2011:8. https://doi.org/10.4073/csr.2011.8",
+      "bestand": "raw/bronnen/19-dropout-prevention-campbell-review.pdf",
+      "typeBron": "systematische review / meta-analyse",
+      "relevantVoor": [
+        "werkzame mechanismen",
+        "interventieonderbouwing",
+        "effectdefinitie",
+        "ToC-bouwstenen"
+      ],
+      "pagina": "Executive Summary/Abstract (p. 8-10); Results en Discussion (p. 25-52); tabellen 3.1-3.11",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 1.0)",
+      "opmerkingen": null
+    },
+    "bron-20-school-engagement-potential-concept-state-evidence": {
+      "id": "bron-20-school-engagement-potential-concept-state-evidence",
+      "apaReferentie": "Fredricks, J. A., Blumenfeld, P. C., & Paris, A. H. (2004). School engagement: Potential of the concept, state of the evidence. *Review of Educational Research, 74*(1), 59–109. https://doi.org/10.3102/00346543074001059",
+      "bestand": "raw/bronnen/20-school-engagement-potential-concept-state-evidence.md",
+      "typeBron": "wetenschappelijk reviewartikel",
+      "relevantVoor": [
+        "effectdefinitie",
+        "indicatoren/vragenlijstontwikkeling",
+        "werkzame mechanismen",
+        "ToC-bouwstenen"
+      ],
+      "pagina": "Review of Educational Research, 74(1), p. 59-109; abstract en definities (drie componenten)",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 2.0)",
+      "opmerkingen": null
+    },
+    "bron-21-student-engagement-instrument-sei": {
+      "id": "bron-21-student-engagement-instrument-sei",
+      "apaReferentie": "Appleton, J. J., Christenson, S. L., Kim, D., & Reschly, A. L. (2006). Measuring cognitive and psychological engagement: Validation of the Student Engagement Instrument. *Journal of School Psychology, 44*(5), 427–445. https://doi.org/10.1016/j.jsp.2006.04.002",
+      "bestand": "raw/bronnen/21-student-engagement-instrument-sei.pdf",
+      "typeBron": "gevalideerd meetinstrument (psychometrische validatiestudie)",
+      "relevantVoor": [
+        "meetinstrument",
+        "indicatoren/stellingen",
+        "effectdefinitie ([[schoolbetrokkenheid]] / [[zelf-effectiviteit]])"
+      ],
+      "pagina": "Journal of School Psychology, 44(2006), p. 427-445; abstract, Fig. 1 (engagement subtypes), Method (instrumentconstructie p. 432-433)",
+      "betrouwbaarheid": "middel (bewijskrachtscore 3.0)",
+      "opmerkingen": null
+    },
+    "bron-22-school-refusal-assessment-scale-revised-sras-r": {
+      "id": "bron-22-school-refusal-assessment-scale-revised-sras-r",
+      "apaReferentie": "Kearney, C. A. (2002). Identifying the function of school refusal behavior: A revision of the School Refusal Assessment Scale. *Journal of Psychopathology and Behavioral Assessment, 24*(4), 235–245. https://doi.org/10.1023/A:1020774932043",
+      "bestand": "raw/bronnen/22-school-refusal-assessment-scale-revised-sras-r.md",
+      "typeBron": "gevalideerd meetinstrument — bronbeschrijving",
+      "relevantVoor": [
+        "meetinstrument",
+        "indicatoren (verzuim/schoolweigering)",
+        "doelgroepanalyse"
+      ],
+      "pagina": "24 items; 0-6 antwoordschaal; vier functies (6 items per functie)",
+      "betrouwbaarheid": "middel (bewijskrachtscore 4.0); bronbeschrijving secundair (Wikipedia + Frontiers-validatiestudie)",
+      "opmerkingen": null
+    },
+    "bron-23-sdq": {
+      "id": "bron-23-sdq",
+      "apaReferentie": "Goodman, R. (1997). The Strengths and Difficulties Questionnaire: A research note. *Journal of Child Psychology and Psychiatry, 38*(5), 581–586.",
+      "bestand": "raw/bronnen/23-sdq-officiele-pagina.md; raw/bronnen/23-sdq-nl-bergop.pdf",
+      "typeBron": "gevalideerd meetinstrument",
+      "relevantVoor": [
+        "meetinstrument",
+        "indicatoren",
+        "effectdefinitie (psychosociaal functioneren)",
+        "doelgroepanalyse"
+      ],
+      "pagina": "SDQinfo.org (a0.html); BergOp-vignet SDQ (2018/2019); 25 gedragsvragen + impactschaal; vijf subschalen",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 2.0); door COTAN beoordeeld (ouderversie 2007, leerkrachtversie 2017)",
+      "opmerkingen": null
+    },
+    "bron-24-kidscreen-27": {
+      "id": "bron-24-kidscreen-27",
+      "apaReferentie": "KIDSCREEN Group. (z.d.). *KIDSCREEN-27 health-related quality of life questionnaire for children and adolescents*. Geraadpleegd 29 juni 2026, van https://www.kidscreen.org/english/questionnaires/kidscreen-27/",
+      "bestand": "raw/bronnen/24-kidscreen-27.md",
+      "typeBron": "gevalideerd meetinstrument",
+      "relevantVoor": [
+        "effectdefinitie",
+        "indicatoren/stellingen",
+        "mogelijk monetariseringsproxy (kwaliteit van leven)"
+      ],
+      "pagina": "27 items; vijf HRQoL-dimensies; Cronbachs alfa > 0,70",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 2)",
+      "opmerkingen": null
+    },
+    "bron-25-wemwbs": {
+      "id": "bron-25-wemwbs",
+      "apaReferentie": "Tennant, R., Hiller, L., Fishwick, R., Platt, S., Joseph, S., Weich, S., Parkinson, J., Secker, J., & Stewart-Brown, S. (2007). The Warwick-Edinburgh Mental Well-being Scale (WEMWBS): Development and UK validation. *Health and Quality of Life Outcomes, 5*, 63. https://doi.org/10.1186/1477-7525-5-63",
+      "bestand": "raw/bronnen/25-wemwbs.md",
+      "typeBron": "gevalideerd meetinstrument",
+      "relevantVoor": [
+        "effectdefinitie",
+        "indicatoren/stellingen (mentaal welbevinden)"
+      ],
+      "pagina": "WEMWBS-resourcepagina; 14 items (WEMWBS) / 7 items (SWEMWBS)",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 2)",
+      "opmerkingen": null
+    },
+    "bron-26-gse-documentation": {
+      "id": "bron-26-gse-documentation",
+      "apaReferentie": "Schwarzer, R., & Jerusalem, M. (1995). Generalized Self-Efficacy scale. In J. Weinman, S. Wright, & M. Johnston (Eds.), *Measures in health psychology: A user's portfolio. Causal and control beliefs* (pp. 35-37). NFER-NELSON.",
+      "bestand": "raw/bronnen/26-gse-documentation.pdf",
+      "typeBron": "gevalideerd meetinstrument (FAQ/documentatie)",
+      "relevantVoor": [
+        "effectdefinitie",
+        "indicatoren/stellingen (zelf-effectiviteit)"
+      ],
+      "pagina": "p. 1 (toestemming, bron), p. 2 (scoring: som 10-40 of gemiddelde, gem. ~2,9; missing-dataregel max. 3 items), p. 3-4 (validiteit, T-normen incl. high school students N=3.494), p. 5-6 (referenties)",
+      "betrouwbaarheid": "middel (bewijskrachtscore 3)",
+      "opmerkingen": null
+    },
+    "bron-27-rosenberg-rses": {
+      "id": "bron-27-rosenberg-rses",
+      "apaReferentie": "Rosenberg, M. (1965). *Society and the adolescent self-image*. Princeton University Press.",
+      "bestand": "raw/bronnen/27-rosenberg-rses.pdf",
+      "typeBron": "gevalideerd meetinstrument",
+      "relevantVoor": [
+        "effectdefinitie",
+        "indicatoren/stellingen (zelfvertrouwen/zelfwaardering)"
+      ],
+      "pagina": "p. 1 (10 items, scoring, bereik 0-30; <15 wijst op lage zelfwaardering)",
+      "betrouwbaarheid": "middel (bewijskrachtscore 3)",
+      "opmerkingen": null
+    },
+    "bron-28-mas-signaleringsinstrument": {
+      "id": "bron-28-mas-signaleringsinstrument",
+      "apaReferentie": "Ingrado, Stichting Halt, Openbaar Ministerie, & Raad voor de Kinderbescherming. (2018). *Methodische Aanpak Schoolverzuim (MAS)* (herziene versie september 2018; oorspronkelijk vastgesteld maart 2017, Utrecht). Ingrado.",
+      "bestand": "raw/bronnen/28-mas-signaleringsinstrument.pdf",
+      "typeBron": "methodiek / signaleringsinstrument (handleiding met bijlagen)",
+      "relevantVoor": [
+        "indicatorontwikkeling",
+        "interventie-/activiteitenbeschrijving",
+        "outputdefinitie",
+        "stakeholdermapping"
+      ],
+      "pagina": "visie p. 3-4; vijf fasen p. 5; infographic p. 6; routes p. 7; fase 1-2 stappen p. 8-12; signaleringsinstrument als bijlage 9 (in MAS-document)",
+      "betrouwbaarheid": "middel (bewijskrachtscore 4)",
+      "opmerkingen": null
+    },
+    "bron-29-cbs-schoolverlaters": {
+      "id": "bron-29-cbs-schoolverlaters",
+      "apaReferentie": "Pleijers, A., & Hartgers, M. (2019). *De kenmerken van schoolverlaters en hun arbeidspositie vijf jaar later* (Statistische Trends). Centraal Bureau voor de Statistiek.",
+      "bestand": "raw/bronnen/29-cbs-schoolverlaters.pdf",
+      "typeBron": "statistisch onderzoek",
+      "relevantVoor": [
+        "effectdefinitie",
+        "causale onderbouwing",
+        "monetarisering (uurloon",
+        "werkzaamheid",
+        "contractvorm)",
+        "doelgroepanalyse",
+        "benchmarking"
+      ],
+      "pagina": "profiel p. 3-9; arbeidspositie 5 jaar later p. 9-14 (tabel 3.1 werkzaamheid p. 11; fig. 3.6 mediaan uurloon p. 14); samenvatting p. 15-17",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 1)",
+      "opmerkingen": null
+    },
+    "bron-30-jongeren-afstand-arbeidsmarkt": {
+      "id": "bron-30-jongeren-afstand-arbeidsmarkt",
+      "apaReferentie": "Swart, L., & Visser, D. (2019). *Jongeren met afstand tot de arbeidsmarkt in beeld* [CPB-notitie]. Centraal Planbureau.",
+      "bestand": "raw/bronnen/30-jongeren-afstand-arbeidsmarkt.pdf",
+      "typeBron": "beleids-/onderzoeksnotitie",
+      "relevantVoor": [
+        "doelgroepanalyse",
+        "beleidscontext",
+        "monetarisering (drempelwaarde economische zelfstandigheid)",
+        "stakeholdermapping kosten/baten"
+      ],
+      "pagina": "samenvatting p. 2-3; inleiding/definitie p. 4-6 (drempel €11.672,40 in 2016, voetnoot p. 6); arbeidsmarktpositie naar leeftijd p. 7-8 (fig. 3.1)",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 2)",
+      "opmerkingen": null
+    },
+    "bron-31-mkba-algemene-leidraad": {
+      "id": "bron-31-mkba-algemene-leidraad",
+      "apaReferentie": "Romijn, G., & Renes, G. (2013). *Algemene leidraad voor maatschappelijke kosten-batenanalyse*. Centraal Planbureau & Planbureau voor de Leefomgeving.",
+      "bestand": "raw/bronnen/31-mkba-algemene-leidraad.pdf",
+      "typeBron": "MKBA-leidraad (methodische bron)",
+      "relevantVoor": [
+        "monetariseringsmethodiek",
+        "effect- en batenbepaling",
+        "kostenramingen",
+        "omgaan met onzekerheid",
+        "rapportage"
+      ],
+      "pagina": "inhoud p. 5-8; samenvatting p. 10-11; rol MKBA p. 12; achtstappenplan §4.2 (p. 71-74); effectbepaling/kengetallen h6 (p. 93-101); batenbepaling/waardering ongeprijsde effecten h7 (p. 102-114); bouwstenen onderwijs §8.8 (p. 128) en arbeidsmarktbeleid §8.9 (p. 130); kostenramingen h9; onzekerheid h10",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 1)",
+      "opmerkingen": null
+    },
+    "bron-32-werkwijzer-mkba-sociaal-domein": {
+      "id": "bron-32-werkwijzer-mkba-sociaal-domein",
+      "apaReferentie": "Koopmans, C., Heyma, A., Hof, B., Imandt, M., Kok, L., & Pomp, M. (2016). *Werkwijzer voor kosten-batenanalyse in het sociale domein: Hoofdrapport* (SEO-rapport nr. 2016-11A). SEO Economisch Onderzoek.",
+      "bestand": "raw/bronnen/32-werkwijzer-mkba-sociaal-domein.pdf",
+      "typeBron": "MKBA-werkwijzer (methodische bron)",
+      "relevantVoor": [
+        "monetariseringsmethodiek voor het sociale domein",
+        "effectidentificatie en -waardering",
+        "arbeidsmarkteffecten",
+        "omgaan met dubbeltelling en onzekerheid"
+      ],
+      "pagina": "voorwoord p. iv; samenvatting p. i-iii incl. achtstappenplan (figuur S.1); probleemanalyse en beleidstheorie p. iii; arbeidsmarkteffecten p. iii",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 2)",
+      "opmerkingen": null
+    },
+    "bron-33-werkagenda-mbo-2023-2027": {
+      "id": "bron-33-werkagenda-mbo-2023-2027",
+      "apaReferentie": "Ministerie van Onderwijs, Cultuur en Wetenschap, MBO Raad, NRTO, VNG, JOB MBO, BVMBO, & VNO-NCW/MKB-Nederland. (2023). *Samen werken aan talent: Werkagenda mbo 2023-2027*. Ministerie van OCW.",
+      "bestand": "raw/bronnen/33-werkagenda-mbo-2023-2027.pdf",
+      "typeBron": "beleidsprogramma",
+      "relevantVoor": [
+        "beleidscontext",
+        "stakeholdermapping",
+        "interventiebeschrijving",
+        "sectordoelen (kansengelijkheid",
+        "arbeidsmarktaansluiting",
+        "welzijn)"
+      ],
+      "pagina": "inhoudsopgave p. 3 (3 prioriteiten, doelstellingen, governance/financiën); inleiding p. 4; basis op orde p. 5 (513.000 studenten); welzijn/mentale gezondheid p. 6-7; VSV/startkwalificatie p. 7; arbeidsmarkt p. 8 (81% binnen drie maanden een baan)",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 2)",
+      "opmerkingen": null
+    },
+    "bron-34-kwaliteitsagendas-mbo": {
+      "id": "bron-34-kwaliteitsagendas-mbo",
+      "apaReferentie": "Rijksoverheid. (z.d.). *Kwaliteit mbo-opleidingen* [Beleidspagina]. Geraadpleegd 29 juni 2026, van https://www.rijksoverheid.nl/onderwerpen/middelbaar-beroepsonderwijs/kwaliteit-mbo-opleidingen",
+      "bestand": "raw/bronnen/34-kwaliteitsagendas-mbo.md",
+      "typeBron": "beleids-/instellingsplannen (Rijksoverheid-beleidspagina)",
+      "relevantVoor": [
+        "interventiebeschrijving",
+        "outputdefinitie",
+        "stakeholdermapping",
+        "monitoring/indicatoren (incl. VSV-cijfers en veiligheidsbeleving)"
+      ],
+      "pagina": "gehele markdownpagina (samenvatting Rijksoverheid-beleidspagina \"Kwaliteit mbo-opleidingen\")",
+      "betrouwbaarheid": "middel (bewijskrachtscore 3)",
+      "opmerkingen": null
+    },
+    "bron-35-roc-mondriaan-op-weg-naar-werk": {
+      "id": "bron-35-roc-mondriaan-op-weg-naar-werk",
+      "apaReferentie": "ROC Mondriaan. (2024). *Op Weg Naar Werk* [Programmapagina]. Geraadpleegd 29 juni 2026, van https://www.rocmondriaan.nl/op-weg-naar-werk",
+      "bestand": "raw/bronnen/35-roc-mondriaan-op-weg-naar-werk.md",
+      "typeBron": "programma; praktijkvoorbeeld (instellingspagina)",
+      "relevantVoor": [
+        "interventies/activiteiten",
+        "outputs",
+        "stakeholders"
+      ],
+      "pagina": "Instellingspagina rocmondriaan.nl/op-weg-naar-werk; tevens genoemd in Rijksoverheid-nieuwsbericht \"Kabinet helpt jongeren met afstand tot de arbeidsmarkt\" (9 december 2024), onderdeel \"Langere begeleiding\"",
+      "betrouwbaarheid": "laag (bewijskrachtscore 5)",
+      "opmerkingen": null
+    },
+    "bron-36-school-als-werkplaats": {
+      "id": "bron-36-school-als-werkplaats",
+      "apaReferentie": "Nederlands Jeugdinstituut & ECBO. (2022). *School als Werkplaats — Friesland College* [Publicatie]. Geraadpleegd 29 juni 2026, van https://www.nji.nl/publicaties/school-als-werkplaats-friesland-college",
+      "bestand": "raw/bronnen/36-school-als-werkplaats.md",
+      "typeBron": "programma; praktijkvoorbeeld (NJi-publicatie + instellingspagina)",
+      "relevantVoor": [
+        "interventies/activiteiten",
+        "stakeholders",
+        "beleidscontext (ToC-bouwstenen)"
+      ],
+      "pagina": "NJi-publicatie (16 pagina's, CIMO-methode); instellingspagina frieslandcollege.nl; genoemd in Rijksoverheid-nieuwsbericht 9 december 2024",
+      "betrouwbaarheid": "laag (bewijskrachtscore 5)",
+      "opmerkingen": null
+    },
+    "bron-37-werkcentrum-regionaal-loket": {
+      "id": "bron-37-werkcentrum-regionaal-loket",
+      "apaReferentie": "Ingrado. (2026, 1 april). *Eén regionaal loket voor vragen over werk: het Werkcentrum* [Kennisbankartikel]. Geraadpleegd 29 juni 2026, van https://www.ingrado.nl/kennisbank/items/een-regionaal-loket-voor-vragen-over-werk-het-werkcentrum",
+      "bestand": "raw/bronnen/37-werkcentrum-regionaal-loket.md",
+      "typeBron": "praktijk-/beleidsartikel (Ingrado-kennisbank)",
+      "relevantVoor": [
+        "stakeholders",
+        "beleidscontext",
+        "sectorlandschap"
+      ],
+      "pagina": "Ingrado-kennisbankartikel \"Het Werkcentrum\"",
+      "betrouwbaarheid": "middel (bewijskrachtscore 4)",
+      "opmerkingen": null
+    },
+    "bron-38-servicedocument-persoonsgegevens-onderwijs-zorg-arbeid": {
+      "id": "bron-38-servicedocument-persoonsgegevens-onderwijs-zorg-arbeid",
+      "apaReferentie": "Ingrado, Jeugdzorg Nederland & MBO Raad. (2021). *Uitbreiding servicedocument: Delen van persoonsgegevens tussen onderwijs en zorg met arbeid.* Geraadpleegd 29 juni 2026, via de Ingrado-kennisbank.",
+      "bestand": "raw/bronnen/38-servicedocument-persoonsgegevens-onderwijs-zorg-arbeid.pdf",
+      "typeBron": "servicedocument; handreiking",
+      "relevantVoor": [
+        "routes en doorverwijzing (gegevensdeling)",
+        "data-infrastructuur",
+        "stakeholders",
+        "beleidscontext"
+      ],
+      "pagina": "Voorwoord en leeswijzer (p. 2); Hoofdstuk 1 Stappenplan 'Informatie delen' (p. 3–5); Hoofdstuk 2 Uitgewerkte casussen (p. 6 e.v.)",
+      "betrouwbaarheid": "middel (bewijskrachtscore 4)",
+      "opmerkingen": null
+    },
+    "bron-39-handreiking-middelengebruik-vsv-jeugdwerkloosheid": {
+      "id": "bron-39-handreiking-middelengebruik-vsv-jeugdwerkloosheid",
+      "apaReferentie": "Trimbos-instituut. (2026). *Problematisch middelengebruik binnen aanpak voortijdig schoolverlaten en jeugdwerkloosheid: een handreiking voor leerplichtambtenaren, doorstroomcoaches en preventiewerkers.* Geraadpleegd 29 juni 2026, via de Ingrado-kennisbank.",
+      "bestand": "raw/bronnen/39-handreiking-middelengebruik-vsv-jeugdwerkloosheid.pdf",
+      "typeBron": "handreiking; praktijkbron",
+      "relevantVoor": [
+        "doelgroep/hulpverlening",
+        "interventies",
+        "effectdefinitie",
+        "beleidscontext"
+      ],
+      "pagina": "\"Belangrijke leeftijdsfase\" en \"Hoe groot is de doelgroep\" (p. 1–2); \"Wederkerig verband\" (p. 3); \"Huidige aanpak in Nederland\" (p. 4); \"Achtergrond schooluitval en jeugdwerkloosheid\" (p. 5); \"Wat is middelenpreventie\" (p. 6); \"Wat kan ik zelf doen\" (p. 7); \"Bruikbare hulpmiddelen en interventies\" (p. 8)",
+      "betrouwbaarheid": "middel (bewijskrachtscore 4)",
+      "opmerkingen": null
+    },
+    "bron-40-moreel-kompas-mas-kaartset": {
+      "id": "bron-40-moreel-kompas-mas-kaartset",
+      "apaReferentie": "Ingrado. (2023). *In gesprek over aanwezigheid met de MAS-kaartset* [Kennisbankartikel]. Geraadpleegd 29 juni 2026, van https://www.ingrado.nl/kennisbank/items/in-gesprek-over-aanwezigheid-met-de-mas-kaartset",
+      "bestand": "raw/bronnen/40-moreel-kompas-mas-kaartset.md",
+      "typeBron": "praktijktool; kaartset",
+      "relevantVoor": [
+        "interventies/activiteiten",
+        "professionalisering",
+        "beleidscontext (taalgebruik en framing)"
+      ],
+      "pagina": "Ingrado-kennisbankartikel \"In gesprek over aanwezigheid met de MAS-kaartset\"; gerelateerde PDF's \"Moreel Kompas versie 2023\" en \"Handleiding Moreel kompas voor RMC\"",
+      "betrouwbaarheid": "laag (bewijskrachtscore 5)",
+      "opmerkingen": null
+    },
+    "bron-41-doorontwikkeling-mas-leerplicht-bekeken-door-scholen": {
+      "id": "bron-41-doorontwikkeling-mas-leerplicht-bekeken-door-scholen",
+      "apaReferentie": "Duysak, S., Van der Wel, J., & Lubberman, J. (2020). *Leerplicht bekeken door scholen: Onderzoek naar versterking van de preventieve kant van de MAS* [Eindrapport]. Regioplan, in opdracht van Ingrado.",
+      "bestand": "raw/bronnen/41-doorontwikkeling-mas-leerplicht-bekeken-door-scholen.pdf",
+      "typeBron": "evaluatie-/praktijkonderzoek (eindrapport)",
+      "relevantVoor": [
+        "interventies/activiteiten",
+        "professionalisering",
+        "stakeholders",
+        "beleidscontext"
+      ],
+      "pagina": "Inleiding/aanleiding (p. 1–2); Kernbevindingen verzuimbeleid op scholen (p. 4 e.v., o.a. tabel 2.1); Rollen voor de leerplichtambtenaar (hfst. 3); Samenvatting en implicaties voor de MAS (hfst. 4); bijlagen quickscan/interviews en tekstmining (B1–B2)",
+      "betrouwbaarheid": "middel (bewijskrachtscore 3)",
+      "opmerkingen": null
+    },
+    "bron-42-bbl-maatregel-vsv": {
+      "id": "bron-42-bbl-maatregel-vsv",
+      "apaReferentie": "Rijksoverheid. (2026). *Aanpak voortijdig schoolverlaten (vsv)* [Themapagina, maatregel beroepsbegeleidende leerweg]. Geraadpleegd 29 juni 2026, van https://www.rijksoverheid.nl/themas/onderwijs/vsv/aanpak-voortijdig-schoolverlaten-vsv",
+      "bestand": "raw/bronnen/42-bbl-maatregel-vsv.md",
+      "typeBron": "beleidsmaatregel (webpagina Rijksoverheid)",
+      "relevantVoor": [
+        "interventies/activiteiten",
+        "outputs",
+        "beleidscontext (ToC-bouwstenen)"
+      ],
+      "pagina": "Rijksoverheid VSV-pagina, maatregel \"Jongeren meer mogelijkheden geven om in de praktijk te werken\"",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 2)",
+      "opmerkingen": null
+    },
+    "bron-43-slim-scholingssubsidie-praktijkcertificaten": {
+      "id": "bron-43-slim-scholingssubsidie-praktijkcertificaten",
+      "apaReferentie": "Rijksoverheid. (2025). *Aanpak voortijdig schoolverlaten (vsv)* [Themapagina, maatregel praktijkcertificaten en SLIM-regeling]. Geraadpleegd 29 juni 2026, van https://www.rijksoverheid.nl/themas/onderwijs/vsv/aanpak-voortijdig-schoolverlaten-vsv",
+      "bestand": "raw/bronnen/43-slim-scholingssubsidie-praktijkcertificaten.md",
+      "typeBron": "subsidieprogramma / beleidsmaatregel (webpagina Rijksoverheid)",
+      "relevantVoor": [
+        "interventies/activiteiten",
+        "outputs",
+        "monetarisering",
+        "stakeholders"
+      ],
+      "pagina": "Rijksoverheid VSV-pagina, maatregel \"deel van mbo-opleiding volgen\"; SLIM-regeling",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 2)",
+      "opmerkingen": null
+    },
+    "bron-44-npuls-instroommomenten-mbo": {
+      "id": "bron-44-npuls-instroommomenten-mbo",
+      "apaReferentie": "Rijksoverheid. (2026). *Aanpak voortijdig schoolverlaten (vsv)* [Themapagina, maatregel meer instroommomenten via Npuls]. Geraadpleegd 29 juni 2026, van https://www.rijksoverheid.nl/themas/onderwijs/vsv/aanpak-voortijdig-schoolverlaten-vsv",
+      "bestand": "raw/bronnen/44-npuls-instroommomenten-mbo.md",
+      "typeBron": "programma / beleidsmaatregel (webpagina Rijksoverheid)",
+      "relevantVoor": [
+        "interventies/activiteiten",
+        "outputs",
+        "beleidscontext"
+      ],
+      "pagina": "Rijksoverheid VSV-pagina, maatregel \"tijdens schooljaar starten op mbo\"",
+      "betrouwbaarheid": "middel (bewijskrachtscore 3)",
+      "opmerkingen": null
+    },
+    "bron-45-regionale-programmas-school-naar-duurzaam-werk": {
+      "id": "bron-45-regionale-programmas-school-naar-duurzaam-werk",
+      "apaReferentie": "Rijksoverheid. (2026). *Aanpak voortijdig schoolverlaten (vsv)* [Themapagina, regionale programma's en Wet van school naar duurzaam werk]. Geraadpleegd 29 juni 2026, van https://www.rijksoverheid.nl/themas/onderwijs/vsv/aanpak-voortijdig-schoolverlaten-vsv",
+      "bestand": "raw/bronnen/45-regionale-programmas-school-naar-duurzaam-werk.md",
+      "typeBron": "regionaal programma / beleidsmaatregel (webpagina Rijksoverheid)",
+      "relevantVoor": [
+        "stakeholders",
+        "beleidscontext",
+        "interventies/activiteiten",
+        "benchmarking (kerncontext voor SchoolWerkt)"
+      ],
+      "pagina": "Rijksoverheid VSV-pagina, onderdeel regionale programma's en financiering; streefwaarden 2026–2029",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 2)",
+      "opmerkingen": null
+    },
+    "bron-basis-bronnen": {
+      "id": "bron-basis-bronnen",
+      "apaReferentie": "VSV-meetstandaard (projectintern). (z.d.). *Basis bronnen* [Index]. (intern document)",
+      "bestand": "raw/Basis bronnen.docx",
+      "typeBron": "index/naslag (bronnenlijst)",
+      "relevantVoor": [
+        "navigatie tussen basisbronnen",
+        "vindplaats van wetenschappelijke zoek-API's voor stellingen en onderbouwing"
+      ],
+      "pagina": "gehele document (kort)",
+      "betrouwbaarheid": "n.v.t. (verwijsdocument)",
+      "opmerkingen": null
+    },
+    "bron-impactpad": {
+      "id": "bron-impactpad",
+      "apaReferentie": "Avance, Social Enterprise NL, & Impact Centre Erasmus. (2020). *Het Impactpad: Hoe je als ondernemer groeit in het meten van je maatschappelijke impact*. In opdracht van de ministeries van Sociale Zaken en Werkgelegenheid, Economische Zaken en Klimaat, en Buitenlandse Zaken.",
+      "bestand": "raw/Het_Impactpad_NL_2020 (1) (2).pdf (192 pagina's)",
+      "typeBron": "methodische handleiding voor impactmeting/impactmanagement",
+      "relevantVoor": [
+        "methodiek",
+        "Theory of Change",
+        "indicatoren/meetwijze",
+        "monetarisering (SROI)",
+        "positionering van de meetstandaard"
+      ],
+      "pagina": "introductie p. 3-8; vijf niveaus/groeipad p. 6, 9-10; niveau 2 verandermodel p. 14-15; meetprioriteiten/effectkeuze p. 53, 59; SROI/monetarisering p. 81; literatuur p. 191",
+      "betrouwbaarheid": "hoog (overheidsopdracht, gevestigde impactexperts)",
+      "opmerkingen": null
+    },
+    "bron-meetstandaard-nl": {
+      "id": "bron-meetstandaard-nl",
+      "apaReferentie": "Meetstandaard Social Impact. (2024, 26 juli). *Betrouwbare, waardevolle impactmeting*. Geraadpleegd via https://meetstandaard.nl/",
+      "bestand": "raw/Betrouwbare, waardevolle (2).md (clipping van https://meetstandaard.nl/, gepubliceerd 2024-07-26)",
+      "typeBron": "meetstandaard / methodische webbron (clipping)",
+      "relevantVoor": [
+        "uitgangspunten van de standaard",
+        "meetmethodiek (0-meting/1-meting",
+        "Likert 1-5)",
+        "indicatorregels",
+        "positionering t.o.v. Impactpad",
+        "doorontwikkeling naar monetarisering en benchmarking"
+      ],
+      "pagina": "gehele clipping; uitgangspunten vragenlijst onder \"Versie 0.9 is gereed\"; meetstappen onder \"Zo gebruik je de Meetstandaard\"; FAQ over Impactpad, schaalkeuze, validatie en effecten",
+      "betrouwbaarheid": "hoog voor uitgangspunten en governance; let op: standaard zelf is nog niet psychometrisch gevalideerd (eigen mededeling)",
+      "opmerkingen": null
+    },
+    "bron-standaard-arbeidsparticipatie": {
+      "id": "bron-standaard-arbeidsparticipatie",
+      "apaReferentie": "Meetstandaard Social Impact. (2024/2025). *Meetstandaard Social Impact - Arbeidsparticipatie, versie 1.0* [Spreadsheet]. Alexander Impact / meetstandaard.nl.",
+      "bestand": "raw/Arbeidsparticipatie - Meetstandaard Social Impact - versie 1.0 (1) (3).xlsx",
+      "typeBron": "bestaande meetstandaard (zustermeetstandaard) + monetariseringsmodel",
+      "relevantVoor": [
+        "effectdefinities",
+        "indicatoren/stellingen",
+        "cross-sector benchmarking",
+        "monetarisering van participatie",
+        "universele kostenparameters"
+      ],
+      "pagina": "\"Meetstandaard 1.0\" (effecten + stellingen); \"Meetstandaard 1.0 Effecten, def\" (definities + bronnen); \"Monetarisering\" (Participatieladder gemonetariseerd); \"Parameters arbeidsparticipatie\" (kostenkengetallen); \"Output Participatieladder\"; \"Feedback\"; \"prompts bronnen + monetariserin\"",
+      "betrouwbaarheid": "hoog voor effectdefinities en stellingen (afgeleid van gevalideerde instrumenten); middel voor monetarisering (mix van praktijk- en beleidsbronnen, deels webbronnen)",
+      "opmerkingen": null
+    },
+    "bron-standaard-energie-armoede": {
+      "id": "bron-standaard-energie-armoede",
+      "apaReferentie": "Meetstandaard Social Impact. (z.d.). *Energiearmoede - Theory of Change en meetplan* [Spreadsheet]. meetstandaard.nl.",
+      "bestand": "raw/Energie Armoede - ToC En Meetplan (2).xlsx",
+      "typeBron": "bestaande meetstandaard (zusterstandaard) - Theory of Change en meetplan",
+      "relevantVoor": [
+        "cross-sector benchmarking",
+        "effectdefinities",
+        "indicatoren",
+        "Theory of Change-structuur",
+        "hergebruik gedeelde effecten"
+      ],
+      "pagina": "\"TOC\" (doelgroepen/stakeholders, activiteiten, outputs, outcomes, impact); \"Indicatoren\" (definities, meetinstrumenten, antwoordschalen, onderbouwing)",
+      "betrouwbaarheid": "middel - praktijkdocument; effecten die uit de Meetstandaard komen erven de bewijskracht van de gedeelde standaard",
+      "opmerkingen": null
+    },
+    "bron-universeel-arbobalans-2024": {
+      "id": "bron-universeel-arbobalans-2024",
+      "apaReferentie": "TNO. (2024). *Arbobalans 2024*. TNO, in opdracht van het Ministerie van Sociale Zaken en Werkgelegenheid.",
+      "bestand": "raw/UNIVERSEEL_Werkgerelateerd - Arbobalans 2024.pdf",
+      "typeBron": "Wetenschappelijke/monitorbron (universeel)",
+      "relevantVoor": [
+        "monetarisering (verzuimkosten)",
+        "context werkdruk/gezondheid en duurzame inzetbaarheid"
+      ],
+      "pagina": "samenvatting (p. 7-9); §3.2 Ziekteverzuim (p. 50); §3.5 Kosten van werkgerelateerde aandoeningen (p. 66-69); bijlage 3 verzuimkosten loondoorbetaling (p. 232)",
+      "betrouwbaarheid": "hoog (TNO, NEA/ZEA-enquêtes, RIVM)",
+      "opmerkingen": null
+    },
+    "bron-universeel-loonkosten-regeldruk": {
+      "id": "bron-universeel-loonkosten-regeldruk",
+      "apaReferentie": "Streefkerk, E. (2023). *Handboek Meting Regeldrukkosten* (versie 2.1). Ministerie van Economische Zaken en Klimaat.",
+      "bestand": "raw/UNIVERSEEL_Loonkosten - 05-12-2023-Handboek-Meting-Regeldrukkosten-2023-DEF.pdf",
+      "typeBron": "Methodische bron / kostenbron (universeel, leidend voor loonkosten/uurtarief)",
+      "relevantVoor": [
+        "monetarisering (uurloon/arbeidswaarde als proxy)",
+        "kostenberekening van tijdsbesteding"
+      ],
+      "pagina": "Deel 2 (P=tijd×tarief, p. 6-7); Deel 4.C Standaard uurtarieven (p. 15-16)",
+      "betrouwbaarheid": "hoog (rijksstandaard, CBS-basis)",
+      "opmerkingen": null
+    },
+    "bron-universeel-maatschappelijke-prijslijst": {
+      "id": "bron-universeel-maatschappelijke-prijslijst",
+      "apaReferentie": "Maatschappelijke prijslijst [databestand]. (2025/2026). Genormeerde kostprijzen per maatschappelijk domein (Participatiewet, Wlz, Justitie & Veiligheid, Zvw, Wmo, Jeugdwet). Gebaseerd op wettelijke normen, NZa-maximumtarieven, UWV-vergoedingen en inkoopkaders.",
+      "bestand": "raw/UNIVERSEEL_Maatschappelijke prijslijst.xlsx",
+      "typeBron": "Kostenbron / prijzenlijst (universeel, leidend)",
+      "relevantVoor": [
+        "monetarisering (financiële proxy's)",
+        "kostenramingen",
+        "stakeholderbaten"
+      ],
+      "pagina": "6 tabbladen — zie hieronder",
+      "betrouwbaarheid": "hoog voor wettelijk/NZa-bepaalde bedragen; middel voor mediaanprijzen Wmo/Jeugdwet/Zvw (gemeentelijke/contractuele variatie)",
+      "opmerkingen": null
+    },
+    "bron-universeel-mkba-blg-270482": {
+      "id": "bron-universeel-mkba-blg-270482",
+      "apaReferentie": "Romijn, G., & Renes, G. (2013). *Algemene leidraad voor maatschappelijke kosten-batenanalyse*. Centraal Planbureau & Planbureau voor de Leefomgeving.",
+      "bestand": "raw/UNIVERSEEL_MKBA - blg-270482.pdf",
+      "typeBron": "MKBA-leidraad (methodische bron) — duplicaat",
+      "relevantVoor": [
+        "monetariseringsmethodiek (zie BRON-31)"
+      ],
+      "pagina": "titelpagina p. 1, 3-4; inhoud p. 5-8; ISBN 978-90-5833-619-4 (p. 4)",
+      "betrouwbaarheid": "hoog (bewijskrachtscore 1)",
+      "opmerkingen": null
+    },
+    "bron-universeel-uwv-uitkeringen": {
+      "id": "bron-universeel-uwv-uitkeringen",
+      "apaReferentie": "UWV. (2025). *UWV kerncijfers — uitgekeerde bedragen, volumes en re-integratiekosten 2025* [databestand]. Uitvoeringsinstituut Werknemersverzekeringen.",
+      "bestand": "raw/UNIVERSEEL_UWV Uitkeringen - download-uwv-grafieken-2025.xlsx",
+      "typeBron": "Databestand / kostenbron (universeel)",
+      "relevantVoor": [
+        "monetarisering (uitkeringsproxy's)",
+        "volume-/leeftijdsanalyse",
+        "re-integratiekosten"
+      ],
+      "pagina": "47 tabbladen; relevante tabbladen hieronder",
+      "betrouwbaarheid": "hoog (officiële UWV-administratiedata)",
+      "opmerkingen": null
+    },
+    "bron-universeel-werkgerelateerde-kosten": {
+      "id": "bron-universeel-werkgerelateerde-kosten",
+      "apaReferentie": "Van der Ploeg, K., Houtman, I., Couzy, P., De Vroome, E., & Eysink, P. (2025). *Maatschappelijke werkgerelateerde kosten van arbeidsongeschiktheid en zorg* (TNO 2025 R10810). TNO, in opdracht van het Ministerie van Sociale Zaken en Werkgelegenheid.",
+      "bestand": "raw/UNIVERSEEL_Werkgerelateerd - Maatschappelijke werkgerelateerde kosten.pdf",
+      "typeBron": "Wetenschappelijke/kostenbron (universeel)",
+      "relevantVoor": [
+        "monetarisering (kosten van uitval/arbeidsongeschiktheid en werkgerelateerde zorg)"
+      ],
+      "pagina": "tabel 2 (p. 7), tabel 3 (p. 9), tabel 4 (p. 11), tabel 6 (p. 14), tabel 7 (p. 14), samenvatting (p. 15)",
+      "betrouwbaarheid": "hoog (TNO/RIVM, UWV-data; schattingen met expliciete onzekerheid)",
+      "opmerkingen": null
+    },
+    "bron-universeel-zorg-kostenhandleiding": {
+      "id": "bron-universeel-zorg-kostenhandleiding",
+      "apaReferentie": "Kanters, T. A., e.a. / iMTA. (2024). *Kostenhandleiding voor economische evaluaties in de gezondheidszorg: Methodologie en referentieprijzen* (geactualiseerde versie, referentieprijzen 2022). Institute for Medical Technology Assessment (iMTA), Erasmus Universiteit Rotterdam, in opdracht van Zorginst",
+      "bestand": "raw/UNIVERSEEL_Zorg - Verdiepingsmodule+Kostenhandleiding+(versie+2024).pdf",
+      "typeBron": "Methodische bron / kostenbron (universeel, leidend)",
+      "relevantVoor": [
+        "monetarisering (zorgkosten",
+        "reiskosten",
+        "productiviteit",
+        "onderwijs",
+        "delinquentie)",
+        "prijsindexering en discontering"
+      ],
+      "pagina": "tabel 4-13 referentieprijzen (p. 42-44); tabel 5-3 patiënt/familie (p. 49); tabel 6-2 productiviteit (p. 52); tabel 6-4 delinquentie (p. 56); tabel 6-5 andere sectoren incl. onderwijs (p. 56-57)",
+      "betrouwbaarheid": "hoog (richtlijn Zorginstituut Nederland; gevalideerde referentieprijzen)",
+      "opmerkingen": null
+    },
+    "bron-universeel-zorg-tarieven-msz": {
+      "id": "bron-universeel-zorg-tarieven-msz",
+      "apaReferentie": "Nationale-Nederlanden Zorg. (2025). *Tarieven Medisch Specialistische Zorg per 1 januari 2025* [tarievenlijst, Zorg Voordelig Natura Basis]. Nationale-Nederlanden.",
+      "bestand": "raw/UNIVERSEEL_Zorg - NN - Tarieven Medische Specialistische Zorg per 1-jan-2025.pdf",
+      "typeBron": "Kostenbron / tarievenlijst (universeel)",
+      "relevantVoor": [
+        "monetarisering (kostprijs specialistische ziekenhuisbehandelingen)"
+      ],
+      "pagina": "126 pagina's met tabellen; kolommen Declaratiecode / Segment / Zorgproduct / Omschrijving / max. NZa-tarief / GGT / 70% van GGT",
+      "betrouwbaarheid": "hoog voor tarieven; let op: dit zijn verzekeraarstarieven/NZa-maxima, geen maatschappelijke kostprijzen",
+      "opmerkingen": null
+    }
+  },
+  "parameters": [
+    {
+      "id": "impactclaim-deadweight-attributie",
+      "parameter": "Impactclaim (deadweight + attributie)",
+      "centraleWaarde": 0.4,
+      "centraleWaardeTekst": 0.4,
+      "peiljaar": "2026",
+      "rangeLaag": 0.3,
+      "rangeLaagTekst": 0.3,
+      "rangeHoog": 0.5,
+      "rangeHoogTekst": 0.5,
+      "bron": "gedeeld/raw/methodiek/Meetstandaard monetarisering aannames en rekenregels.docx, par. 3.1",
+      "gevoeligheid": true,
+      "opmerking": "standaardwaarde meetstandaard"
+    },
+    {
+      "id": "drop-off-per-jaar-vanaf-jaar-2",
+      "parameter": "Drop-off per jaar vanaf jaar 2",
+      "centraleWaarde": 0.25,
+      "centraleWaardeTekst": 0.25,
+      "peiljaar": "2026",
+      "rangeLaag": null,
+      "rangeLaagTekst": null,
+      "rangeHoog": null,
+      "rangeHoogTekst": null,
+      "bron": "idem, par. 3.3",
+      "gevoeligheid": true,
+      "opmerking": "vast percentage"
+    },
+    {
+      "id": "discontovoet",
+      "parameter": "Discontovoet",
+      "centraleWaarde": 0.028,
+      "centraleWaardeTekst": 0.028,
+      "peiljaar": "2026",
+      "rangeLaag": null,
+      "rangeLaagTekst": null,
+      "rangeHoog": null,
+      "rangeHoogTekst": null,
+      "bron": "Werkgroep discontovoet 2025, via idem par. 3.4",
+      "gevoeligheid": true,
+      "opmerking": "reeel, risico-gewogen"
+    },
+    {
+      "id": "waarde-van-een-qaly",
+      "parameter": "Waarde van een QALY",
+      "centraleWaarde": 50000,
+      "centraleWaardeTekst": 50000,
+      "peiljaar": "2026",
+      "rangeLaag": 20000,
+      "rangeLaagTekst": 20000,
+      "rangeHoog": 80000,
+      "rangeHoogTekst": 80000,
+      "bron": "Zorginstituut Nederland, referentiewaarden",
+      "gevoeligheid": true,
+      "opmerking": "ziektelastafhankelijk; besluit 2026-09-21"
+    }
+  ],
+  "aggregatie": {
+    "toelichting": "Overlap wordt niet financieel gecorrigeerd, ook niet bij optellen. Per overlapgroep staat met welke effecten een kostenpost overlapt en hoe sterk (hoog/middel/laag/geen). Wie bedragen van meerdere effecten optelt, rapporteert een som zonder overlapcorrectie en noemt deze groepen erbij.",
+    "overlapgroepen": [
+      {
+        "overlapgroep": "gemeente_bijstand",
+        "cluster": "persoon",
+        "aantalEffecten": 1,
+        "effecten": [
+          "EFF-10"
+        ],
+        "correctiefactor": "geen",
+        "methode": "zichtbaar gemaakt, niet gecorrigeerd",
+        "correctieNodig": false,
+        "overlapSterkte": "geen",
+        "motivering": "Binnen vsv alleen EFF-10 gemonetariseerd. Latent hoog met EFF-02, 03, 05, 06, 07 zodra die gemonetariseerd worden (zelfde uitkering per persoon). Overdracht: apart tonen, niet in maatschappelijk totaal. Sectoroverstijgend: zelfde reeks als arbeidsparticipatie EFF-18 en informele-hulp EFF-13."
+      },
+      {
+        "overlapgroep": "samenleving_belasting",
+        "cluster": "persoon",
+        "aantalEffecten": 1,
+        "effecten": [
+          "EFF-10"
+        ],
+        "correctiefactor": "geen",
+        "methode": "zichtbaar gemaakt, niet gecorrigeerd",
+        "correctieNodig": false,
+        "overlapSterkte": "geen",
+        "motivering": "Binnen vsv alleen EFF-10. Latent hoog met de mechanisme-effecten (één belastingafdracht per persoon). Overdracht."
+      },
+      {
+        "overlapgroep": "samenleving_zorg_veiligheid",
+        "cluster": "persoon",
+        "aantalEffecten": 1,
+        "effecten": [
+          "EFF-10"
+        ],
+        "correctiefactor": "geen",
+        "methode": "zichtbaar gemaakt, niet gecorrigeerd",
+        "correctieNodig": false,
+        "overlapSterkte": "geen",
+        "motivering": "Binnen vsv alleen EFF-10. Latent middel met EFF-01 en EFF-04 (zelfde proxy, andere route: welbevinden/eenzaamheid)."
+      },
+      {
+        "overlapgroep": "samenleving_participatie",
+        "cluster": "persoon",
+        "aantalEffecten": 1,
+        "effecten": [
+          "EFF-10"
+        ],
+        "correctiefactor": "geen",
+        "methode": "zichtbaar gemaakt, niet gecorrigeerd",
+        "correctieNodig": false,
+        "overlapSterkte": "geen",
+        "motivering": "Komt alleen bij EFF-10 niveau 3 voor."
+      }
+    ]
+  },
+  "gevoeligheid": {
+    "interpretatie": null,
+    "scenarios": []
+  },
+  "audit": [
+    {
+      "onderdeel": "effect / stelling",
+      "itemId": "EFF-06, EFF-07",
+      "probleem": "Stellingen waren voorbeeldstellingen, niet uit gevalideerd instrument.",
+      "ernst": "middel",
+      "voorgesteldeActie": "Gevalideerd alternatief voorgesteld: Kuijpers Loopbaancompetenties (EFF-06) en CAAS-NL Concern+Curiosity (EFF-07). OJEO niet vindbaar (mogelijk verschrijving OKO); herkomst opvragen bij opdrachtgever en keuze bekrachtigen.",
+      "status": "in behandeling"
+    },
+    {
+      "onderdeel": "bron",
+      "itemId": "bron-06-praatplaat-doorstroompunten",
+      "probleem": "Stub: origineel document gedepubliceerd/niet teruggevonden.",
+      "ernst": "laag",
+      "voorgesteldeActie": "Actuele Ingrado-bron zoeken of bron laten vervallen.",
+      "status": "open"
+    },
+    {
+      "onderdeel": "monetarisering",
+      "itemId": "universele-kostenproxies",
+      "probleem": "Prijspeilverschillen tussen bronnen (2020-2026).",
+      "ernst": "middel",
+      "voorgesteldeActie": "Geïndexeerd naar prijspeil 2025 met CBS-CPI 83131NED (factoren 2020 x1,2516; 2022 x1,1081; 2024 x1,0326).",
+      "status": "opgelost"
+    },
+    {
+      "onderdeel": "monetarisering",
+      "itemId": "inkomensanker 85277NED",
+      "probleem": "Inkomensanker was peiljaar 2015 (verouderd).",
+      "ernst": "middel",
+      "voorgesteldeActie": "CBS 85277NED geexporteerd en geverifieerd voor 2024 (Totaal personen: gem. inkomen EUR 50,4k totaal; per arbeidsduur 14,2/20,4/41,0/66,6k; raw/table__85277NED.csv). Kengetal 2015 vervallen. Optioneel: cellen onderwijsniveau laag apart exporteren (lage impact; al gebrond via zusterstandaard).",
+      "status": "opgelost"
+    },
+    {
+      "onderdeel": "monetarisering",
+      "itemId": "QALY",
+      "probleem": "QALY-referentiewaarden niet uit een UNIVERSEEL_-bron bevestigd.",
+      "ernst": "laag",
+      "voorgesteldeActie": "Bevestigen via Zorginstituut/UNIVERSEEL-bron.",
+      "status": "open"
+    },
+    {
+      "onderdeel": "wiki-links",
+      "itemId": "diverse",
+      "probleem": "16 forward-reference linkdoelen naar conceptpagina's die nog niet bestonden.",
+      "ernst": "laag",
+      "voorgesteldeActie": "14 conceptpagina's aangemaakt in wiki/concepten/; alle links opgelost (0 broken links).",
+      "status": "opgelost"
+    },
+    {
+      "onderdeel": "monetarisering",
+      "itemId": "participatieladder niveau 4",
+      "probleem": "Afwijking van CLAUDE.md-conventie 'niveau 4 = €0' (bewust: absolute laddertrede-waardering).",
+      "ernst": "laag",
+      "voorgesteldeActie": "Documenteren in toelichting (gedaan); bevestigen bij review.",
+      "status": "in behandeling"
+    },
+    {
+      "onderdeel": "effect",
+      "itemId": "EFF-08, EFF-09",
+      "probleem": "Keteneffecten niet gemonetariseerd (indicatief, niet-individueel).",
+      "ernst": "laag",
+      "voorgesteldeActie": "Nog niet gemonetariseerd (open punt); geen uitsluiting wegens overlap. Bij uitwerking overlap met EFF-10 zichtbaar maken.",
+      "status": "open"
+    },
+    {
+      "onderdeel": "bron",
+      "itemId": "bron-21 (SEI)",
+      "probleem": "Itemaantal in gelezen artikel wijkt af van bron-metadata.",
+      "ernst": "laag",
+      "voorgesteldeActie": "Verifiëren tegen oorspronkelijke SEI-publicatie.",
+      "status": "open"
+    },
+    {
+      "onderdeel": "cross-sector",
+      "itemId": "EFF-01/02/03/04/05/10",
+      "probleem": "Formele gelijkheidstoets t.o.v. zusterstandaard.",
+      "ernst": "middel",
+      "voorgesteldeActie": "Uitgevoerd en vastgelegd in wiki/cross-sector-benchmarking.md; stellingen identiek bevonden. EFF-04 bijgesteld van 'gedeeltelijk' naar 'ja'.",
+      "status": "opgelost"
+    },
+    {
+      "onderdeel": "monetarisering",
+      "itemId": "samenleving_zorg_veiligheid",
+      "probleem": "Aan VSV-doelgroep toegerekend aandeel zorg-/veiligheidskosten is een aanname (aannamescore 6).",
+      "ernst": "middel",
+      "voorgesteldeActie": "Onderbouwen met sectorale data.",
+      "status": "open"
+    },
+    {
+      "onderdeel": "dubbeltelling",
+      "itemId": "overlapgroepen",
+      "probleem": "Mechanisme-effecten waren niet apart gemonetariseerd om dubbeltelling met participatieladder te voorkomen (uitsluiten wegens overlap).",
+      "ernst": "middel",
+      "voorgesteldeActie": "Overlapregel 2026-10-13: reden vervangen door \"nog niet gemonetariseerd\" (open punt); overlap zichtbaar via overlapgroep, sterkte en tabblad 8.",
+      "status": "opgelost"
+    },
+    {
+      "onderdeel": "stelling",
+      "itemId": "meerdere",
+      "probleem": "3 stellingen bijgewerkt naar de september-set (1 via tekstkoppeling binnen het effect, 2 via de expliciete herschrijvingen in de updatefeed); 0 gemarkeerd als bewust vervallen. De oude formulering staat in de kolom toelichting.",
+      "ernst": "laag",
+      "voorgesteldeActie": "Controleren of de nieuwe formulering past bij de doelgroep.",
+      "status": "opgelost"
+    },
+    {
+      "onderdeel": "monetarisering",
+      "itemId": "EFF-01 t/m EFF-07",
+      "probleem": "Effecten nog niet gemonetariseerd.",
+      "ernst": "middel",
+      "voorgesteldeActie": "Monetariseren zodra een bron de relatie effect-kostenpost kwantificeert; eigen volledig bedrag, overlap met EFF-10 als overlapgroep + sterkte vastleggen.",
+      "status": "open"
+    },
+    {
+      "onderdeel": "proxy",
+      "itemId": "EFF-10 niveau 3 en 4",
+      "probleem": "Eén proxyregel met twee stakeholders (Deelnemer/samenleving; Rijk/gemeente); bedragen per component ontbreken in wiki en zusterstandaard.",
+      "ernst": "middel",
+      "voorgesteldeActie": "Bedragen per component ophalen (zusterstandaard of CPB-SCP 2020) en regel splitsen.",
+      "status": "open"
+    },
+    {
+      "onderdeel": "berekening",
+      "itemId": "EFF-10 niveau 5",
+      "probleem": "Som proxyregels (+29.818) wijkt af van niveautotaal (+11.050): regel bespaarde bijstand +18.768 is een budgettaire illustratie, geen niveauwaarde; ook ander bijstandsbedrag dan niveau 1-2 (-5.600).",
+      "ernst": "middel",
+      "voorgesteldeActie": "Doorgevoerd 2026-10-13: regel bespaarde bijstand vervangen door uitkeringscomponent €0 op trede 5; som proxyregels = +11.050 = API-parameters participatieladder. Het verschil in bijstandsbedrag (−5.600 gewogen vs. €18.768 norm) blijft een aandachtspunt voor de herziening van de ladder.",
+      "status": "opgelost 2026-10-13"
+    },
+    {
+      "onderdeel": "monetarisering",
+      "itemId": "EFF-10 (cross-sector)",
+      "probleem": "Ladderbedragen wijken af van arbeidsparticipatie EFF-18 (niveau 1 -21.150 vs -28.250; niveau 4 -5.000 vs -7.000). De API-parameterset onder arbeidsparticipatie gebruikt bronmateriaal uit vsv.",
+      "ernst": "middel",
+      "voorgesteldeActie": "Niet aangepast (bedragen bewust ongewijzigd). Afstemmen met arbeidsparticipatie.",
+      "status": "open"
+    },
+    {
+      "onderdeel": "proxy",
+      "itemId": "tabblad 5",
+      "probleem": "Kolom correctie_nodig_bij_aggregatie overal op nee (overlapregel); kolommen overlapt_met_effect, overlap_sterkte, type_waardering toegevoegd; niveau 2 uitgesplitst naar 3 regels (som -19.500).",
+      "ernst": "laag",
+      "voorgesteldeActie": null,
+      "status": "opgelost"
+    }
+  ],
+  "controle": {
+    "toelichting": "Automatische controles op deze versie. `nietGemonetariseerd` bevat proxyregels waarvan het bedrag geen enkelvoudig geldbedrag is (PM, n.v.t., een percentage); die tellen als 0 mee in de som. `somAfwijkingen` bevat niveaus waar de opgegeven `totaleWaardeIndicatief` afwijkt van de som van de proxybedragen — dat is een inconsistentie in de bron, niet in de conversie.",
+    "nietGemonetariseerd": [],
+    "somAfwijkingen": []
+  }
+}

@@ -56,6 +56,7 @@ SECTOR_LABELS = {
     "energiearmoede": "Energiearmoede",
     "wijkbedrijven": "Wijkbedrijven",
     "arbeidsparticipatie": "Arbeidsparticipatie",
+    "vsv": "Voortijdig schoolverlaten",
 }
 
 
