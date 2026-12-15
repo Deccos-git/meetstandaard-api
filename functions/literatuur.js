@@ -1,5 +1,6 @@
 import arbeidsparticipatie01 from "./data/literatuur-arbeidsparticipatie-0.1.json" with { type: "json" };
 import arbeidsparticipatie02 from "./data/literatuur-arbeidsparticipatie-0.2.json" with { type: "json" };
+import arbeidsparticipatie03 from "./data/literatuur-arbeidsparticipatie-0.3.json" with { type: "json" };
 import energiearmoede01 from "./data/literatuur-energiearmoede-0.1.json" with { type: "json" };
 import { handleVersionedResource, sendCached, sendError } from "./versionedResource.js";
 
@@ -21,7 +22,8 @@ export const REGISTERS = {
     label: "Arbeidsparticipatie",
     collection: "LiteratuurArbeidsparticipatie",
     // 0.2 (2026-12-01): 13 open verbandbronnen (CC BY 4.0) bevestigd.
-    documenten: [arbeidsparticipatie01, arbeidsparticipatie02],
+    // 0.3 (2026-12-15): +32 open bronnen bij de werkzame elementen (mechanisme → effect), CC BY vor; 45 openbaar.
+    documenten: [arbeidsparticipatie01, arbeidsparticipatie02, arbeidsparticipatie03],
   },
   energiearmoede: {
     sector: "energiearmoede",
