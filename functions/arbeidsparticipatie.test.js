@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { PARAMETERS_2026_1, PARAMETERS_2026_2, PARAMETERS_2026_3 } from "./arbeidsparticipatie.js";
+import { PARAMETERS_2026_1, PARAMETERS_2026_2, PARAMETERS_2026_3, PARAMETERS_2026_4 } from "./arbeidsparticipatie.js";
 
 // Reproduce the consumer's documented calculation.
 const grossIncome = (p, education, hoursBand) =>
@@ -730,4 +730,44 @@ test("2026.3: the age transition uses 18, and 67 for AOW, detected by birth date
     assert.ok(PARAMETERS_2026_3.options.benefitType.includes(type), type);
   }
   assert.match(ageTransition.detection, /geboortedatum/);
+});
+
+// --- 2026.4: onbetaalde werkervaring als eigen hoofdactiviteit ---
+
+const WERKERVARING = "Werkervaring (onbetaald)";
+
+test("2026.4: onbetaalde werkervaring is een eigen hoofdactiviteit, de rest van de opties blijft", () => {
+  const p = PARAMETERS_2026_4;
+  assert.equal(p.meta.version, "2026.4");
+  assert.deepEqual(p.options.mainActivity, [
+    "Opleiding",
+    "Werk",
+    "Vrijwilligerswerk",
+    "Dagbesteding",
+    WERKERVARING,
+    "Werkzoekend",
+    "Niet actief",
+  ]);
+  const { mainActivity: _nieuw, ...rest4 } = p.options;
+  const { mainActivity: _oud, ...rest3 } = PARAMETERS_2026_3.options;
+  assert.deepEqual(rest4, rest3);
+});
+
+test("2026.4: de uitkeringsvraag geldt ook bij onbetaalde werkervaring", () => {
+  assert.ok(PARAMETERS_2026_4.benefitRules.askedForMainActivity.includes(WERKERVARING));
+  assert.deepEqual(PARAMETERS_2026_4.benefitRules.legacyBenefitType, PARAMETERS_2026_3.benefitRules.legacyBenefitType);
+});
+
+// Geen eigen post: alles behalve meta, options en benefitRules is gelijk aan 2026.3,
+// dus geen bedrag, post of regel verandert door de nieuwe waarde.
+test("2026.4: geen bedrag of post wijzigt ten opzichte van 2026.3", () => {
+  const zonder = ({ meta: _m, options: _o, benefitRules: _b, ...rest }) => rest;
+  assert.deepEqual(zonder(PARAMETERS_2026_4), zonder(PARAMETERS_2026_3));
+  assert.equal(JSON.stringify(PARAMETERS_2026_4.posts).includes(WERKERVARING), false);
+});
+
+test("2026.3 is unchanged by 2026.4", () => {
+  assert.equal(PARAMETERS_2026_3.meta.version, "2026.3");
+  assert.equal(PARAMETERS_2026_3.options.mainActivity.includes(WERKERVARING), false);
+  assert.equal(PARAMETERS_2026_3.benefitRules.askedForMainActivity.includes(WERKERVARING), false);
 });

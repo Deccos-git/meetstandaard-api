@@ -559,6 +559,41 @@ export const PARAMETERS_2026_3 = {
   },
 };
 
+// 2026.4: onbetaalde werkervaring (werkervaringsplek, proefplaatsing zonder loon) had
+// geen eigen hoofdactiviteit. Elke bestaande waarde voor onbetaald werk draagt een
+// eigen post of betekenis: vrijwilligerswerk telt uren × vrijwilligerstarief,
+// dagbesteding heeft een kostenpost, opleiding kan loonwinst geven. De nieuwe waarde
+// valt op de trede "Deelname / onbetaald werk" en heeft geen eigen post; de
+// uitkeringsvraag geldt er wel. Alle bedragen gelijk aan 2026.3.
+// Besluit 2026-12-22 (Deccos, aanleiding: medewerkersonderzoek Tosss); kennisbank:
+// sectoren/arbeidsparticipatie/wiki/participatieladder-outputmeting.md, wijziging 12.
+const MAIN_ACTIVITY_2026_4 = [
+  "Opleiding",
+  "Werk",
+  "Vrijwilligerswerk",
+  "Dagbesteding",
+  "Werkervaring (onbetaald)",
+  "Werkzoekend",
+  "Niet actief",
+];
+
+export const PARAMETERS_2026_4 = {
+  ...PARAMETERS_2026_3,
+  meta: {
+    ...PARAMETERS_2026_3.meta,
+    version: "2026.4",
+    updatedAt: "2026-12-22",
+  },
+  options: {
+    ...PARAMETERS_2026_3.options,
+    mainActivity: MAIN_ACTIVITY_2026_4,
+  },
+  benefitRules: {
+    ...PARAMETERS_2026_3.benefitRules,
+    askedForMainActivity: [...MAIN_ACTIVITY_2026_4],
+  },
+};
+
 const COLLECTION = "MeetstandaardParameters";
 
 // The contract path is /api/v1/arbeidsparticipatie/...:
